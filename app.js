@@ -6,15 +6,20 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(map);
 
 let boundaryLayer = null;
+let landmarkLayer = null;
 const form = document.getElementById("search-form");
 const input = document.getElementById("wdpaid");
 const status = document.getElementById("status");
 
 function setStatus(message) { status.textContent = message; }
 
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+
 async function queryBoundary(wdpaid) {
-  // The service schema contains multiple WDPAID-like fields. Try the main field first,
-  // then the two alternate spellings previously identified in the hosted layer.
   const fields = ["WDPAID", "wdpaid_1", "wdpaid_12"];
   let lastError = null;
   for (const field of fields) {
@@ -39,6 +44,50 @@ async function queryBoundary(wdpaid) {
   return { type: "FeatureCollection", features: [] };
 }
 
+async function loadLandmarks(wdpaid) {
+  if (landmarkLayer) {
+    map.removeLayer(landmarkLayer);
+    landmarkLayer = null;
+  }
+
+  // The map index points to KML exports from the corresponding Google My Maps.
+  const sources = {
+    "103166": "data/sierra-gorda.kml"
+  };
+  const source = sources[String(wdpaid)];
+  if (!source || typeof omnivore === "undefined") return 0;
+
+  return new Promise(resolve => {
+    const layer = omnivore.kml(source);
+    landmarkLayer = layer;
+    layer.on("ready", () => {
+      let count = 0;
+      layer.eachLayer(featureLayer => {
+        const feature = featureLayer.feature;
+        if (!feature || !feature.geometry || feature.geometry.type !== "Point") {
+          // The protected-area polygon comes from the authoritative FeatureServer.
+          // Keep this Google My Maps overlay focused on its point landmarks.
+          layer.removeLayer(featureLayer);
+          return;
+        }
+        count += 1;
+        const properties = feature.properties || {};
+        const title = properties.name || properties.Name || "Ecotourism landmark";
+        const description = properties.description || "";
+        const popup = "<strong>" + escapeHtml(title) + "</strong>" +
+          (description ? "<div class='popup-description'>" + escapeHtml(description) + "</div>" : "");
+        featureLayer.bindPopup(popup);
+      });
+      resolve(count);
+    });
+    layer.on("error", error => {
+      console.error("Google My Maps KML could not be loaded:", error);
+      resolve(0);
+    });
+    layer.addTo(map);
+  });
+}
+
 async function showMap(wdpaid, updateUrl = true) {
   if (!/^\d+$/.test(String(wdpaid)) || Number(wdpaid) <= 0) {
     setStatus("Please enter a valid numeric WDPAID.");
@@ -58,9 +107,16 @@ async function showMap(wdpaid, updateUrl = true) {
     }).addTo(map);
     const bounds = boundaryLayer.getBounds();
     if (bounds.isValid()) map.fitBounds(bounds.pad(0.12));
+
+    const landmarkCount = await loadLandmarks(wdpaid);
     const properties = geojson.features[0].properties || {};
     const name = properties.NAME || properties.name || properties.NAME_EN || properties.name_en || "";
-    setStatus((name ? name + " · " : "") + "WDPAID " + wdpaid + " · " + geojson.features.length + " feature(s) loaded.");
+    const landmarkText = landmarkCount
+      ? " · " + landmarkCount + " Google My Maps landmark(s)"
+      : "";
+    setStatus((name ? name + " · " : "") + "WDPAID " + wdpaid + " · " +
+      geojson.features.length + " boundary feature(s)" + landmarkText + ".");
+
     if (updateUrl) {
       const url = new URL(window.location.href);
       url.searchParams.set("wdpaid", wdpaid);
