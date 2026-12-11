@@ -16,7 +16,7 @@
   <main>
     <section class="intro">
       <h1>Explore protected areas</h1>
-      <p>Enter a WDPAID to view its protected-area boundary. A shareable map link is created for each ID.</p>
+      <p>Enter a WDPAID to view its protected-area boundary and any imported ecotourism landmarks.</p>
       <form id="search-form">
         <label for="wdpaid">Protected-area WDPAID</label>
         <div class="search-row">
@@ -28,11 +28,12 @@
     </section>
     <section class="map-section" aria-label="Protected area map">
       <div id="map"></div>
-      <div class="map-credit">Boundary data: ArcGIS Feature Service · Basemap: © OpenStreetMap contributors</div>
+      <div class="map-credit">Boundaries: ArcGIS Feature Service · Ecotourism landmarks: Google My Maps · Basemap: © OpenStreetMap contributors</div>
     </section>
   </main>
   <footer>Enduring Parks · Research mapping project</footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet-omnivore@0.3.4/leaflet-omnivore.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
