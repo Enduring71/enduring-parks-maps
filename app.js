@@ -44,18 +44,35 @@ async function queryBoundary(wdpaid) {
   return { type: "FeatureCollection", features: [] };
 }
 
+let mapIndexPromise = null;
+
+async function getMapIndex() {
+  if (!mapIndexPromise) {
+    mapIndexPromise = fetch("data/mymaps-index.json", { cache: "no-store" })
+      .then(response => {
+        if (!response.ok) throw new Error("Map index returned HTTP " + response.status);
+        return response.json();
+      });
+  }
+  return mapIndexPromise;
+}
+
 async function loadLandmarks(wdpaid) {
   if (landmarkLayer) {
     map.removeLayer(landmarkLayer);
     landmarkLayer = null;
   }
+  if (typeof omnivore === "undefined") return 0;
 
-  // The map index points to KML exports from the corresponding Google My Maps.
-  const sources = {
-    "103166": "data/sierra-gorda.kml"
-  };
-  const source = sources[String(wdpaid)];
-  if (!source || typeof omnivore === "undefined") return 0;
+  let source = null;
+  try {
+    const index = await getMapIndex();
+    source = index[String(wdpaid)] && index[String(wdpaid)].kml;
+  } catch (error) {
+    console.error("Google My Maps index could not be loaded:", error);
+    return 0;
+  }
+  if (!source) return 0;
 
   return new Promise(resolve => {
     const layer = omnivore.kml(source);
@@ -65,8 +82,8 @@ async function loadLandmarks(wdpaid) {
       layer.eachLayer(featureLayer => {
         const feature = featureLayer.feature;
         if (!feature || !feature.geometry || feature.geometry.type !== "Point") {
-          // The protected-area polygon comes from the authoritative FeatureServer.
-          // Keep this Google My Maps overlay focused on its point landmarks.
+          // The protected-area boundary comes from the authoritative FeatureServer.
+          // Keep the Google My Maps overlay focused on point landmarks.
           layer.removeLayer(featureLayer);
           return;
         }
