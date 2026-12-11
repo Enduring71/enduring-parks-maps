@@ -84,14 +84,14 @@ jobs:
               "results": results
           }
           Path("data/mymaps-import-report.json").write_text(
-              json.dumps(report, ensure_ascii=False, indent=2) + "\\n",
+              json.dumps(report, ensure_ascii=False, indent=2) + "\n",
               encoding="utf-8"
           )
           downloaded = sum(1 for item in results if item["status"] == "downloaded")
           failed = sum(1 for item in results if item["status"] == "failed")
           print(f"Downloaded {downloaded}; failed {failed}; already imported {len(maps)-downloaded-failed}.")
           with open("import-summary.txt", "w", encoding="utf-8") as handle:
-              handle.write(f"Downloaded: {downloaded}\\nFailed: {failed}\\n")
+              handle.write(f"Downloaded: {downloaded}\nFailed: {failed}\n")
           PY
       - name: Commit downloaded map exports and import report
         run: |
