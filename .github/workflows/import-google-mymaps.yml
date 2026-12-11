@@ -30,18 +30,10 @@ jobs:
               maps.setdefault(item["mapId"], {"mapId": item["mapId"], "names": [], "path": item["kml"]})
               maps[item["mapId"]]["names"].append(item["name"])
 
-          # Sierra Gorda was already exported and tested in the first stage.
-          sierra_id = "1i5kUIlmacDOPaFBjZkX3xztjy6CEB4Y"
+          # Re-export every unique My Maps ID on each run, including Sierra Gorda,
+          # so a manual rerun refreshes the complete collection after future map edits.
           results = []
           for map_id, item in maps.items():
-              if map_id == sierra_id:
-                  results.append({
-                      "mapId": map_id, "names": item["names"],
-                      "file": item["path"], "status": "already imported",
-                      "placemarks": None
-                  })
-                  continue
-
               url = f"https://www.google.com/maps/d/kml?forcekml=1&mid={map_id}"
               output = Path(item["path"])
               output.parent.mkdir(parents=True, exist_ok=True)
@@ -58,12 +50,18 @@ jobs:
                       root = ET.fromstring(data)
                       if root.tag.split("}")[-1].lower() != "kml":
                           raise ValueError(f"Unexpected XML root {root.tag!r}")
-                      placemarks = sum(1 for node in root.iter() if node.tag.split("}")[-1] == "Placemark")
+                      local_names = [node.tag.split("}")[-1] for node in root.iter()]
+                      placemarks = sum(1 for name in local_names if name == "Placemark")
+                      geometry_counts = {
+                          kind: sum(1 for name in local_names if name == kind)
+                          for kind in ("Point", "LineString", "Polygon")
+                      }
                       output.write_bytes(data)
                       results.append({
                           "mapId": map_id, "names": item["names"],
                           "file": str(output), "status": "downloaded",
                           "bytes": len(data), "placemarks": placemarks,
+                          "geometryCounts": geometry_counts,
                           "contentType": content_type
                       })
                       error = None
