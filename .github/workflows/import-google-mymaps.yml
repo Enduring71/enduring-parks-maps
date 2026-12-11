@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'data/mymaps-index.json'
+      - '.github/workflows/import-google-mymaps.yml'
   workflow_dispatch:
 
 permissions:
@@ -95,7 +96,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/mymaps data/mymaps-import-report.json
+          git add data/mymaps data/regions data/mymaps-import-report.json
           if git diff --cached --quiet; then
             echo "No new KML files or report changes to commit."
           else
