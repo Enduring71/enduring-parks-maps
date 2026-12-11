@@ -172,21 +172,25 @@
   "yucatan": {
     "name": "Yucatán regional map",
     "mapId": "1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A",
-    "kml": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml"
+    "kml": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+    "scope": "regional"
   },
   "regional_2": {
     "name": "Regional map 2",
     "mapId": "1BVtBnjWkGDfvKqm69qzchNyOhhKVi98",
-    "kml": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml"
+    "kml": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+    "scope": "regional"
   },
   "regional_3": {
     "name": "Regional map 3",
     "mapId": "1DOIN05MgWswhgZ4P07tosplAwqqIBcI",
-    "kml": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml"
+    "kml": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+    "scope": "regional"
   },
   "regional_4": {
     "name": "Regional map 4",
     "mapId": "1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE",
-    "kml": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml"
+    "kml": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml",
+    "scope": "regional"
   }
 }
