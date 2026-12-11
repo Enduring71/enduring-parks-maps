@@ -12,6 +12,11 @@
       "status": "downloaded",
       "bytes": 223922,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -23,6 +28,11 @@
       "status": "downloaded",
       "bytes": 225098,
       "placemarks": 24,
+      "geometryCounts": {
+        "Point": 15,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -34,6 +44,11 @@
       "status": "downloaded",
       "bytes": 28513,
       "placemarks": 5,
+      "geometryCounts": {
+        "Point": 2,
+        "LineString": 0,
+        "Polygon": 4
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -45,6 +60,11 @@
       "status": "downloaded",
       "bytes": 223909,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -56,6 +76,11 @@
       "status": "downloaded",
       "bytes": 206003,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -67,6 +92,11 @@
       "status": "downloaded",
       "bytes": 147580,
       "placemarks": 17,
+      "geometryCounts": {
+        "Point": 8,
+        "LineString": 0,
+        "Polygon": 9
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -78,6 +108,11 @@
       "status": "downloaded",
       "bytes": 111656,
       "placemarks": 19,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 8
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -89,6 +124,11 @@
       "status": "downloaded",
       "bytes": 143603,
       "placemarks": 16,
+      "geometryCounts": {
+        "Point": 7,
+        "LineString": 0,
+        "Polygon": 9
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -100,6 +140,11 @@
       "status": "downloaded",
       "bytes": 111677,
       "placemarks": 19,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 8
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -111,6 +156,11 @@
       "status": "downloaded",
       "bytes": 77215,
       "placemarks": 13,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 3
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -122,6 +172,11 @@
       "status": "downloaded",
       "bytes": 223933,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -133,6 +188,11 @@
       "status": "downloaded",
       "bytes": 223914,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -144,6 +204,11 @@
       "status": "downloaded",
       "bytes": 244202,
       "placemarks": 29,
+      "geometryCounts": {
+        "Point": 19,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -155,6 +220,11 @@
       "status": "downloaded",
       "bytes": 228156,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -166,6 +236,11 @@
       "status": "downloaded",
       "bytes": 196091,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -177,6 +252,11 @@
       "status": "downloaded",
       "bytes": 205959,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -188,6 +268,11 @@
       "status": "downloaded",
       "bytes": 209241,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -196,8 +281,15 @@
         "Sierra Gorda"
       ],
       "file": "data/sierra-gorda.kml",
-      "status": "already imported",
-      "placemarks": null
+      "status": "downloaded",
+      "bytes": 258445,
+      "placemarks": 6,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 2
+      },
+      "contentType": "text/xml; charset=utf-8"
     },
     {
       "mapId": "1HXhoLWwTu-ptxW0L75UyBliy6txdxVQ",
@@ -208,6 +300,11 @@
       "status": "downloaded",
       "bytes": 111672,
       "placemarks": 19,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 8
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -219,6 +316,11 @@
       "status": "downloaded",
       "bytes": 205955,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -230,6 +332,11 @@
       "status": "downloaded",
       "bytes": 206006,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -241,6 +348,11 @@
       "status": "downloaded",
       "bytes": 206005,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -252,6 +364,11 @@
       "status": "downloaded",
       "bytes": 206012,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -263,6 +380,11 @@
       "status": "downloaded",
       "bytes": 790203,
       "placemarks": 15,
+      "geometryCounts": {
+        "Point": 5,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -274,6 +396,11 @@
       "status": "downloaded",
       "bytes": 206005,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -285,6 +412,11 @@
       "status": "downloaded",
       "bytes": 223939,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 11,
+        "LineString": 0,
+        "Polygon": 11
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -297,6 +429,11 @@
       "status": "downloaded",
       "bytes": 214029,
       "placemarks": 21,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -308,6 +445,11 @@
       "status": "downloaded",
       "bytes": 111668,
       "placemarks": 19,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 8
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -319,6 +461,11 @@
       "status": "downloaded",
       "bytes": 118928,
       "placemarks": 10,
+      "geometryCounts": {
+        "Point": 1,
+        "LineString": 0,
+        "Polygon": 9
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -330,6 +477,11 @@
       "status": "downloaded",
       "bytes": 111691,
       "placemarks": 19,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 8
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -341,6 +493,11 @@
       "status": "downloaded",
       "bytes": 205965,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -352,6 +509,11 @@
       "status": "downloaded",
       "bytes": 135058,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 5,
+        "LineString": 0,
+        "Polygon": 9
+      },
       "contentType": "text/xml; charset=utf-8"
     },
     {
@@ -363,6 +525,11 @@
       "status": "downloaded",
       "bytes": 135165,
       "placemarks": 14,
+      "geometryCounts": {
+        "Point": 5,
+        "LineString": 0,
+        "Polygon": 9
+      },
       "contentType": "text/xml; charset=utf-8"
     }
   ]
