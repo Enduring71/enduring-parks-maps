@@ -20,3 +20,11 @@ button:hover { background: #1e4d39; }
 .map-credit { padding: 8px 12px; font-size: .78rem; color: #53635a; }
 footer { max-width: 1180px; margin: 0 auto; padding: 16px 24px 28px; color: #68766d; font-size: .85rem; }
 @media (max-width: 560px) { main { padding: 22px 14px 12px; } .site-header { padding: 18px 14px; } .search-row { flex-direction: column; } button { padding: 12px; } #map { min-height: 340px; height: 58vh; } }
+
+/* Visible point symbols for imported Google My Maps landmarks. */
+.landmark-marker-icon {
+  background: #b66a1d;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .55);
+}
