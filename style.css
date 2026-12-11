@@ -1,0 +1,22 @@
+:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #24342d; background: #f5f6f2; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.site-header { background: #234638; color: #fff; padding: 22px max(24px, calc((100vw - 1180px) / 2)); }
+.brand { font-size: 1.15rem; font-weight: 700; letter-spacing: .14em; }
+.subtitle { margin-top: 5px; color: #dce8df; font-size: .95rem; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 24px 18px; }
+.intro { max-width: 720px; margin-bottom: 20px; }
+h1 { margin: 0 0 10px; font-size: clamp(1.7rem, 4vw, 2.3rem); }
+p { line-height: 1.5; }
+form { margin-top: 20px; }
+label { display: block; font-weight: 700; margin-bottom: 8px; }
+.search-row { display: flex; gap: 9px; max-width: 520px; }
+input { flex: 1; min-width: 0; border: 1px solid #aab7ad; border-radius: 6px; padding: 12px; font-size: 1rem; background: #fff; }
+button { border: 0; border-radius: 6px; padding: 0 20px; color: #fff; background: #28634b; font-weight: 700; font-size: 1rem; cursor: pointer; }
+button:hover { background: #1e4d39; }
+#status { min-height: 1.5em; margin: 12px 0 0; color: #52635a; }
+.map-section { border: 1px solid #d5ddd6; border-radius: 9px; overflow: hidden; background: #fff; }
+#map { height: min(68vh, 680px); min-height: 390px; width: 100%; }
+.map-credit { padding: 8px 12px; font-size: .78rem; color: #53635a; }
+footer { max-width: 1180px; margin: 0 auto; padding: 16px 24px 28px; color: #68766d; font-size: .85rem; }
+@media (max-width: 560px) { main { padding: 22px 14px 12px; } .site-header { padding: 18px 14px; } .search-row { flex-direction: column; } button { padding: 12px; } #map { min-height: 340px; height: 58vh; } }
