@@ -1,7 +1,7 @@
 {
   "source": "Google My Maps KML export",
-  "protectedAreaRecords": 34,
-  "uniqueGoogleMaps": 33,
+  "protectedAreaRecords": 38,
+  "uniqueGoogleMaps": 37,
   "results": [
     {
       "mapId": "10rogH0--8QQd3dsP0aqKLNcRvUPGYY8",
@@ -529,6 +529,70 @@
         "Point": 5,
         "LineString": 0,
         "Polygon": 9
+      },
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A",
+      "names": [
+        "Yucatán regional map"
+      ],
+      "file": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+      "status": "downloaded",
+      "bytes": 111641,
+      "placemarks": 19,
+      "geometryCounts": {
+        "Point": 12,
+        "LineString": 0,
+        "Polygon": 8
+      },
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1BVtBnjWkGDfvKqm69qzchNyOhhKVi98",
+      "names": [
+        "Regional map 2"
+      ],
+      "file": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+      "status": "downloaded",
+      "bytes": 147589,
+      "placemarks": 17,
+      "geometryCounts": {
+        "Point": 8,
+        "LineString": 0,
+        "Polygon": 9
+      },
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1DOIN05MgWswhgZ4P07tosplAwqqIBcI",
+      "names": [
+        "Regional map 3"
+      ],
+      "file": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "status": "downloaded",
+      "bytes": 261223,
+      "placemarks": 34,
+      "geometryCounts": {
+        "Point": 24,
+        "LineString": 0,
+        "Polygon": 11
+      },
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE",
+      "names": [
+        "Regional map 4"
+      ],
+      "file": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml",
+      "status": "downloaded",
+      "bytes": 205974,
+      "placemarks": 14,
+      "geometryCounts": {
+        "Point": 4,
+        "LineString": 0,
+        "Polygon": 10
       },
       "contentType": "text/xml; charset=utf-8"
     }
