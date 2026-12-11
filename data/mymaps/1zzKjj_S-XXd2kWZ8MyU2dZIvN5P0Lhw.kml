@@ -1,0 +1,2214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Calakmul</name>
+    <description/>
+    <Style id="icon-1596-097138-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-097138-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-097138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-097138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-097138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1596-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-0288D1-normal">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-highlight">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-0288D1">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-0288D1-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-0288D1-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-097138-1801-87-normal">
+      <LineStyle>
+        <color>ff387109</color>
+        <width>1.801</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>57387109</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-097138-1801-87-highlight">
+      <LineStyle>
+        <color>ff387109</color>
+        <width>2.7015</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>57387109</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-097138-1801-87">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-097138-1801-87-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-097138-1801-87-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-9C27B0-4901-87-normal">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>4.901</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>57b0279c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-9C27B0-4901-87-highlight">
+      <LineStyle>
+        <color>ffb0279c</color>
+        <width>7.3515</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>57b0279c</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-9C27B0-4901-87">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-9C27B0-4901-87-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-9C27B0-4901-87-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>WDPA_WDOECM_Jan2024_Public_902601_shp-polygons</name>
+      <Placemark>
+        <name/>
+        <description><![CDATA[Descripción: <br>WDPAID: 902601<br>WDPA_PID: 902601<br>PA_DEF: 1<br>NAME: Ría Lagartos<br>ORIG_NAME: Ría Lagartos<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 603.478<br>GIS_AREA: 606.893<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <styleUrl>#poly-9C27B0-4901-87</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value/>
+          </Data>
+          <Data name="WDPAID">
+            <value>902601</value>
+          </Data>
+          <Data name="WDPA_PID">
+            <value>902601</value>
+          </Data>
+          <Data name="PA_DEF">
+            <value>1</value>
+          </Data>
+          <Data name="NAME">
+            <value>Ría Lagartos</value>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value>Ría Lagartos</value>
+          </Data>
+          <Data name="DESIG">
+            <value>UNESCO-MAB Biosphere Reserve</value>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value>UNESCO-MAB Biosphere Reserve</value>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value>International</value>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="INT_CRIT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="MARINE">
+            <value>0</value>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="REP_AREA">
+            <value>603.478</value>
+          </Data>
+          <Data name="GIS_AREA">
+            <value>606.893</value>
+          </Data>
+          <Data name="NO_TAKE">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="STATUS">
+            <value>Designated</value>
+          </Data>
+          <Data name="STATUS_YR">
+            <value>2004</value>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value>Federal or national ministry or agency</value>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value>Not Reported</value>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value>Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas</value>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value>Not Reported</value>
+          </Data>
+          <Data name="VERIF">
+            <value>State Verified</value>
+          </Data>
+          <Data name="METADATAID">
+            <value>1850</value>
+          </Data>
+          <Data name="SUB_LOC">
+            <value>MX-YUC</value>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value>MEX</value>
+          </Data>
+          <Data name="ISO3">
+            <value>MEX</value>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value>Not Applicable</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -87.936341,21.602486,0
+                -87.937184,21.602844,0
+                -87.939222,21.603376,0
+                -87.941794,21.604046,0
+                -87.947937,21.605908,0
+                -87.95559,21.607969,0
+                -87.958398,21.608624,0
+                -87.961284,21.609572,0
+                -87.96339,21.609601,0
+                -87.973576,21.609744,0
+                -87.990752,21.609985,0
+                -87.990837,21.609986,0
+                -87.991309,21.609992,0
+                -87.991594,21.609996,0
+                -88.007659,21.6102,0
+                -88.042726,21.61083,0
+                -88.050608,21.611585,0
+                -88.05073,21.611597,0
+                -88.068381,21.613851,0
+                -88.0684,21.61386,0
+                -88.068463,21.613861,0
+                -88.084117,21.61586,0
+                -88.106962,21.621671,0
+                -88.112942,21.622397,0
+                -88.115338,21.622861,0
+                -88.123075,21.623858,0
+                -88.128581,21.624296,0
+                -88.129024,21.624349,0
+                -88.138681,21.625521,0
+                -88.154109,21.621801,0
+                -88.173752,21.613985,0
+                -88.175747,21.612856,0
+                -88.175912,21.612763,0
+                -88.175914,21.612762,0
+                -88.176066,21.612676,0
+                -88.19485,21.602043,0
+                -88.196412,21.601159,0
+                -88.208267,21.594448,0
+                -88.209367,21.593825,0
+                -88.221436,21.586993,0
+                -88.229647,21.581653,0
+                -88.229999,21.581424,0
+                -88.232674,21.579684,0
+                -88.239709,21.57796,0
+                -88.242592,21.576268,0
+                -88.240268,21.575562,0
+                -88.238751,21.573832,0
+                -88.23283,21.568313,0
+                -88.233668,21.562954,0
+                -88.232669,21.562954,0
+                -88.233424,21.558394,0
+                -88.234667,21.553954,0
+                -88.228708,21.552354,0
+                -88.224588,21.552394,0
+                -88.199464,21.555634,0
+                -88.167629,21.571592,0
+                -88.166225,21.572113,0
+                -88.159992,21.572554,0
+                -88.159466,21.574712,0
+                -88.157986,21.578992,0
+                -88.152226,21.581033,0
+                -88.153227,21.586392,0
+                -88.136266,21.581792,0
+                -88.126988,21.579393,0
+                -88.115711,21.576513,0
+                -88.10963,21.574793,0
+                -88.105426,21.572795,0
+                -88.102427,21.572114,0
+                -88.100825,21.571395,0
+                -88.082788,21.563955,0
+                -88.069184,21.561236,0
+                -88.068146,21.559115,0
+                -88.067862,21.551995,0
+                -88.052504,21.553237,0
+                -88.044425,21.552276,0
+                -88.044302,21.547836,0
+                -88.040861,21.547398,0
+                -88.041301,21.534358,0
+                -88.028697,21.533199,0
+                -88.027783,21.542477,0
+                -87.99786,21.539758,0
+                -87.998461,21.53352,0
+                -87.988703,21.532839,0
+                -87.95614,21.530839,0
+                -87.936021,21.5296,0
+                -87.936696,21.505043,0
+                -87.881694,21.500124,0
+                -87.88245,21.506963,0
+                -87.859653,21.504884,0
+                -87.859614,21.497086,0
+                -87.862006,21.474926,0
+                -87.847609,21.476246,0
+                -87.815008,21.475328,0
+                -87.815648,21.468849,0
+                -87.796482,21.467768,0
+                -87.793929,21.489567,0
+                -87.777694,21.489688,0
+                -87.760245,21.489608,0
+                -87.760842,21.443931,0
+                -87.719161,21.443213,0
+                -87.719801,21.432174,0
+                -87.691556,21.429174,0
+                -87.690077,21.445532,0
+                -87.619755,21.440415,0
+                -87.620957,21.416096,0
+                -87.601677,21.415658,0
+                -87.603193,21.392739,0
+                -87.589513,21.387698,0
+                -87.583989,21.3845,0
+                -87.514025,21.384261,0
+                -87.514923,21.487055,0
+                -87.542004,21.488789,0
+                -87.581225,21.495613,0
+                -87.624136,21.506389,0
+                -87.669556,21.515607,0
+                -87.684291,21.518572,0
+                -87.684656,21.518645,0
+                -87.68667,21.519051,0
+                -87.687842,21.519287,0
+                -87.716426,21.525038,0
+                -87.718315,21.525418,0
+                -87.71904,21.525564,0
+                -87.72034,21.525917,0
+                -87.724451,21.527035,0
+                -87.766927,21.538581,0
+                -87.767036,21.538613,0
+                -87.767056,21.538616,0
+                -87.77896,21.541852,0
+                -87.779353,21.541958,0
+                -87.780347,21.542229,0
+                -87.783021,21.542955,0
+                -87.798628,21.547198,0
+                -87.808302,21.551094,0
+                -87.809074,21.551405,0
+                -87.869297,21.575661,0
+                -87.884801,21.583619,0
+                -87.896695,21.587296,0
+                -87.898022,21.587707,0
+                -87.898283,21.587787,0
+                -87.905214,21.58993,0
+                -87.910933,21.591698,0
+                -87.912413,21.592327,0
+                -87.916804,21.594191,0
+                -87.928781,21.599276,0
+                -87.929297,21.599618,0
+                -87.933013,21.601073,0
+                -87.936341,21.602486,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Rio Lagartos Xplore</name>
+        <description><![CDATA[Descripción: https://www.viajaturismocomunitario.com/rio-lagartos-xplore<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value>https://www.viajaturismocomunitario.com/rio-lagartos-xplore</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -88.1550198743809,21.5969931708347,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Punta Nichili San Felipe y Naturaleza</name>
+        <description><![CDATA[Descripción: https://www.viajaturismocomunitario.com/punta-nichili-san-felipe<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-9C27B0</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value>https://www.viajaturismocomunitario.com/punta-nichili-san-felipe</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -88.2320246099256,21.5680631825562,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>19.930125624606863, -88.80604190537635</name>
+        <description><![CDATA[Descripción: <br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1899-0288D1</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value/>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -88.8060419053763,19.9301256246069,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Calakmul</name>
+      <Placemark>
+        <name>Calakmul</name>
+        <description><![CDATA[description: <br>WDPAID: 61401<br>WDPA_PID: 61401<br>PA_DEF: 1<br>NAME: Región de Calakmul<br>ORIG_NAME: Región de Calakmul<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 13717.7<br>GIS_AREA: 13795.8<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1993<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: National Commission of Natural Protected Areas and the Ministry of Environment and Sustainable Use<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CAM<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <styleUrl>#poly-097138-1801-87</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value/>
+          </Data>
+          <Data name="WDPAID">
+            <value>61401</value>
+          </Data>
+          <Data name="WDPA_PID">
+            <value>61401</value>
+          </Data>
+          <Data name="PA_DEF">
+            <value>1</value>
+          </Data>
+          <Data name="NAME">
+            <value>Región de Calakmul</value>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value>Región de Calakmul</value>
+          </Data>
+          <Data name="DESIG">
+            <value>UNESCO-MAB Biosphere Reserve</value>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value>UNESCO-MAB Biosphere Reserve</value>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value>International</value>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="INT_CRIT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="MARINE">
+            <value>0</value>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="REP_AREA">
+            <value>13717.7</value>
+          </Data>
+          <Data name="GIS_AREA">
+            <value>13795.8</value>
+          </Data>
+          <Data name="NO_TAKE">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="STATUS">
+            <value>Designated</value>
+          </Data>
+          <Data name="STATUS_YR">
+            <value>1993</value>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value>Federal or national ministry or agency</value>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value>Not Reported</value>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value>National Commission of Natural Protected Areas and the Ministry of Environment and Sustainable Use</value>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value>Not Reported</value>
+          </Data>
+          <Data name="VERIF">
+            <value>State Verified</value>
+          </Data>
+          <Data name="METADATAID">
+            <value>1850</value>
+          </Data>
+          <Data name="SUB_LOC">
+            <value>MX-CAM</value>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value>MEX</value>
+          </Data>
+          <Data name="ISO3">
+            <value>MEX</value>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value>Not Applicable</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <tessellate>1</tessellate>
+                <coordinates>
+                  -89.667408,19.192858,0
+                  -89.666398,19.070974,0
+                  -89.589952,19.065463,0
+                  -89.667088,19.066743,0
+                  -89.94755,19.071114,0
+                  -90.012476,19.083669,0
+                  -90.014354,19.049922,0
+                  -90.151063,19.056467,0
+                  -90.16999,19.057365,0
+                  -90.175402,18.982159,0
+                  -90.15627,18.98058,0
+                  -90.062701,18.972824,0
+                  -90.068082,18.927191,0
+                  -90.062421,18.926722,0
+                  -90.061705,18.763519,0
+                  -90.067562,18.710316,0
+                  -90.121354,18.716295,0
+                  -90.124833,18.688729,0
+                  -90.139252,18.689897,0
+                  -90.139434,18.688126,0
+                  -90.139789,18.688111,0
+                  -90.146039,18.623934,0
+                  -90.075227,18.593062,0
+                  -90.088197,18.438812,0
+                  -90.149209,18.452912,0
+                  -90.148457,18.461812,0
+                  -90.220761,18.466126,0
+                  -90.266363,18.47311,0
+                  -90.266889,18.484107,0
+                  -90.355899,18.482732,0
+                  -90.355305,18.46719,0
+                  -90.399237,18.466334,0
+                  -90.436993,18.188047,0
+                  -90.24183,18.188453,0
+                  -90.241801,18.18848,0
+                  -90.303308,17.814076,0
+                  -90.245688,17.814537,0
+                  -90.129353,17.815416,0
+                  -90.128855,17.815418,0
+                  -90.127759,17.815427,0
+                  -90.123366,17.815452,0
+                  -90.115626,17.81544,0
+                  -90.105582,17.815438,0
+                  -90.102453,17.815442,0
+                  -90.096868,17.81545,0
+                  -90.095433,17.815455,0
+                  -90.093008,17.815448,0
+                  -90.084689,17.815498,0
+                  -90.079156,17.815522,0
+                  -90.078719,17.815529,0
+                  -90.072891,17.815558,0
+                  -90.069464,17.815558,0
+                  -90.051158,17.815565,0
+                  -90.050099,17.815572,0
+                  -90.041518,17.81567,0
+                  -90.03872,17.815659,0
+                  -90.03769,17.815648,0
+                  -90.034323,17.815637,0
+                  -90.030323,17.815609,0
+                  -90.02997,17.815615,0
+                  -90.025613,17.815637,0
+                  -90.024779,17.815641,0
+                  -90.021429,17.815657,0
+                  -90.019539,17.815668,0
+                  -90.019127,17.815674,0
+                  -90.017556,17.815681,0
+                  -90.009487,17.815715,0
+                  -90.000089,17.815854,0
+                  -89.997499,17.81589,0
+                  -89.989303,17.81589,0
+                  -89.988044,17.815882,0
+                  -89.985053,17.815882,0
+                  -89.981584,17.815881,0
+                  -89.979234,17.815881,0
+                  -89.978813,17.815878,0
+                  -89.97711,17.815877,0
+                  -89.974518,17.815872,0
+                  -89.969458,17.815867,0
+                  -89.958379,17.815855,0
+                  -89.95227,17.815857,0
+                  -89.945755,17.815847,0
+                  -89.931965,17.815829,0
+                  -89.897059,17.81579,0
+                  -89.880308,17.815768,0
+                  -89.87781,17.815768,0
+                  -89.875013,17.815764,0
+                  -89.865891,17.815744,0
+                  -89.860375,17.815744,0
+                  -89.856079,17.815735,0
+                  -89.855335,17.815737,0
+                  -89.853211,17.815731,0
+                  -89.852636,17.815731,0
+                  -89.851429,17.815729,0
+                  -89.850488,17.815726,0
+                  -89.849855,17.815726,0
+                  -89.848001,17.815726,0
+                  -89.845969,17.81572,0
+                  -89.835011,17.815708,0
+                  -89.833732,17.815699,0
+                  -89.832535,17.815698,0
+                  -89.830101,17.815697,0
+                  -89.827641,17.815688,0
+                  -89.816516,17.815677,0
+                  -89.81457,17.815669,0
+                  -89.808589,17.815656,0
+                  -89.786574,17.815619,0
+                  -89.780175,17.815611,0
+                  -89.771589,17.815597,0
+                  -89.762982,17.815575,0
+                  -89.761139,17.815574,0
+                  -89.759777,17.815575,0
+                  -89.758895,17.815569,0
+                  -89.756379,17.81556,0
+                  -89.752424,17.815552,0
+                  -89.749672,17.815555,0
+                  -89.747356,17.815542,0
+                  -89.746061,17.815543,0
+                  -89.743728,17.815539,0
+                  -89.742854,17.815533,0
+                  -89.735396,17.815521,0
+                  -89.734231,17.815519,0
+                  -89.733067,17.815517,0
+                  -89.731212,17.815516,0
+                  -89.723039,17.815495,0
+                  -89.720814,17.81549,0
+                  -89.71956,17.815489,0
+                  -89.718792,17.815482,0
+                  -89.716525,17.815477,0
+                  -89.713613,17.815472,0
+                  -89.703569,17.815449,0
+                  -89.691215,17.815421,0
+                  -89.682913,17.815409,0
+                  -89.682363,17.815407,0
+                  -89.681654,17.815399,0
+                  -89.681025,17.815398,0
+                  -89.674554,17.815388,0
+                  -89.672942,17.815383,0
+                  -89.671383,17.815377,0
+                  -89.670924,17.815374,0
+                  -89.666559,17.815362,0
+                  -89.665294,17.81537,0
+                  -89.664412,17.815364,0
+                  -89.663292,17.81537,0
+                  -89.662122,17.815341,0
+                  -89.661053,17.815364,0
+                  -89.659209,17.815371,0
+                  -89.655881,17.815372,0
+                  -89.654955,17.815375,0
+                  -89.654029,17.815379,0
+                  -89.645489,17.815386,0
+                  -89.640519,17.81539,0
+                  -89.637861,17.81539,0
+                  -89.63242,17.8154,0
+                  -89.628089,17.815404,0
+                  -89.6278,17.815399,0
+                  -89.62546,17.815403,0
+                  -89.620501,17.815407,0
+                  -89.616191,17.81541,0
+                  -89.613021,17.815417,0
+                  -89.610722,17.815411,0
+                  -89.604044,17.815419,0
+                  -89.598038,17.815427,0
+                  -89.595229,17.815428,0
+                  -89.591476,17.815433,0
+                  -89.588876,17.815431,0
+                  -89.582526,17.815434,0
+                  -89.582091,17.815439,0
+                  -89.580596,17.815441,0
+                  -89.580192,17.815437,0
+                  -89.578231,17.815436,0
+                  -89.576738,17.815438,0
+                  -89.570065,17.815444,0
+                  -89.569545,17.815442,0
+                  -89.568508,17.815447,0
+                  -89.568075,17.815444,0
+                  -89.56424,17.815449,0
+                  -89.563058,17.815446,0
+                  -89.556397,17.815452,0
+                  -89.555909,17.81545,0
+                  -89.554561,17.815449,0
+                  -89.552259,17.815452,0
+                  -89.551869,17.815448,0
+                  -89.551257,17.815456,0
+                  -89.550778,17.815453,0
+                  -89.550574,17.815456,0
+                  -89.550122,17.815453,0
+                  -89.549713,17.815449,0
+                  -89.549013,17.815449,0
+                  -89.548401,17.815457,0
+                  -89.547816,17.815456,0
+                  -89.547168,17.815455,0
+                  -89.546753,17.815452,0
+                  -89.546378,17.815457,0
+                  -89.545983,17.815453,0
+                  -89.544919,17.815457,0
+                  -89.544514,17.815454,0
+                  -89.544185,17.815458,0
+                  -89.543931,17.815452,0
+                  -89.543498,17.815458,0
+                  -89.542896,17.815457,0
+                  -89.540188,17.815456,0
+                  -89.539899,17.81546,0
+                  -89.539594,17.815454,0
+                  -89.538517,17.815459,0
+                  -89.538221,17.815454,0
+                  -89.537545,17.815454,0
+                  -89.537389,17.815456,0
+                  -89.536085,17.815455,0
+                  -89.535798,17.815459,0
+                  -89.535127,17.815458,0
+                  -89.534099,17.815463,0
+                  -89.533512,17.815461,0
+                  -89.530687,17.815462,0
+                  -89.529865,17.815463,0
+                  -89.529636,17.815457,0
+                  -89.529178,17.815463,0
+                  -89.528921,17.815457,0
+                  -89.528673,17.815461,0
+                  -89.528063,17.815459,0
+                  -89.527834,17.815462,0
+                  -89.526794,17.815458,0
+                  -89.525475,17.815457,0
+                  -89.524764,17.815457,0
+                  -89.523588,17.815463,0
+                  -89.523214,17.815459,0
+                  -89.522853,17.815464,0
+                  -89.522655,17.815457,0
+                  -89.522375,17.815461,0
+                  -89.521862,17.815458,0
+                  -89.520335,17.81546,0
+                  -89.520021,17.815464,0
+                  -89.519577,17.815461,0
+                  -89.519181,17.815457,0
+                  -89.514934,17.815466,0
+                  -89.512911,17.815465,0
+                  -89.50582,17.815466,0
+                  -89.492608,17.815463,0
+                  -89.485907,17.815467,0
+                  -89.484842,17.815463,0
+                  -89.476893,17.815464,0
+                  -89.47604,17.815466,0
+                  -89.47246,17.815466,0
+                  -89.471336,17.815462,0
+                  -89.466836,17.815465,0
+                  -89.462845,17.81547,0
+                  -89.461381,17.815471,0
+                  -89.46063,17.815471,0
+                  -89.459557,17.815466,0
+                  -89.454058,17.815463,0
+                  -89.453386,17.815463,0
+                  -89.450599,17.815462,0
+                  -89.449771,17.815463,0
+                  -89.447882,17.815468,0
+                  -89.445406,17.815463,0
+                  -89.44349,17.815469,0
+                  -89.442611,17.815462,0
+                  -89.440994,17.815464,0
+                  -89.440515,17.815461,0
+                  -89.439636,17.815463,0
+                  -89.432124,17.815466,0
+                  -89.431813,17.815461,0
+                  -89.43067,17.815466,0
+                  -89.429462,17.815463,0
+                  -89.42925,17.815466,0
+                  -89.42729,17.815463,0
+                  -89.426866,17.81546,0
+                  -89.42649,17.815464,0
+                  -89.425054,17.815464,0
+                  -89.423994,17.815459,0
+                  -89.423088,17.815461,0
+                  -89.420107,17.815462,0
+                  -89.4177,17.815465,0
+                  -89.416269,17.815464,0
+                  -89.415959,17.815459,0
+                  -89.41565,17.815463,0
+                  -89.41255,17.815456,0
+                  -89.412257,17.81546,0
+                  -89.41035,17.815456,0
+                  -89.409954,17.815461,0
+                  -89.408704,17.815458,0
+                  -89.408169,17.815456,0
+                  -89.405912,17.815457,0
+                  -89.404421,17.815457,0
+                  -89.403881,17.815454,0
+                  -89.402934,17.815457,0
+                  -89.402216,17.815457,0
+                  -89.401726,17.815454,0
+                  -89.40122,17.81546,0
+                  -89.400714,17.815457,0
+                  -89.399996,17.815457,0
+                  -89.399751,17.81546,0
+                  -89.398984,17.815451,0
+                  -89.397726,17.815458,0
+                  -89.396583,17.815454,0
+                  -89.387481,17.815448,0
+                  -89.382555,17.815445,0
+                  -89.381935,17.815452,0
+                  -89.380059,17.815448,0
+                  -89.379069,17.815451,0
+                  -89.378802,17.815445,0
+                  -89.37865,17.815447,0
+                  -89.378492,17.815449,0
+                  -89.37801,17.815446,0
+                  -89.377135,17.815447,0
+                  -89.376367,17.815448,0
+                  -89.374135,17.815448,0
+                  -89.368422,17.815445,0
+                  -89.36736,17.815439,0
+                  -89.366527,17.81544,0
+                  -89.363475,17.815441,0
+                  -89.359799,17.81544,0
+                  -89.359533,17.815435,0
+                  -89.358953,17.815433,0
+                  -89.358224,17.815432,0
+                  -89.357644,17.815439,0
+                  -89.356079,17.81544,0
+                  -89.355626,17.815437,0
+                  -89.354758,17.815438,0
+                  -89.350921,17.81543,0
+                  -89.350494,17.815435,0
+                  -89.349807,17.815434,0
+                  -89.348572,17.815431,0
+                  -89.347245,17.815429,0
+                  -89.346513,17.815429,0
+                  -89.345613,17.815431,0
+                  -89.345277,17.815426,0
+                  -89.343585,17.815428,0
+                  -89.342076,17.815428,0
+                  -89.341078,17.815422,0
+                  -89.338688,17.815423,0
+                  -89.337155,17.815423,0
+                  -89.334232,17.815422,0
+                  -89.33333,17.815424,0
+                  -89.332499,17.815425,0
+                  -89.331956,17.815422,0
+                  -89.331147,17.815423,0
+                  -89.330497,17.815422,0
+                  -89.329846,17.81542,0
+                  -89.328864,17.815423,0
+                  -89.326927,17.815428,0
+                  -89.325606,17.815444,0
+                  -89.328616,17.871057,0
+                  -89.314469,17.871225,0
+                  -89.312666,17.914158,0
+                  -89.345684,17.913763,0
+                  -89.320036,17.936655,0
+                  -89.346196,17.952601,0
+                  -89.362852,17.96324,0
+                  -89.32276,17.964627,0
+                  -89.324343,18.01339,0
+                  -89.351715,18.01306,0
+                  -89.351296,17.981447,0
+                  -89.393702,17.976412,0
+                  -89.394924,18.06673,0
+                  -89.416639,18.066459,0
+                  -89.414158,18.023131,0
+                  -89.474692,18.031399,0
+                  -89.477709,18.111751,0
+                  -89.468278,18.112776,0
+                  -89.465871,18.210358,0
+                  -89.498954,18.210833,0
+                  -89.487159,18.245309,0
+                  -89.482119,18.289633,0
+                  -89.466484,18.287126,0
+                  -89.462998,18.341364,0
+                  -89.490484,18.345523,0
+                  -89.488101,18.377166,0
+                  -89.465364,18.374753,0
+                  -89.447932,18.412913,0
+                  -89.483917,18.415155,0
+                  -89.485484,18.392554,0
+                  -89.537504,18.391866,0
+                  -89.535236,18.430733,0
+                  -89.499255,18.428953,0
+                  -89.499029,18.47863,0
+                  -89.49341,18.482768,0
+                  -89.494433,18.553201,0
+                  -89.506753,18.553941,0
+                  -89.506488,18.600456,0
+                  -89.441127,18.599961,0
+                  -89.438799,18.702048,0
+                  -89.337368,18.700632,0
+                  -89.338028,18.748492,0
+                  -89.375956,18.748917,0
+                  -89.375801,18.805367,0
+                  -89.421819,18.807033,0
+                  -89.421058,18.853102,0
+                  -89.347054,18.852244,0
+                  -89.346023,18.846386,0
+                  -89.257761,18.843413,0
+                  -89.260038,18.800935,0
+                  -89.30176,18.800425,0
+                  -89.303189,18.766086,0
+                  -89.232998,18.764228,0
+                  -89.232181,18.774174,0
+                  -89.232068,18.837401,0
+                  -89.154257,18.835607,0
+                  -89.151152,19.147256,0
+                  -89.250512,19.150583,0
+                  -89.251418,19.006968,0
+                  -89.358709,19.006534,0
+                  -89.358617,19.033629,0
+                  -89.51705,19.037641,0
+                  -89.511379,19.18242,0
+                  -89.667408,19.192858,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+            <innerBoundaryIs>
+              <LinearRing>
+                <tessellate>1</tessellate>
+                <coordinates>
+                  -89.685441,18.514308,0
+                  -89.685441,18.514306,0
+                  -89.680127,18.415785,0
+                  -89.680123,18.41578,0
+                  -89.680119,18.415641,0
+                  -89.576644,18.415724,0
+                  -89.57575,18.482568,0
+                  -89.527477,18.482316,0
+                  -89.528981,18.520228,0
+                  -89.594315,18.521147,0
+                  -89.595016,18.504882,0
+                  -89.647079,18.505062,0
+                  -89.645423,18.551142,0
+                  -89.675239,18.550721,0
+                  -89.677516,18.514567,0
+                  -89.685441,18.514308,0
+                </coordinates>
+              </LinearRing>
+            </innerBoundaryIs>
+          </Polygon>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <tessellate>1</tessellate>
+                <coordinates>
+                  -89.341962,19.682612,0
+                  -89.343801,19.653529,0
+                  -89.318014,19.652505,0
+                  -89.327837,19.509529,0
+                  -89.155199,19.256097,0
+                  -89.149279,19.135706,0
+                  -89.106127,19.13294,0
+                  -89.102657,19.203533,0
+                  -89.010501,19.190011,0
+                  -89.013209,19.155912,0
+                  -88.982393,19.152991,0
+                  -88.977748,19.182308,0
+                  -88.918299,19.185214,0
+                  -88.91791,19.205582,0
+                  -88.845331,19.201491,0
+                  -88.846582,19.177694,0
+                  -88.802568,19.177298,0
+                  -88.804117,19.202439,0
+                  -88.752313,19.192189,0
+                  -88.750581,19.201167,0
+                  -88.697861,19.203604,0
+                  -88.693541,19.121829,0
+                  -88.668035,19.121864,0
+                  -88.666669,19.114974,0
+                  -88.656293,19.11541,0
+                  -88.656348,19.157205,0
+                  -88.670081,19.157329,0
+                  -88.670609,19.214998,0
+                  -88.716852,19.216734,0
+                  -88.717905,19.229973,0
+                  -88.81602,19.229792,0
+                  -88.816775,19.245409,0
+                  -88.926662,19.245604,0
+                  -88.922925,19.31434,0
+                  -88.912153,19.387781,0
+                  -88.974943,19.388607,0
+                  -88.995871,19.457576,0
+                  -89.013228,19.460906,0
+                  -89.009421,19.490493,0
+                  -88.973761,19.50208,0
+                  -88.95957,19.482111,0
+                  -88.952567,19.481522,0
+                  -88.951582,19.559278,0
+                  -88.965033,19.559664,0
+                  -88.963767,19.534787,0
+                  -89.050971,19.53081,0
+                  -89.056105,19.515516,0
+                  -89.038588,19.489169,0
+                  -89.024725,19.461271,0
+                  -89.050215,19.464407,0
+                  -89.054564,19.437205,0
+                  -89.123778,19.442322,0
+                  -89.168089,19.439013,0
+                  -89.149061,19.483548,0
+                  -89.185232,19.48176,0
+                  -89.183188,19.549193,0
+                  -89.105803,19.551405,0
+                  -89.098097,19.576201,0
+                  -89.107619,19.577611,0
+                  -89.109557,19.582652,0
+                  -89.149367,19.582218,0
+                  -89.151709,19.564249,0
+                  -89.215857,19.572501,0
+                  -89.222502,19.639219,0
+                  -89.192526,19.635774,0
+                  -89.187551,19.67303,0
+                  -89.238539,19.67957,0
+                  -89.230901,19.692464,0
+                  -89.283002,19.699544,0
+                  -89.296178,19.6994,0
+                  -89.306875,19.690236,0
+                  -89.313833,19.700615,0
+                  -89.341962,19.682612,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+      <Placemark>
+        <name>El Centro Etnoecoturístico La Raíz del Futuro</name>
+        <description><![CDATA[description: Tent camping, hiking, birdwatching, regional food and culture. Call or write via Whatsapp at  +52 981 171 77 83  https://www.visitcalakmul.com/union-20-de-junio-community/.  Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Tent camping, hiking, birdwatching, regional food and culture. Call or write via Whatsapp at  +52 981 171 77 83  https://www.visitcalakmul.com/union-20-de-junio-community/.  Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -89.291194536458,18.8108486001948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Servicios Ecoturístico el Hormiguero</name>
+        <description><![CDATA[description: Cabins, camping, hiking, archaeology, local culture and cuisine.  Contact via Whatsapp at +529831195598.  https://www.visitcalakmul.com/eugenio-echeverria-castellot-ii-2/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Cabins, camping, hiking, archaeology, local culture and cuisine.  Contact via Whatsapp at +529831195598.  https://www.visitcalakmul.com/eugenio-echeverria-castellot-ii-2/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -89.4415790833703,18.3986846183565,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Valentín Natural, Servicios Ecoturístico</name>
+        <description><![CDATA[description: Camping, birdwatching and local cuisine.  Contact via Whatsapp at +52 981 171 77 83.  https://www.visitcalakmul.com/valentin-gomez-farias-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Camping, birdwatching and local cuisine.  Contact via Whatsapp at +52 981 171 77 83.  https://www.visitcalakmul.com/valentin-gomez-farias-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -89.4489742514697,18.5511837183041,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>20 de Noviembre</name>
+        <description><![CDATA[description: Archaeology, local arts and crafts workshops, local cuisine.  Contact via Whatsapp at +525565273428.  https://www.visitcalakmul.com/20-noviembre-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Archaeology, local arts and crafts workshops, local cuisine.  Contact via Whatsapp at +525565273428.  https://www.visitcalakmul.com/20-noviembre-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -89.3068306403285,18.4515484633059,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Grutas de Colón</name>
+        <description><![CDATA[description: Caving, local cuisine.  Contact via Whatsapp at +52 981 171 77 83.  https://www.visitcalakmul.com/cristobal-colon-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Caving, local cuisine.  Contact via Whatsapp at +52 981 171 77 83.  https://www.visitcalakmul.com/cristobal-colon-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -89.4540606,18.222902,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Campamento Yaax'che]]></name>
+        <description><![CDATA[description: Camping, caving, hiking, birdwatching, archaeology, local cuisine.  Contact via Whatsapp at +529831011921.  https://www.viajaturismocomunitario.com/en/campamento-yaax-che. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Camping, caving, hiking, birdwatching, archaeology, local cuisine.  Contact via Whatsapp at +529831011921.  https://www.viajaturismocomunitario.com/en/campamento-yaax-che. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -89.8932505870157,18.4881723710836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[Béej Ka'ax Ha KANTEMÓ 
+LA CUEVA DE LAS SERPIENTES COLGANTES]]></name>
+        <description><![CDATA[description: Cabins, camping, birdwatching, wildlife caving, local cuisine.   Contact via Whatsapp at +529979774920.  https://www.viajaturismocomunitario.com/en/beej-kaax-ha-kantemo.  Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value>Cabins, camping, birdwatching, wildlife caving, local cuisine.   Contact via Whatsapp at +529979774920.  https://www.viajaturismocomunitario.com/en/beej-kaax-ha-kantemo.  Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -88.8060419053763,19.9301256246069,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[KÍICHPAM K'ÁAX CENTRO ECOTURÍSTICO]]></name>
+        <description><![CDATA[description: Lodging, local cuisine, cenotes, nature & culture tours.  Contact via Whatsapp at ++529831129044. https://www.viajaturismocomunitario.com/en/kiichpam-kaax-centro-ecoturistico. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-097138</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value><![CDATA[Lodging, local cuisine, cenotes, nature & culture tours.  Contact via Whatsapp at ++529831129044. https://www.viajaturismocomunitario.com/en/kiichpam-kaax-centro-ecoturistico. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.]]></value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -88.5937744053893,19.4968004090999,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,369 @@
+{
+  "source": "Google My Maps KML export",
+  "protectedAreaRecords": 34,
+  "uniqueGoogleMaps": 33,
+  "results": [
+    {
+      "mapId": "10rogH0--8QQd3dsP0aqKLNcRvUPGYY8",
+      "names": [
+        "Lagunas de Montebello"
+      ],
+      "file": "data/mymaps/10rogH0--8QQd3dsP0aqKLNcRvUPGYY8.kml",
+      "status": "downloaded",
+      "bytes": 223922,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1lKEfSulWm9kUqjQKj0Yoke83j5G0EqM",
+      "names": [
+        "Montes Azules"
+      ],
+      "file": "data/mymaps/1lKEfSulWm9kUqjQKj0Yoke83j5G0EqM.kml",
+      "status": "downloaded",
+      "bytes": 225098,
+      "placemarks": 24,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc",
+      "names": [
+        "El Tepozteco"
+      ],
+      "file": "data/mymaps/1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc.kml",
+      "status": "downloaded",
+      "bytes": 28513,
+      "placemarks": 5,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1n7w14efw912lX3eWqci8Vv2FXBPFvEY",
+      "names": [
+        "Palenque"
+      ],
+      "file": "data/mymaps/1n7w14efw912lX3eWqci8Vv2FXBPFvEY.kml",
+      "status": "downloaded",
+      "bytes": 223909,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1eZ81Wc4Tj_5IZrvMB0YmzUSawRyAE34",
+      "names": [
+        "Isla Contoy"
+      ],
+      "file": "data/mymaps/1eZ81Wc4Tj_5IZrvMB0YmzUSawRyAE34.kml",
+      "status": "downloaded",
+      "bytes": 206003,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1HLkxB_z5tqmjZnSs_Ur_7NmZYegNcuI",
+      "names": [
+        "El Triunfo"
+      ],
+      "file": "data/mymaps/1HLkxB_z5tqmjZnSs_Ur_7NmZYegNcuI.kml",
+      "status": "downloaded",
+      "bytes": 147580,
+      "placemarks": 17,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "14vHdf3x5G-EHWahnTKY0nl9R7usqzGM",
+      "names": [
+        "Sian Ka'an"
+      ],
+      "file": "data/mymaps/14vHdf3x5G-EHWahnTKY0nl9R7usqzGM.kml",
+      "status": "downloaded",
+      "bytes": 111656,
+      "placemarks": 19,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1riO41quThSQvpkuSdzfx8APg3RAt-yk",
+      "names": [
+        "La Encrucijada"
+      ],
+      "file": "data/mymaps/1riO41quThSQvpkuSdzfx8APg3RAt-yk.kml",
+      "status": "downloaded",
+      "bytes": 143603,
+      "placemarks": 16,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "14wq0TgupeZ_YH3GNsP4gsTtgaQ7kxGI",
+      "names": [
+        "Pantanos de Centla"
+      ],
+      "file": "data/mymaps/14wq0TgupeZ_YH3GNsP4gsTtgaQ7kxGI.kml",
+      "status": "downloaded",
+      "bytes": 111677,
+      "placemarks": 19,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1zzKjj_S-XXd2kWZ8MyU2dZIvN5P0Lhw",
+      "names": [
+        "Region de Calakmul"
+      ],
+      "file": "data/mymaps/1zzKjj_S-XXd2kWZ8MyU2dZIvN5P0Lhw.kml",
+      "status": "downloaded",
+      "bytes": 77215,
+      "placemarks": 13,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1Fxn_H9h4xwwy4By0D9Eo4WR98H9GD6w",
+      "names": [
+        "Chan-Kin"
+      ],
+      "file": "data/mymaps/1Fxn_H9h4xwwy4By0D9Eo4WR98H9GD6w.kml",
+      "status": "downloaded",
+      "bytes": 223933,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1e1FA9nTM3DIMpUTSqTxZYmSEPxDr81k",
+      "names": [
+        "Lacan-Tun"
+      ],
+      "file": "data/mymaps/1e1FA9nTM3DIMpUTSqTxZYmSEPxDr81k.kml",
+      "status": "downloaded",
+      "bytes": 223914,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1CstMuOm9Tq9ksVsNHyxg0TWlcyASaK0",
+      "names": [
+        "Bonampak"
+      ],
+      "file": "data/mymaps/1CstMuOm9Tq9ksVsNHyxg0TWlcyASaK0.kml",
+      "status": "downloaded",
+      "bytes": 244202,
+      "placemarks": 29,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1v1fuWeznP10L2laQPlXG8fG_StsmXvU",
+      "names": [
+        "Yaxchilán"
+      ],
+      "file": "data/mymaps/1v1fuWeznP10L2laQPlXG8fG_StsmXvU.kml",
+      "status": "downloaded",
+      "bytes": 228156,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1V4dslg0bNryAqV5ky6TmOPHbx0gxQ8o",
+      "names": [
+        "Ría Celestun"
+      ],
+      "file": "data/mymaps/1V4dslg0bNryAqV5ky6TmOPHbx0gxQ8o.kml",
+      "status": "downloaded",
+      "bytes": 196091,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1sNDUXj6gF9MLmp-p6daie8EvnWPx_6I",
+      "names": [
+        "Ría Lagartos"
+      ],
+      "file": "data/mymaps/1sNDUXj6gF9MLmp-p6daie8EvnWPx_6I.kml",
+      "status": "downloaded",
+      "bytes": 205959,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1gEMratupdUZq1fH69ELCgnp3oSNbV8g",
+      "names": [
+        "Laguna de Términos"
+      ],
+      "file": "data/mymaps/1gEMratupdUZq1fH69ELCgnp3oSNbV8g.kml",
+      "status": "downloaded",
+      "bytes": 209241,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1i5kUIlmacDOPaFBjZkX3xztjy6CEB4Y",
+      "names": [
+        "Sierra Gorda"
+      ],
+      "file": "data/sierra-gorda.kml",
+      "status": "already imported",
+      "placemarks": null
+    },
+    {
+      "mapId": "1HXhoLWwTu-ptxW0L75UyBliy6txdxVQ",
+      "names": [
+        "Uaymil"
+      ],
+      "file": "data/mymaps/1HXhoLWwTu-ptxW0L75UyBliy6txdxVQ.kml",
+      "status": "downloaded",
+      "bytes": 111672,
+      "placemarks": 19,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1Nci9V8L8f00qcFBmqkgkoVkJT-lNaTg",
+      "names": [
+        "Yum Balam"
+      ],
+      "file": "data/mymaps/1Nci9V8L8f00qcFBmqkgkoVkJT-lNaTg.kml",
+      "status": "downloaded",
+      "bytes": 205955,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "12pU6mQzP1k3__TkN-h-w88pHyqfSvzY",
+      "names": [
+        "Banco Chinchorro"
+      ],
+      "file": "data/mymaps/12pU6mQzP1k3__TkN-h-w88pHyqfSvzY.kml",
+      "status": "downloaded",
+      "bytes": 206006,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1mSYQEkWPIIC3BVFMrS3fXz2LcC__1ow",
+      "names": [
+        "Arrecifes de Cozumel"
+      ],
+      "file": "data/mymaps/1mSYQEkWPIIC3BVFMrS3fXz2LcC__1ow.kml",
+      "status": "downloaded",
+      "bytes": 206005,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1ClwFD8B2EiKjJc76cvx6YvLFQFPwqI0",
+      "names": [
+        "Arrecife de Puerto Morelos"
+      ],
+      "file": "data/mymaps/1ClwFD8B2EiKjJc76cvx6YvLFQFPwqI0.kml",
+      "status": "downloaded",
+      "bytes": 206012,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1LDYgCeAwG6ue7946RUEx5idhuHvrdwU",
+      "names": [
+        "Tehuacán-Cuicatlán"
+      ],
+      "file": "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+      "status": "downloaded",
+      "bytes": 790203,
+      "placemarks": 15,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "14WJqNeTOq52JWQDCXTMtf6yCyzghF5A",
+      "names": [
+        "Arrecifes de Xcalak"
+      ],
+      "file": "data/mymaps/14WJqNeTOq52JWQDCXTMtf6yCyzghF5A.kml",
+      "status": "downloaded",
+      "bytes": 206005,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1et1dJL8rlpDmSFBR2O1fVjkf4NOSSds",
+      "names": [
+        "Cascada de Agua Azul"
+      ],
+      "file": "data/mymaps/1et1dJL8rlpDmSFBR2O1fVjkf4NOSSds.kml",
+      "status": "downloaded",
+      "bytes": 223939,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1YAmqarXrLzVbpfYjwbrKrROJccF8Pes",
+      "names": [
+        "Metzabok",
+        "Naha"
+      ],
+      "file": "data/mymaps/1YAmqarXrLzVbpfYjwbrKrROJccF8Pes.kml",
+      "status": "downloaded",
+      "bytes": 214029,
+      "placemarks": 21,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1wo3Mauho8d6uJKExdT5YyGxodF7FKkM",
+      "names": [
+        "Otoch Ma_Ax yetel Kooh"
+      ],
+      "file": "data/mymaps/1wo3Mauho8d6uJKExdT5YyGxodF7FKkM.kml",
+      "status": "downloaded",
+      "bytes": 111668,
+      "placemarks": 19,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1FxUD-4mrDrFrf4Ec7UIw2Sua3aMaJV0",
+      "names": [
+        "Playa de Escobilla"
+      ],
+      "file": "data/mymaps/1FxUD-4mrDrFrf4Ec7UIw2Sua3aMaJV0.kml",
+      "status": "downloaded",
+      "bytes": 118928,
+      "placemarks": 10,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1Z2tLbi8dcvV_k1GKsPuPMWago5R3_Pg",
+      "names": [
+        "Balaan Kaax"
+      ],
+      "file": "data/mymaps/1Z2tLbi8dcvV_k1GKsPuPMWago5R3_Pg.kml",
+      "status": "downloaded",
+      "bytes": 111691,
+      "placemarks": 19,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "119LmArncwivAUq7-MMOoZ-kW3JeAufc",
+      "names": [
+        "Arrecife Alacranes"
+      ],
+      "file": "data/mymaps/119LmArncwivAUq7-MMOoZ-kW3JeAufc.kml",
+      "status": "downloaded",
+      "bytes": 205965,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1I9TyJitJd8GhPrAFDbaF_GfJZ9EI1PY",
+      "names": [
+        "La Sepultura"
+      ],
+      "file": "data/mymaps/1I9TyJitJd8GhPrAFDbaF_GfJZ9EI1PY.kml",
+      "status": "downloaded",
+      "bytes": 135058,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    },
+    {
+      "mapId": "1IuiQgVJI-cFf14-OG_nUpNTuimNy28U",
+      "names": [
+        "Selva el Ocote"
+      ],
+      "file": "data/mymaps/1IuiQgVJI-cFf14-OG_nUpNTuimNy28U.kml",
+      "status": "downloaded",
+      "bytes": 135165,
+      "placemarks": 14,
+      "contentType": "text/xml; charset=utf-8"
+    }
+  ]
+}

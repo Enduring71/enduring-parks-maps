@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>El Tepozteco</name>
+    <description/>
+    <Style id="icon-1596-0F9D58-normal">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1596-0F9D58-highlight">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1596-0F9D58">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1596-0F9D58-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1596-0F9D58-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1602-0F9D58-normal">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1602-0F9D58-highlight">
+      <IconStyle>
+        <color>ff589d0f</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1602-0F9D58">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1602-0F9D58-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1602-0F9D58-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-0F9D58-1001-122-normal">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.001</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>7a589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-0F9D58-1001-122-highlight">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.5015</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>7a589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-0F9D58-1001-122">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-0F9D58-1001-122-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-0F9D58-1001-122-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-0F9D58-1101-107-normal">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.101</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>6b589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-0F9D58-1101-107-highlight">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.6515</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>6b589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-0F9D58-1101-107">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-0F9D58-1101-107-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-0F9D58-1101-107-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="poly-0F9D58-1301-117-normal">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.301</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>75589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="poly-0F9D58-1301-117-highlight">
+      <LineStyle>
+        <color>ff589d0f</color>
+        <width>1.9515</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>75589d0f</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <StyleMap id="poly-0F9D58-1301-117">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-0F9D58-1301-117-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-0F9D58-1301-117-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>WDPA_WDOECM_Jan2024_Public_5379_shp-polygons</name>
+      <Placemark>
+        <name>El Tepozteco</name>
+        <description><![CDATA[Descripción: <br>WDPAID: 5379<br>WDPA_PID: 5379<br>PA_DEF: 1<br>NAME: El Tepozteco<br>ORIG_NAME: El Tepozteco<br>DESIG: Parque Nacional<br>DESIG_ENG: National Park<br>DESIG_TYPE: National<br>IUCN_CAT: II<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 232.587<br>GIS_AREA: 233.489<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1937<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/RESUMENtepozteco.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-MOR<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <styleUrl>#poly-0F9D58-1101-107</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value/>
+          </Data>
+          <Data name="WDPAID">
+            <value>5379</value>
+          </Data>
+          <Data name="WDPA_PID">
+            <value>5379</value>
+          </Data>
+          <Data name="PA_DEF">
+            <value>1</value>
+          </Data>
+          <Data name="NAME">
+            <value>El Tepozteco</value>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value>El Tepozteco</value>
+          </Data>
+          <Data name="DESIG">
+            <value>Parque Nacional</value>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value>National Park</value>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value>National</value>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value>II</value>
+          </Data>
+          <Data name="INT_CRIT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="MARINE">
+            <value>0</value>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="REP_AREA">
+            <value>232.587</value>
+          </Data>
+          <Data name="GIS_AREA">
+            <value>233.489</value>
+          </Data>
+          <Data name="NO_TAKE">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="STATUS">
+            <value>Designated</value>
+          </Data>
+          <Data name="STATUS_YR">
+            <value>1937</value>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value>Federal or national ministry or agency</value>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value>State</value>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value>National Commission of Natural Protected Areas</value>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value>http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/RESUMENtepozteco.pdf</value>
+          </Data>
+          <Data name="VERIF">
+            <value>State Verified</value>
+          </Data>
+          <Data name="METADATAID">
+            <value>1850</value>
+          </Data>
+          <Data name="SUB_LOC">
+            <value>MX-MOR</value>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value>MEX</value>
+          </Data>
+          <Data name="ISO3">
+            <value>MEX</value>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value>Not Applicable</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -99.040661,18.963809,0
+                -99.035046,18.965617,0
+                -99.041453,19.052292,0
+                -99.04146,19.052379,0
+                -99.043192,19.075826,0
+                -99.13554,19.088762,0
+                -99.135664,19.088779,0
+                -99.135889,19.087921,0
+                -99.143325,19.059601,0
+                -99.157158,19.036709,0
+                -99.1572,19.03664,0
+                -99.16491,19.023885,0
+                -99.193225,18.981065,0
+                -99.192309,18.977054,0
+                -99.184779,18.944111,0
+                -99.131082,18.896349,0
+                -99.110882,18.903879,0
+                -99.110864,18.903886,0
+                -99.094055,18.910153,0
+                -99.094955,18.917011,0
+                -99.094957,18.917024,0
+                -99.096679,18.930079,0
+                -99.093604,18.953894,0
+                -99.075789,18.952502,0
+                -99.040667,18.963807,0
+                -99.040661,18.963809,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+      <Placemark>
+        <name>Adventutitlan</name>
+        <description><![CDATA[Descripción: https://adventutitlan-tepoztlan.negocio.site/   https://www.facebook.com/profile.php?id=100046908145709<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1596-0F9D58</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value>https://adventutitlan-tepoztlan.negocio.site/   https://www.facebook.com/profile.php?id=100046908145709</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -99.0613431,19.0124906,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hospedaje Xochitepetl </name>
+        <description><![CDATA[Descripción: Whatsapp +52 739 395 5374<br>WDPAID: <br>WDPA_PID: <br>PA_DEF: <br>NAME: <br>ORIG_NAME: <br>DESIG: <br>DESIG_ENG: <br>DESIG_TYPE: <br>IUCN_CAT: <br>INT_CRIT: <br>MARINE: <br>REP_M_AREA: <br>GIS_M_AREA: <br>REP_AREA: <br>GIS_AREA: <br>NO_TAKE: <br>NO_TK_AREA: <br>STATUS: <br>STATUS_YR: <br>GOV_TYPE: <br>OWN_TYPE: <br>MANG_AUTH: <br>MANG_PLAN: <br>VERIF: <br>METADATAID: <br>SUB_LOC: <br>PARENT_ISO: <br>ISO3: <br>SUPP_INFO: <br>CONS_OBJ: ]]></description>
+        <styleUrl>#icon-1602-0F9D58</styleUrl>
+        <ExtendedData>
+          <Data name="Descripción">
+            <value>Whatsapp +52 739 395 5374</value>
+          </Data>
+          <Data name="WDPAID">
+            <value/>
+          </Data>
+          <Data name="WDPA_PID">
+            <value/>
+          </Data>
+          <Data name="PA_DEF">
+            <value/>
+          </Data>
+          <Data name="NAME">
+            <value/>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value/>
+          </Data>
+          <Data name="DESIG">
+            <value/>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value/>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value/>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value/>
+          </Data>
+          <Data name="INT_CRIT">
+            <value/>
+          </Data>
+          <Data name="MARINE">
+            <value/>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value/>
+          </Data>
+          <Data name="REP_AREA">
+            <value/>
+          </Data>
+          <Data name="GIS_AREA">
+            <value/>
+          </Data>
+          <Data name="NO_TAKE">
+            <value/>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value/>
+          </Data>
+          <Data name="STATUS">
+            <value/>
+          </Data>
+          <Data name="STATUS_YR">
+            <value/>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value/>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value/>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value/>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value/>
+          </Data>
+          <Data name="VERIF">
+            <value/>
+          </Data>
+          <Data name="METADATAID">
+            <value/>
+          </Data>
+          <Data name="SUB_LOC">
+            <value/>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value/>
+          </Data>
+          <Data name="ISO3">
+            <value/>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value/>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value/>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            -99.0596372204238,19.013423831767,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Corredor Biológico Chichinautzin</name>
+      <Placemark>
+        <name>Corredor Biológico Chichinautzin</name>
+        <description><![CDATA[description: <br>WDPAID: 20063<br>WDPA_PID: 20063<br>PA_DEF: 1<br>NAME: Corredor Biológico Chichinautzin<br>ORIG_NAME: Corredor Biológico Chichinautzin<br>DESIG: Área de Protección de Flora y Fauna<br>DESIG_ENG: Flora and Fauna Protection Area<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 373.024<br>GIS_AREA: 374.446<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1988<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-MOR<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <styleUrl>#poly-0F9D58-1301-117</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value/>
+          </Data>
+          <Data name="WDPAID">
+            <value>20063</value>
+          </Data>
+          <Data name="WDPA_PID">
+            <value>20063</value>
+          </Data>
+          <Data name="PA_DEF">
+            <value>1</value>
+          </Data>
+          <Data name="NAME">
+            <value>Corredor Biológico Chichinautzin</value>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value>Corredor Biológico Chichinautzin</value>
+          </Data>
+          <Data name="DESIG">
+            <value>Área de Protección de Flora y Fauna</value>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value>Flora and Fauna Protection Area</value>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value>National</value>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value>Ia</value>
+          </Data>
+          <Data name="INT_CRIT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="MARINE">
+            <value>0</value>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="REP_AREA">
+            <value>373.024</value>
+          </Data>
+          <Data name="GIS_AREA">
+            <value>374.446</value>
+          </Data>
+          <Data name="NO_TAKE">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="STATUS">
+            <value>Designated</value>
+          </Data>
+          <Data name="STATUS_YR">
+            <value>1988</value>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value>Federal or national ministry or agency</value>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value>State</value>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value>National Commission of Natural Protected Areas</value>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value>Not Reported</value>
+          </Data>
+          <Data name="VERIF">
+            <value>State Verified</value>
+          </Data>
+          <Data name="METADATAID">
+            <value>1850</value>
+          </Data>
+          <Data name="SUB_LOC">
+            <value>MX-MOR</value>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value>MEX</value>
+          </Data>
+          <Data name="ISO3">
+            <value>MEX</value>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value>Not Applicable</value>
+          </Data>
+        </ExtendedData>
+        <MultiGeometry>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <tessellate>1</tessellate>
+                <coordinates>
+                  -98.931129,19.058285,0
+                  -98.978888,19.074338,0
+                  -99.028319,19.085635,0
+                  -99.041624,19.070721,0
+                  -99.04146,19.052379,0
+                  -99.040667,18.963807,0
+                  -99.040649,18.96182,0
+                  -99.094957,18.917024,0
+                  -99.110882,18.903879,0
+                  -99.122295,18.894456,0
+                  -99.101879,18.893112,0
+                  -99.091673,18.896281,0
+                  -99.087649,18.91978,0
+                  -99.080998,18.911875,0
+                  -99.069133,18.926114,0
+                  -99.060109,18.922502,0
+                  -99.051564,18.928831,0
+                  -99.045391,18.931544,0
+                  -99.038029,18.924089,0
+                  -99.024497,18.930643,0
+                  -99.019036,18.934259,0
+                  -99.019036,18.93697,0
+                  -99.013575,18.945104,0
+                  -99.009301,18.943071,0
+                  -98.991968,18.918896,0
+                  -98.984608,18.926577,0
+                  -98.973684,18.936969,0
+                  -98.978194,18.943974,0
+                  -98.982468,18.947137,0
+                  -98.98793,18.947816,0
+                  -99.002652,18.960243,0
+                  -98.98959,18.973798,0
+                  -98.991014,18.986225,0
+                  -98.996951,18.99707,0
+                  -99.004077,19.006559,0
+                  -98.997426,19.013112,0
+                  -98.987211,19.009496,0
+                  -98.977234,19.008365,0
+                  -98.946384,19.002484,0
+                  -98.938516,19.004063,0
+                  -98.919987,19.006089,0
+                  -98.895524,18.999073,0
+                  -98.885082,18.986188,0
+                  -98.865851,18.976234,0
+                  -98.869166,18.988663,0
+                  -98.8739,19.01013,0
+                  -98.878875,19.027982,0
+                  -98.895975,19.036353,0
+                  -98.908328,19.038845,0
+                  -98.917831,19.039979,0
+                  -98.931851,19.03637,0
+                  -98.937786,19.047669,0
+                  -98.931129,19.058285,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+          <Polygon>
+            <outerBoundaryIs>
+              <LinearRing>
+                <tessellate>1</tessellate>
+                <coordinates>
+                  -99.236064,19.109889,0
+                  -99.280072,19.131065,0
+                  -99.318342,19.101421,0
+                  -99.319238,19.100727,0
+                  -99.272174,19.098091,0
+                  -99.272173,19.098083,0
+                  -99.271215,19.06132,0
+                  -99.271161,19.059232,0
+                  -99.303668,19.033426,0
+                  -99.318784,19.029074,0
+                  -99.330018,19.025839,0
+                  -99.332873,19.025016,0
+                  -99.310491,18.997265,0
+                  -99.271505,18.97767,0
+                  -99.265813,18.982423,0
+                  -99.25561,18.989441,0
+                  -99.242539,18.984036,0
+                  -99.230184,18.980888,0
+                  -99.217831,18.978644,0
+                  -99.192309,18.977054,0
+                  -99.182203,18.976423,0
+                  -99.1572,19.03664,0
+                  -99.135889,19.087921,0
+                  -99.13554,19.088762,0
+                  -99.134793,19.090559,0
+                  -99.169016,19.090531,0
+                  -99.224878,19.098832,0
+                  -99.236064,19.109889,0
+                </coordinates>
+              </LinearRing>
+            </outerBoundaryIs>
+          </Polygon>
+        </MultiGeometry>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Lagunas de Zempoala</name>
+      <Placemark>
+        <name>Lagunas de Zempoala</name>
+        <description><![CDATA[description: <br>WDPAID: 222<br>WDPA_PID: 222<br>PA_DEF: 1<br>NAME: Lagunas de Zempoala<br>ORIG_NAME: Lagunas de Zempoala<br>DESIG: Parque Nacional<br>DESIG_ENG: National Park<br>DESIG_TYPE: National<br>IUCN_CAT: II<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 47.9<br>GIS_AREA: 45.7257<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1947<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/RESUMENzempoala.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-MOR<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <styleUrl>#poly-0F9D58-1001-122</styleUrl>
+        <ExtendedData>
+          <Data name="description">
+            <value/>
+          </Data>
+          <Data name="WDPAID">
+            <value>222</value>
+          </Data>
+          <Data name="WDPA_PID">
+            <value>222</value>
+          </Data>
+          <Data name="PA_DEF">
+            <value>1</value>
+          </Data>
+          <Data name="NAME">
+            <value>Lagunas de Zempoala</value>
+          </Data>
+          <Data name="ORIG_NAME">
+            <value>Lagunas de Zempoala</value>
+          </Data>
+          <Data name="DESIG">
+            <value>Parque Nacional</value>
+          </Data>
+          <Data name="DESIG_ENG">
+            <value>National Park</value>
+          </Data>
+          <Data name="DESIG_TYPE">
+            <value>National</value>
+          </Data>
+          <Data name="IUCN_CAT">
+            <value>II</value>
+          </Data>
+          <Data name="INT_CRIT">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="MARINE">
+            <value>0</value>
+          </Data>
+          <Data name="REP_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="GIS_M_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="REP_AREA">
+            <value>47.9</value>
+          </Data>
+          <Data name="GIS_AREA">
+            <value>45.7257</value>
+          </Data>
+          <Data name="NO_TAKE">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="NO_TK_AREA">
+            <value>0</value>
+          </Data>
+          <Data name="STATUS">
+            <value>Designated</value>
+          </Data>
+          <Data name="STATUS_YR">
+            <value>1947</value>
+          </Data>
+          <Data name="GOV_TYPE">
+            <value>Federal or national ministry or agency</value>
+          </Data>
+          <Data name="OWN_TYPE">
+            <value>State</value>
+          </Data>
+          <Data name="MANG_AUTH">
+            <value>National Commission of Natural Protected Areas</value>
+          </Data>
+          <Data name="MANG_PLAN">
+            <value>http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/RESUMENzempoala.pdf</value>
+          </Data>
+          <Data name="VERIF">
+            <value>State Verified</value>
+          </Data>
+          <Data name="METADATAID">
+            <value>1850</value>
+          </Data>
+          <Data name="SUB_LOC">
+            <value>MX-MOR</value>
+          </Data>
+          <Data name="PARENT_ISO">
+            <value>MEX</value>
+          </Data>
+          <Data name="ISO3">
+            <value>MEX</value>
+          </Data>
+          <Data name="SUPP_INFO">
+            <value>Not Applicable</value>
+          </Data>
+          <Data name="CONS_OBJ">
+            <value>Not Applicable</value>
+          </Data>
+        </ExtendedData>
+        <Polygon>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>
+                -99.318784,19.029074,0
+                -99.303671,19.034556,0
+                -99.271215,19.06132,0
+                -99.27116,19.061365,0
+                -99.272068,19.094136,0
+                -99.272173,19.098083,0
+                -99.272174,19.098091,0
+                -99.318342,19.101421,0
+                -99.319494,19.101504,0
+                -99.348587,19.0413,0
+                -99.330018,19.025839,0
+                -99.330017,19.025838,0
+                -99.329307,19.025249,0
+                -99.318793,19.029071,0
+                -99.318784,19.029074,0
+              </coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
