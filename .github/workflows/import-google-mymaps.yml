@@ -28,6 +28,10 @@ jobs:
           index = json.loads(Path("data/mymaps-index.json").read_text(encoding="utf-8"))
           maps = {}
           for wdpaid, item in index.items():
+              # Some protected areas are covered only by a regional export and
+              # do not have a separate individual Google My Maps source.
+              if not item.get("mapId") or not item.get("kml"):
+                  continue
               maps.setdefault(item["mapId"], {"mapId": item["mapId"], "names": [], "path": item["kml"]})
               maps[item["mapId"]]["names"].append(item["name"])
 
@@ -92,6 +96,8 @@ jobs:
           with open("import-summary.txt", "w", encoding="utf-8") as handle:
               handle.write(f"Downloaded: {downloaded}\nFailed: {failed}\n")
           PY
+      - name: Reconcile regional WDPAIDs against the Excel workbook
+        run: python scripts/reconcile-regional-wdpaids.py
       - name: Commit downloaded map exports and import report
         run: |
           git config user.name "github-actions[bot]"
