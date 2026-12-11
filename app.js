@@ -67,7 +67,8 @@ async function loadLandmarks(wdpaid) {
   let source = null;
   try {
     const index = await getMapIndex();
-    source = index[String(wdpaid)] && index[String(wdpaid)].kml;
+    const mapEntry = index[String(wdpaid)];
+    source = mapEntry && (mapEntry.regionalKml || mapEntry.kml);
   } catch (error) {
     console.error("Google My Maps index could not be loaded:", error);
     return 0;
@@ -91,7 +92,9 @@ async function loadLandmarks(wdpaid) {
         // KML exports can contain boundaries for several protected areas.
         // Keep only non-point geometries explicitly tagged for this map's WDPAID.
         if (geometryType !== "Point" && featureWdpaid !== undefined &&
-            String(featureWdpaid).trim() !== "" && Number(featureWdpaid) !== Number(wdpaid)) {
+            String(featureWdpaid).trim() !== "" && Number(featureWdpaid) !== Number(wdpaid) &&
+            !(Array.isArray((index[String(wdpaid)] || {}).regionalPolygonWdpaids) &&
+              (index[String(wdpaid)] || {}).regionalPolygonWdpaids.map(Number).includes(Number(featureWdpaid)))) {
           layer.removeLayer(featureLayer);
           return;
         }
