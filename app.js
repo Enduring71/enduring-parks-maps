@@ -85,9 +85,27 @@ async function loadLandmarks(wdpaid) {
           layer.removeLayer(featureLayer);
           return;
         }
-        count += 1;
         const geometryType = feature.geometry.type;
-        // Retain all Google My Maps geometries: points, lines, and polygons.
+        const properties = feature.properties || {};
+        const featureWdpaid = properties.WDPAID || properties.wdpaid;
+        // KML exports can contain boundaries for several protected areas.
+        // Keep only non-point geometries explicitly tagged for this map's WDPAID.
+        if (geometryType !== "Point" && featureWdpaid !== undefined &&
+            String(featureWdpaid).trim() !== "" && Number(featureWdpaid) !== Number(wdpaid)) {
+          layer.removeLayer(featureLayer);
+          return;
+        }
+        count += 1;
+        // Google My Maps exports can specify a blank marker image. Replace it
+        // with a visible Leaflet marker so imported point landmarks can be seen.
+        if (geometryType === "Point" && typeof featureLayer.setIcon === "function") {
+          featureLayer.setIcon(L.divIcon({
+            className: "landmark-marker-icon",
+            html: "",
+            iconSize: [16, 16],
+            iconAnchor: [8, 8]
+          }));
+        }
         // Use a subtle overlay style so the ArcGIS protected-area boundary remains distinct.
         if (geometryType !== "Point" && typeof featureLayer.setStyle === "function") {
           featureLayer.setStyle({
@@ -98,7 +116,6 @@ async function loadLandmarks(wdpaid) {
             fillOpacity: 0.18
           });
         }
-        const properties = feature.properties || {};
         const title = properties.name || properties.Name || "Google My Maps feature";
         const description = properties.description || "";
         const popup = "<strong>" + escapeHtml(title) + "</strong>" +
@@ -134,9 +151,19 @@ async function showMap(wdpaid, updateUrl = true) {
     }).addTo(map);
     const landmarkCount = await loadLandmarks(wdpaid);
     const bounds = boundaryLayer.getBounds();
-    if (landmarkLayer && typeof landmarkLayer.getBounds === "function") {
-      const overlayBounds = landmarkLayer.getBounds();
-      if (overlayBounds.isValid()) bounds.extend(overlayBounds);
+    // Keep the initial view focused on the selected protected area. Include
+    // nearby point landmarks, but do not zoom out to unrelated distant features
+    // that may be present in a regional Google My Maps export.
+    if (landmarkLayer && bounds.isValid()) {
+      const nearbyBounds = bounds.pad(0.5);
+      landmarkLayer.eachLayer(featureLayer => {
+        const feature = featureLayer.feature;
+        if (feature && feature.geometry && feature.geometry.type === "Point" &&
+            typeof featureLayer.getLatLng === "function") {
+          const point = featureLayer.getLatLng();
+          if (nearbyBounds.contains(point)) bounds.extend(point);
+        }
+      });
     }
     if (bounds.isValid()) map.fitBounds(bounds.pad(0.12));
 
