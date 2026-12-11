@@ -395,14 +395,14 @@
       <name>Ría Lagartos Terrestrial and Inland Waters Protected Area</name>
       <Placemark>
         <name>Ría Lagartos Terrestrial and Inland Waters Protected Area</name>
-        <description><![CDATA[Descripción: <br>WDPAID: 902601<br>WDPA_PID: 902601<br>PA_DEF: 1<br>NAME: Ría Lagartos<br>ORIG_NAME: Ría Lagartos<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 603.478<br>GIS_AREA: 606.893<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[Descripción: <br>WDPAID: 71022<br>WDPA_PID: 902601<br>PA_DEF: 1<br>NAME: Ría Lagartos<br>ORIG_NAME: Ría Lagartos<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 603.478<br>GIS_AREA: 606.893<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-097138-1801-87</styleUrl>
         <ExtendedData>
           <Data name="Descripción">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>902601</value>
+            <value>71022</value>
           </Data>
           <Data name="WDPA_PID">
             <value>902601</value>
@@ -864,14 +864,14 @@
       <name>Laguna de Términos Marine Protected Area</name>
       <Placemark>
         <name>Laguna de Términos</name>
-        <description><![CDATA[description: <br>WDPAID: 902307<br>WDPA_PID: 902307<br>PA_DEF: 1<br>NAME: Área de Protección de Flora y Fauna Laguna de Términos<br>ORIG_NAME: Área de Protección de Flora y Fauna Laguna de Términos<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)(iv)(vii)(viii)<br>MARINE: 1<br>REP_M_AREA: 1588.69<br>GIS_M_AREA: 3044.72<br>REP_AREA: 7050.16<br>GIS_AREA: 7101.96<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-CAM<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 101430<br>WDPA_PID: 902307<br>PA_DEF: 1<br>NAME: Área de Protección de Flora y Fauna Laguna de Términos<br>ORIG_NAME: Área de Protección de Flora y Fauna Laguna de Términos<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)(iv)(vii)(viii)<br>MARINE: 1<br>REP_M_AREA: 1588.69<br>GIS_M_AREA: 3044.72<br>REP_AREA: 7050.16<br>GIS_AREA: 7101.96<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-CAM<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-097138-2000-92</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>902307</value>
+            <value>101430</value>
           </Data>
           <Data name="WDPA_PID">
             <value>902307</value>
@@ -1757,14 +1757,14 @@
       <name>Arrecife Alacranes Marine Protected Area and National Park</name>
       <Placemark>
         <name>Arrecife Alacranes Marine Protected Area and National Park</name>
-        <description><![CDATA[description: <br>WDPAID: 306775<br>WDPA_PID: 306775<br>PA_DEF: 1<br>NAME: Arrecife Alacranes<br>ORIG_NAME: Arrecife Alacranes<br>DESIG: Parque Nacional<br>DESIG_ENG: National Park<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 2<br>REP_M_AREA: 197.327<br>GIS_M_AREA: 3342.2<br>REP_AREA: 3337.69<br>GIS_AREA: 3345.05<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2000<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/alacranes_ok.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 903003<br>WDPA_PID: 306775<br>PA_DEF: 1<br>NAME: Arrecife Alacranes<br>ORIG_NAME: Arrecife Alacranes<br>DESIG: Parque Nacional<br>DESIG_ENG: National Park<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 2<br>REP_M_AREA: 197.327<br>GIS_M_AREA: 3342.2<br>REP_AREA: 3337.69<br>GIS_AREA: 3345.05<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2000<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/alacranes_ok.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-097138-3101-105</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>306775</value>
+            <value>903003</value>
           </Data>
           <Data name="WDPA_PID">
             <value>306775</value>
@@ -1890,14 +1890,14 @@
       <name>Banco Chinchorro Biosphere Reserve and Marine Protected Area</name>
       <Placemark>
         <name>Banco Chinchorro Biosphere Reserve and Marine Protected Area</name>
-        <description><![CDATA[description: <br>WDPAID: 902304<br>WDPA_PID: 902304<br>PA_DEF: 1<br>NAME: Reserva de la Biosfera Banco Chinchorro<br>ORIG_NAME: Reserva de la Biosfera Banco Chinchorro<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)(iv)(viii)<br>MARINE: 2<br>REP_M_AREA: 1437.74<br>GIS_M_AREA: 1444.96<br>REP_AREA: 1443.6<br>GIS_AREA: 1452.52<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-ROO<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 103171<br>WDPA_PID: 902304<br>PA_DEF: 1<br>NAME: Reserva de la Biosfera Banco Chinchorro<br>ORIG_NAME: Reserva de la Biosfera Banco Chinchorro<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)(iv)(viii)<br>MARINE: 2<br>REP_M_AREA: 1437.74<br>GIS_M_AREA: 1444.96<br>REP_AREA: 1443.6<br>GIS_AREA: 1452.52<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-ROO<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-558B2F-2101-69</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>902304</value>
+            <value>103171</value>
           </Data>
           <Data name="WDPA_PID">
             <value>902304</value>
