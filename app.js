@@ -81,15 +81,25 @@ async function loadLandmarks(wdpaid) {
       let count = 0;
       layer.eachLayer(featureLayer => {
         const feature = featureLayer.feature;
-        if (!feature || !feature.geometry || feature.geometry.type !== "Point") {
-          // The protected-area boundary comes from the authoritative FeatureServer.
-          // Keep the Google My Maps overlay focused on point landmarks.
+        if (!feature || !feature.geometry) {
           layer.removeLayer(featureLayer);
           return;
         }
         count += 1;
+        const geometryType = feature.geometry.type;
+        // Retain all Google My Maps geometries: points, lines, and polygons.
+        // Use a subtle overlay style so the ArcGIS protected-area boundary remains distinct.
+        if (geometryType !== "Point" && typeof featureLayer.setStyle === "function") {
+          featureLayer.setStyle({
+            color: "#b66a1d",
+            weight: 2,
+            opacity: 0.9,
+            fillColor: "#f3c67a",
+            fillOpacity: 0.18
+          });
+        }
         const properties = feature.properties || {};
-        const title = properties.name || properties.Name || "Ecotourism landmark";
+        const title = properties.name || properties.Name || "Google My Maps feature";
         const description = properties.description || "";
         const popup = "<strong>" + escapeHtml(title) + "</strong>" +
           (description ? "<div class='popup-description'>" + escapeHtml(description) + "</div>" : "");
@@ -122,14 +132,18 @@ async function showMap(wdpaid, updateUrl = true) {
     boundaryLayer = L.geoJSON(geojson, {
       style: { color: "#245b43", weight: 2, opacity: 0.95, fillColor: "#6eaa7d", fillOpacity: 0.28 }
     }).addTo(map);
+    const landmarkCount = await loadLandmarks(wdpaid);
     const bounds = boundaryLayer.getBounds();
+    if (landmarkLayer && typeof landmarkLayer.getBounds === "function") {
+      const overlayBounds = landmarkLayer.getBounds();
+      if (overlayBounds.isValid()) bounds.extend(overlayBounds);
+    }
     if (bounds.isValid()) map.fitBounds(bounds.pad(0.12));
 
-    const landmarkCount = await loadLandmarks(wdpaid);
     const properties = geojson.features[0].properties || {};
     const name = properties.NAME || properties.name || properties.NAME_EN || properties.name_en || "";
     const landmarkText = landmarkCount
-      ? " · " + landmarkCount + " Google My Maps landmark(s)"
+      ? " · " + landmarkCount + " Google My Maps feature(s)"
       : "";
     setStatus((name ? name + " · " : "") + "WDPAID " + wdpaid + " · " +
       geojson.features.length + " boundary feature(s)" + landmarkText + ".");
