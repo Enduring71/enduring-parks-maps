@@ -44,9 +44,13 @@ def request_json(url: str, params: dict[str, str], *, post: bool = False) -> dic
         else {},
         method="POST" if post else "GET",
     )
+    status_code = None
+    content_type = "unknown"
     try:
         with urllib.request.urlopen(req, timeout=45) as response:
-            payload = response.read().decode("utf-8")
+            status_code = response.status
+            content_type = response.headers.get("Content-Type", "unknown")
+            payload = response.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
         raise RuntimeError(f"ArcGIS request failed (HTTP {exc.code}): {detail}") from exc
@@ -56,7 +60,17 @@ def request_json(url: str, params: dict[str, str], *, post: bool = False) -> dic
     try:
         result = json.loads(payload)
     except json.JSONDecodeError as exc:
-        raise RuntimeError("ArcGIS returned a response that was not valid JSON.") from exc
+        # Return limited diagnostics without dumping a full response that could
+        # contain authorization material or other account-specific information.
+        preview = " ".join(payload[:240].split())
+        for marker in ("access_token", "refresh_token", "authorization_code", "client_secret"):
+            preview = preview.replace(marker, "[redacted]")
+        raise RuntimeError(
+            "ArcGIS returned a non-JSON response "
+            f"(HTTP {status_code}; Content-Type: {content_type}). "
+            f"Response preview (first 240 characters): {preview!r}. "
+            "Do not share any URL or text containing an authorization code or token."
+        ) from exc
 
     if isinstance(result, dict) and result.get("error"):
         err = result["error"]
