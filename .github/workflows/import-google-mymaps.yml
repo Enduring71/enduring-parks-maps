@@ -5,6 +5,7 @@ on:
     paths:
       - 'data/mymaps-index.json'
       - '.github/workflows/import-google-mymaps.yml'
+      - 'scripts/reconcile-regional-wdpaids.py'
   workflow_dispatch:
 
 permissions:
@@ -28,8 +29,10 @@ jobs:
           index = json.loads(Path("data/mymaps-index.json").read_text(encoding="utf-8"))
           maps = {}
           for wdpaid, item in index.items():
-              # Some protected areas are covered only by a regional export and
-              # do not have a separate individual Google My Maps source.
+              # Regional KML is the authoritative landmark source for these
+              # protected areas. Do not refresh their legacy individual exports.
+              if item.get("regionalKml"):
+                  continue
               if not item.get("mapId") or not item.get("kml"):
                   continue
               maps.setdefault(item["mapId"], {"mapId": item["mapId"], "names": [], "path": item["kml"]})
