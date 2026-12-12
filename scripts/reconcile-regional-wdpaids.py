@@ -33,8 +33,10 @@ def clean(value):
     return html.unescape(value).strip()
 
 for filename, changes in CORRECTIONS.items():
-    path = Path(filename)
-    xml = path.read_text(encoding="utf-8")
+    source_path = Path(filename)
+    output_path = Path("data/processed/regions") / source_path.name
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    xml = source_path.read_text(encoding="utf-8")
     seen = {name: 0 for name in changes}
 
     def update_placemark(match):
@@ -59,5 +61,5 @@ for filename, changes in CORRECTIONS.items():
     wrong = {name: count for name, count in seen.items() if count != 1}
     if wrong:
         raise RuntimeError(f"Expected exactly one polygon per configured name in {filename}; got {wrong}")
-    path.write_text(xml, encoding="utf-8")
-    print(f"Reconciled {sum(seen.values())} polygons in {filename}")
+    output_path.write_text(xml, encoding="utf-8")
+    print(f"Reconciled {sum(seen.values())} polygons from {filename} into {output_path}")
