@@ -36,8 +36,9 @@ REDIRECT_PATH = "/callback"
 
 def request_json(url: str, params: dict[str, str], *, post: bool = False) -> dict:
     encoded = urllib.parse.urlencode(params).encode("utf-8")
+    request_url = url if post else f"{url}?{encoded.decode('utf-8')}"
     req = urllib.request.Request(
-        url,
+        request_url,
         data=encoded if post else None,
         headers={"Content-Type": "application/x-www-form-urlencoded"}
         if post
