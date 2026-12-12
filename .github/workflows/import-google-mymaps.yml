@@ -110,6 +110,7 @@ jobs:
         run: python scripts/reconcile-regional-wdpaids.py
       # Keep generated GeoJSON synchronized with the exact KML exports downloaded above.
       # Repeated source markers are reported for later review, not removed during this phase.
+      # Keep source KMLs and reconciled working copies in separate paths.
       - name: Build and validate protected-area landmark data
         run: |
           python -m py_compile scripts/build-landmark-data.py scripts/validate-landmark-data.py scripts/reconcile-regional-wdpaids.py
