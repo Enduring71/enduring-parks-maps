@@ -227,29 +227,30 @@ def main():
         parse_kml(path, info["mapId"], features, review, stats,
                   forced_wdpaid=info["wdpaid"])
 
-    # Remove exact duplicate markers within the same WDPAID and source map,
-    # retaining all source-folder provenance in the report.
-    unique = {}
+    # Detect repeated markers for the review report, but retain every source
+    # placemark in the generated dataset. Cleanup of known source-map duplicates
+    # is deliberately deferred; original KML content remains authoritative.
+    seen = {}
     duplicates = []
     for feature in features:
         p = feature["properties"]
         lon, lat = feature["geometry"]["coordinates"]
-        key = (p["WDPAID"], p["sourceMapId"], p["name"].casefold(),
-               round(lon, 5), round(lat, 5))
-        if key in unique:
+        key = (p["WDPAID"], p["sourceFile"], p["name"].casefold(),
+               round(lon, 4), round(lat, 4))
+        if key in seen:
             duplicates.append({
                 "WDPAID": p["WDPAID"], "name": p["name"],
                 "sourceFile": p["sourceFile"],
                 "duplicateFolder": p["sourceFolder"],
-                "keptFolder": unique[key]["properties"]["sourceFolder"]
+                "keptFolder": seen[key]["properties"]["sourceFolder"]
             })
         else:
-            unique[key] = feature
+            seen[key] = feature
 
     output = {
         "type": "FeatureCollection",
         "name": "Enduring Parks landmarks",
-        "features": list(unique.values())
+        "features": features
     }
     OUTPUT_PATH.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
@@ -258,8 +259,9 @@ def main():
         "regionalFiles": regional_files,
         "individualFiles": sorted(individual_sources),
         "pointPlacemarksSeen": stats["pointPlacemarksSeen"],
-        "includedFeatures": len(unique),
-        "duplicateMarkersOmitted": len(duplicates),
+        "includedFeatures": len(features),
+        "duplicateMarkersDetected": len(duplicates),
+        "duplicateMarkersOmitted": 0,
         "reviewItems": review,
         "duplicates": duplicates
     }
