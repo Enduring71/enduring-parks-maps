@@ -29,9 +29,9 @@ Register this exact redirect URL:
 
 `http://127.0.0.1:8765/callback`
 
-If ArcGIS asks for an application URL, use:
+If the form asks for an application URL, use the GitHub project branch URL:
 
-`http://127.0.0.1:8765/`
+`https://github.com/Enduring71/enduring-parks-maps/tree/feature/regional-landmark-pipeline`
 
 Use a descriptive title such as **Enduring Parks — Web Map Publisher (Test)**.
 Save the credential and copy its **Client ID** only. Do not share a password,
