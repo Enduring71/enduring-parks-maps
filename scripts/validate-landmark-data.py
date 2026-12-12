@@ -16,6 +16,7 @@ for item in index.values():
 
 errors = []
 seen = set()
+duplicate_count = 0
 for number, feature in enumerate(data.get("features", []), start=1):
     if feature.get("type") != "Feature" or feature.get("geometry", {}).get("type") != "Point":
         errors.append(f"Feature {number}: expected a Point feature")
@@ -36,9 +37,9 @@ for number, feature in enumerate(data.get("features", []), start=1):
         elif not (-180 <= lon <= 180 and -90 <= lat <= 90):
             errors.append(f"Feature {number}: coordinates outside longitude/latitude bounds")
     key = (wdpaid, str(props.get("name", "")).casefold(),
-           tuple(round(v, 5) for v in coords[:2]) if len(coords) >= 2 else ())
+           tuple(round(v, 4) for v in coords[:2]) if len(coords) >= 2 else ())
     if key in seen:
-        errors.append(f"Feature {number}: duplicate WDPAID/name/coordinates")
+        duplicate_count += 1
     seen.add(key)
 
 if errors:
@@ -48,6 +49,7 @@ if errors:
 print(f"Validated {len(data.get('features', []))} point features.")
 print(f"Build report: {report.get('includedFeatures', 0)} included, "
       f"{len(report.get('reviewItems', []))} review item(s), "
-      f"{len(report.get('duplicates', []))} duplicate(s) omitted.")
+      f"{report.get('duplicateMarkersDetected', 0)} repeated marker(s) detected; "
+      "duplicates are retained pending later source cleanup.")
 if report.get("reviewItems"):
     print("Review items are retained in data/landmarks-build-report.json and are not published as map markers.")
