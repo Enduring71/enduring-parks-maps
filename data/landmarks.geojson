@@ -482,6 +482,63 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.113153,
+          16.765798
+        ]
+      },
+      "properties": {
+        "name": "Campamento Cueva Tejón",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--cueva-del-tejon Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Cueva Tejón"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.103993,
+          16.770392
+        ]
+      },
+      "properties": {
+        "name": "Campamento Chanaj",
+        "description": "This family owned outfit offers accommodations, restaurant and guided tours. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-chanaj Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Chanaj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.128713,
+          16.763604
+        ]
+      },
+      "properties": {
+        "name": "Campamento Ya'ajche",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-yaajche Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Ya'ajche"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -91.118695,
           16.757911
         ]
@@ -494,6 +551,63 @@
         "sourceMapId": "",
         "sourceFolder": "Bonampak",
         "sourcePlacemark": "Campamento Rio Lacanjá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.133938,
+          16.757642
+        ]
+      },
+      "properties": {
+        "name": "Campamento Yatoch Barum",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--yatoch-barumNeed help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Yatoch Barum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.273497,
+          16.823599
+        ]
+      },
+      "properties": {
+        "name": "Campamento Poza Po´op Chan",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--yatoch-barum Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Poza Po´op Chan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.126138,
+          16.768239
+        ]
+      },
+      "properties": {
+        "name": "Campamento Lacandones",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, and rafting. https://paraisosindigenas.com/chiapas/campamento-lacandones or contact via Whatsapp at +52 916 140 3502 Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Lacandones"
       }
     },
     {

@@ -12,10 +12,18 @@
     "data/sierra-gorda.kml"
   ],
   "pointPlacemarksSeen": 59,
-  "includedFeatures": 53,
-  "duplicateMarkersOmitted": 6,
+  "includedFeatures": 59,
+  "duplicateMarkersDetected": 8,
+  "duplicateMarkersOmitted": 0,
   "reviewItems": [],
   "duplicates": [
+    {
+      "WDPAID": "67671",
+      "name": "Top Che Ecolodge/Campamento Top Che",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
     {
       "WDPAID": "67671",
       "name": "Campamento Cueva Tejón",
@@ -33,6 +41,13 @@
     {
       "WDPAID": "67671",
       "name": "Campamento Ya'ajche",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Rio Lacanjá",
       "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
       "duplicateFolder": "Bonampak",
       "keptFolder": "Bonampak"
