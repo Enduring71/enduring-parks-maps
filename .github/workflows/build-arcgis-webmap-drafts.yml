@@ -1,0 +1,58 @@
+name: Build individual ArcGIS Web Map drafts
+
+on:
+  push:
+    branches:
+      - feature/regional-landmark-pipeline
+    paths:
+      - 'data/protected-area-polygons/protected-area-inventory.csv'
+      - 'scripts/build-arcgis-webmap-drafts.py'
+      - '.github/workflows/build-arcgis-webmap-drafts.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: enduring-parks-arcgis-webmap-drafts
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build individual Web Map JSON payloads and live extents
+        run: python scripts/build-arcgis-webmap-drafts.py
+      - name: Validate generated manifest
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("data/arcgis-webmaps/webmap-drafts.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          assert data["counts"]["inventoryAreas"] == 124
+          assert data["counts"]["draftReady"] == 119
+          assert data["counts"]["pending"] == 5
+          assert len(data["readyToCreate"]) == 119
+          assert len(data["pending"]) == 5
+          for item in data["readyToCreate"]:
+              layer = item["webMapData"]["operationalLayers"][0]
+              assert layer["layerType"] == "ArcGISFeatureLayer"
+              assert layer["layerDefinition"]["definitionExpression"]
+          print(data["counts"])
+          PY
+      - name: Commit generated draft manifest and readiness register
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/arcgis-webmaps/webmap-drafts.json data/arcgis-webmaps/map-readiness.csv
+          if git diff --cached --quiet; then
+            echo "Draft manifest is already current."
+          else
+            git commit -m "Generate individual ArcGIS Web Map drafts"
+            git push
+          fi
