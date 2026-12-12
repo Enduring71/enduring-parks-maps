@@ -3896,7 +3896,12 @@
       "sourceUrl": "https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Revillagigedo/FeatureServer/0",
       "sourceIdentifier": {
         "field": "SITE_ID",
-        "value": 902308
+        "value": 902308,
+        "crosswalk": {
+          "workbookWDPAID": 101412,
+          "sourceSITE_ID": 902308,
+          "sourceSITE_PID": 902308
+        }
       },
       "extentStatus": "live_extent_loaded",
       "webMapData": {
@@ -3915,8 +3920,18 @@
               "title": "Archipielago de Revillagigedo — Enduring Parks",
               "fieldInfos": [
                 {
-                  "fieldName": "WDPAID",
-                  "label": "Workbook WDPAID",
+                  "fieldName": "SITE_ID",
+                  "label": "Protected Planet SITE_ID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "SITE_PID",
+                  "label": "Protected Planet SITE_PID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "NAME",
+                  "label": "Source name",
                   "visible": true
                 }
               ],
