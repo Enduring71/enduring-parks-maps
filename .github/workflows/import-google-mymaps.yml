@@ -103,6 +103,7 @@ jobs:
           PY
       - name: Reconcile regional WDPAIDs against the Excel workbook
         run: python scripts/reconcile-regional-wdpaids.py
+      # Keep generated GeoJSON synchronized with the exact KML exports downloaded above.
       - name: Build and validate protected-area landmark data
         run: |
           python scripts/build-landmark-data.py
