@@ -49,7 +49,7 @@ if errors:
 print(f"Validated {len(data.get('features', []))} point features.")
 print(f"Build report: {report.get('includedFeatures', 0)} included, "
       f"{len(report.get('reviewItems', []))} review item(s), "
-      f"{report.get('duplicateMarkersDetected', 0)} repeated marker(s) detected; "
+      f"{duplicate_count} repeated marker(s) detected; "
       "duplicates are retained pending later source cleanup.")
 if report.get("reviewItems"):
     print("Review items are retained in data/landmarks-build-report.json and are not published as map markers.")
