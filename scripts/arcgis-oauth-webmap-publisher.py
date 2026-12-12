@@ -211,7 +211,7 @@ def main() -> int:
     code, verifier = get_authorization_code(args.client_id.strip(), redirect_uri, args.port)
 
     token = request_json(
-        f"{PORTAL}/oauth2/token",
+        f"{PORTAL}/oauth2/token/",
         {
             "client_id": args.client_id.strip(),
             "grant_type": "authorization_code",
