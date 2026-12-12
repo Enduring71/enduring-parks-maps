@@ -38,14 +38,12 @@ def placemark_name(pm):
 
 def placemark_description(pm):
     value = text_of(pm, "description")
-    value = re.sub(r"<!\\[CDATA\\[|\\]\\]>", "", value)
+    # My Maps appends a mostly empty WDPA attribute table after the useful
+    # description. Remove that generated table before creating map popups.
+    value = re.sub(r"<br\s*/?>\s*WDPAID\s*:.*$", "", value, flags=re.I | re.S)
+    value = re.sub(r"^\s*description\s*:\s*", "", value, flags=re.I)
     value = re.sub(r"<[^>]+>", " ", value)
-    value = re.sub(r"\\s+", " ", html.unescape(value)).strip()
-    # Google My Maps sometimes exports an empty WDPA attribute table as a
-    # description. Do not show a list of empty field labels in the map popup.
-    if value and re.fullmatch(r"(?:[A-Z0-9_ ]+:\\s*)+", value, flags=re.I):
-        return ""
-    return value
+    return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
 def placemark_wdpaids(pm):
     found = []
@@ -59,8 +57,8 @@ def placemark_wdpaids(pm):
             if node.text:
                 found.append(node.text.strip())
     # Some exports duplicate WDPAID in an HTML description.
-    description = placemark_description(pm)
-    found.extend(re.findall(r"WDPAID:\s*([0-9]+)", description, flags=re.I))
+    raw_description = text_of(pm, "description")
+    found.extend(re.findall(r"WDPAID:\s*([0-9]+)", raw_description, flags=re.I))
     normalized = []
     for value in found:
         value = value.strip()
