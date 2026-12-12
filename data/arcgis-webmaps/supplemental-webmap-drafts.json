@@ -10,7 +10,8 @@
     "These four drafts supplement, but do not yet alter, the primary 119-draft manifest or its generator script.",
     "The three GeoJSON layers reference the repository's public raw GeoJSON URLs. The files are derived from original CONANP shapefiles; original ZIP and SHP components remain unchanged.",
     "The Águila Real source query returned one Polygon feature with ADVC name, Certificate CONANP-76/2006, and 2,589.45 ha. The workbook WDPAID 107508 is kept distinct from the source FID and certificate identifier.",
-    "GeoJSON URL loading and browser-side CORS still require validation in ArcGIS Map Viewer. These layers are source-linked and read-only; future editable landmarks or other map content should be added as separate editable layers."
+    "GeoJSON URL loading and browser-side CORS still require validation in ArcGIS Map Viewer. These layers are source-linked and read-only; future editable landmarks or other map content should be added as separate editable layers.",
+    "ArcGIS Map Viewer proof-of-load passed for Pico de Tancítaro GeoJSON and the Águila Real FeatureServer layer. No map was saved or published during either test."
   ],
   "drafts": [
     {
@@ -375,5 +376,24 @@
       "officialBulkSource": "https://sig.conanp.gob.mx/storage/descargas/files/shape/232-ANP_ITRF08_19162026.zip",
       "reason": "The official individual CONANP page provides a PDF map, not a separate vector file. The current regional KML polygon remains a candidate and needs comparison against the official CONANP boundary before use."
     }
-  ]
+  ],
+  "validation": {
+    "arcgisMapViewerTests": [
+      {
+        "source": "Pico de Tancítaro GeoJSON from repository raw URL",
+        "result": "passed",
+        "details": "Loaded in public ArcGIS Map Viewer; polygon rendered; no CORS, format, or loading errors; no map saved."
+      },
+      {
+        "source": "Águila Real FeatureServer layer 34",
+        "result": "passed",
+        "details": "Loaded in public ArcGIS Map Viewer; one reserve polygon rendered; no access or CORS errors; no map saved."
+      }
+    ],
+    "remainingChecks": [
+      "Test Nevado de Toluca and Islas Marías raw GeoJSON URLs in Map Viewer; they use the same public GitHub raw hosting pattern as the successful Pico test.",
+      "Review source geometry against the relevant official references before promoting the drafts.",
+      "Create/save ArcGIS Online Web Map items only after the authenticated ArcGIS session workflow is available."
+    ]
+  }
 }
