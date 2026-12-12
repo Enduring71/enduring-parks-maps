@@ -11,7 +11,8 @@
     "The three GeoJSON layers reference the repository's public raw GeoJSON URLs. The files are derived from original CONANP shapefiles; original ZIP and SHP components remain unchanged.",
     "The Águila Real source query returned one Polygon feature with ADVC name, Certificate CONANP-76/2006, and 2,589.45 ha. The workbook WDPAID 107508 is kept distinct from the source FID and certificate identifier.",
     "GeoJSON URL loading and browser-side CORS still require validation in ArcGIS Map Viewer. These layers are source-linked and read-only; future editable landmarks or other map content should be added as separate editable layers.",
-    "ArcGIS Map Viewer proof-of-load passed for Pico de Tancítaro GeoJSON and the Águila Real FeatureServer layer. No map was saved or published during either test."
+    "ArcGIS Map Viewer proof-of-load passed for Pico de Tancítaro GeoJSON and the Águila Real FeatureServer layer. No map was saved or published during either test.",
+    "Follow-up ArcGIS Map Viewer test passed for both Nevado de Toluca and Islas Marías GeoJSON URLs. Together with the earlier Pico and Águila Real tests, all four supplemental source layers have now passed a browser load/render check without CORS or format errors."
   ],
   "drafts": [
     {
@@ -385,14 +386,18 @@
         "details": "Loaded in public ArcGIS Map Viewer; polygon rendered; no CORS, format, or loading errors; no map saved."
       },
       {
+        "source": "Nevado de Toluca and Islas Marías GeoJSON raw URLs",
+        "result": "passed",
+        "details": "Both layers loaded together in public ArcGIS Map Viewer and rendered; no CORS, format, or access errors; no map saved."
+      },
+      {
         "source": "Águila Real FeatureServer layer 34",
         "result": "passed",
         "details": "Loaded in public ArcGIS Map Viewer; one reserve polygon rendered; no access or CORS errors; no map saved."
       }
     ],
     "remainingChecks": [
-      "Test Nevado de Toluca and Islas Marías raw GeoJSON URLs in Map Viewer; they use the same public GitHub raw hosting pattern as the successful Pico test.",
-      "Review source geometry against the relevant official references before promoting the drafts.",
+      "Boundary comparison/approval against official source references before promoting the drafts.",
       "Create/save ArcGIS Online Web Map items only after the authenticated ArcGIS session workflow is available."
     ]
   }
