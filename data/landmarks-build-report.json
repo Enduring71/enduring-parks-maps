@@ -1,0 +1,19 @@
+{
+  "source": "Regional KMLs plus individual KMLs only where no regional map exists",
+  "regionalFiles": [
+    "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+    "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+    "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+    "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml"
+  ],
+  "individualFiles": [
+    "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+    "data/mymaps/1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc.kml",
+    "data/sierra-gorda.kml"
+  ],
+  "pointPlacemarksSeen": 59,
+  "includedFeatures": 59,
+  "duplicateMarkersOmitted": 0,
+  "reviewItems": [],
+  "duplicates": []
+}
