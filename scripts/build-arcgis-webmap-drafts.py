@@ -50,7 +50,7 @@ def get_extent(url, field, value):
     return None
 
 
-def make_webmap(area, title, url, expression, source_label, extent):
+def make_webmap(area, title, url, expression, source_label, extent, popup_fields):
     return {
         "operationalLayers": [{
             "id": "protected-area-boundary", "title": f"{area} boundary",
@@ -59,7 +59,7 @@ def make_webmap(area, title, url, expression, source_label, extent):
             "layerDefinition": {"definitionExpression": expression},
             "popupInfo": {
                 "title": title,
-                "fieldInfos": [{"fieldName": "WDPAID", "label": "Workbook WDPAID", "visible": True}],
+                "fieldInfos": [{"fieldName": field, "label": field, "visible": True} for field in popup_fields],
                 "description": f"Boundary source: {source_label}"
             }
         }],
@@ -87,14 +87,16 @@ def main():
                 "wdpaid": wdpaid, "area": area, "url": MAIN, "field": "WDPAID",
                 "value": wdpaid, "expression": f"WDPAID = {wdpaid}",
                 "sourceType": "ArcGIS FeatureServer",
-                "sourceLabel": "Enduring Parks Nov FeatureServer/0"
+                "sourceLabel": "Enduring Parks Nov FeatureServer/0", "popupFields": ["WDPAID"]
             })
         elif wdpaid == 101412:
             specs.append({
                 "wdpaid": wdpaid, "area": area, "url": REV, "field": "SITE_ID",
                 "value": 902308, "expression": "SITE_ID = 902308",
                 "sourceType": "Separate ArcGIS FeatureServer",
-                "sourceLabel": "Revillagigedo FeatureServer/0; SITE_ID 902308 is distinct from WDPAID 101412"
+                "sourceLabel": "Revillagigedo FeatureServer/0; SITE_ID 902308 is distinct from WDPAID 101412",
+                "popupFields": ["SITE_ID", "SITE_PID", "NAME"],
+                "sourceCrosswalk": {"workbookWDPAID": 101412, "sourceSITE_ID": 902308, "sourceSITE_PID": 902308}
             })
         else:
             pending.append({
@@ -122,10 +124,10 @@ def main():
             "wdpaid": spec["wdpaid"], "protectedArea": spec["area"], "title": title,
             "status": "draft_ready" if spec["sourceType"] == "ArcGIS FeatureServer" else "draft_ready_external_source",
             "sourceType": spec["sourceType"], "sourceUrl": spec["url"],
-            "sourceIdentifier": {"field": spec["field"], "value": spec["value"]},
+            "sourceIdentifier": {"field": spec["field"], "value": spec["value"], **({"crosswalk": spec["sourceCrosswalk"]} if spec.get("sourceCrosswalk") else {})},
             "extentStatus": "live_extent_loaded" if extent else "national_overview_fallback",
             "webMapData": make_webmap(spec["area"], title, spec["url"], spec["expression"],
-                                      spec["sourceLabel"], extent)
+                                      spec["sourceLabel"], extent, spec["popupFields"])
         })
 
     manifest = {
