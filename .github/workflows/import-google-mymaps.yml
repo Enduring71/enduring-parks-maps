@@ -106,6 +106,8 @@ jobs:
       # Keep generated GeoJSON synchronized with the exact KML exports downloaded above.
       - name: Build and validate protected-area landmark data
         run: |
+          python -m py_compile scripts/build-landmark-data.py scripts/validate-landmark-data.py scripts/reconcile-regional-wdpaids.py
+          node --check app.js
           python scripts/build-landmark-data.py
           python scripts/validate-landmark-data.py
       - name: Commit downloaded map exports and generated landmark data
