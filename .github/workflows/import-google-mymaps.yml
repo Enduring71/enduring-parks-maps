@@ -109,7 +109,7 @@ jobs:
       - name: Reconcile regional WDPAIDs against the Excel workbook
         run: python scripts/reconcile-regional-wdpaids.py
       # Keep generated GeoJSON synchronized with the exact KML exports downloaded above.
-      # Duplicate-marker matching uses five-decimal coordinate precision to absorb export rounding.
+      # Repeated source markers are reported for later review, not removed during this phase.
       - name: Build and validate protected-area landmark data
         run: |
           python -m py_compile scripts/build-landmark-data.py scripts/validate-landmark-data.py scripts/reconcile-regional-wdpaids.py
