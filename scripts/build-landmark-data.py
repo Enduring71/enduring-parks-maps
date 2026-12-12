@@ -235,7 +235,7 @@ def main():
         p = feature["properties"]
         lon, lat = feature["geometry"]["coordinates"]
         key = (p["WDPAID"], p["sourceMapId"], p["name"].casefold(),
-               round(lon, 7), round(lat, 7))
+               round(lon, 5), round(lat, 5))
         if key in unique:
             duplicates.append({
                 "WDPAID": p["WDPAID"], "name": p["name"],
