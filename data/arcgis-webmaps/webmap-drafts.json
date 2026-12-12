@@ -8,7 +8,7 @@
     "pending": 5,
     "mainFeatureServerDrafts": 118,
     "separateFeatureServerDrafts": 1,
-    "liveExtentsLoaded": 30
+    "liveExtentsLoaded": 60
   },
   "readyToCreate": [
     {
@@ -2062,7 +2062,7 @@
         "field": "WDPAID",
         "value": 5398
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2107,10 +2107,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11083402.61287961,
+            "ymin": 2141838.403958365,
+            "xmax": -11080495.345413309,
+            "ymax": 2145773.0471157036,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2130,7 +2130,7 @@
         "field": "WDPAID",
         "value": 5399
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2175,10 +2175,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -12866159.05998791,
+            "ymin": 3596030.6424521315,
+            "xmax": -12835576.782378184,
+            "ymax": 3652406.5403750786,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2198,7 +2198,7 @@
         "field": "WDPAID",
         "value": 5402
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2243,10 +2243,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11030979.509507662,
+            "ymin": 1989938.9584644418,
+            "xmax": -11028363.984155333,
+            "ymax": 1992227.8375121169,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2266,7 +2266,7 @@
         "field": "WDPAID",
         "value": 5404
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2311,10 +2311,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11125881.448845763,
+            "ymin": 1899902.941979976,
+            "xmax": -11112577.099235684,
+            "ymax": 1911808.2751038047,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2334,7 +2334,7 @@
         "field": "WDPAID",
         "value": 5405
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2379,10 +2379,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10250833.62733345,
+            "ymin": 1975055.2529709772,
+            "xmax": -10244090.734267864,
+            "ymax": 1979604.2576720358,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2402,7 +2402,7 @@
         "field": "WDPAID",
         "value": 5407
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2447,10 +2447,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -9734827.854533609,
+            "ymin": 2294973.55441633,
+            "xmax": -9728915.536003703,
+            "ymax": 2304280.9920178093,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2470,7 +2470,7 @@
         "field": "WDPAID",
         "value": 12466
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2515,10 +2515,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11067986.47230534,
+            "ymin": 2622672.2725901087,
+            "xmax": -11031884.299745971,
+            "ymax": 2685601.5148855452,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2538,7 +2538,7 @@
         "field": "WDPAID",
         "value": 12884
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2583,10 +2583,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -9665430.805744551,
+            "ymin": 2442215.8759516734,
+            "xmax": -9658161.622624287,
+            "ymax": 2457887.409300862,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2606,7 +2606,7 @@
         "field": "WDPAID",
         "value": 13695
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2651,10 +2651,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11628763.756077988,
+            "ymin": 2195311.73006172,
+            "xmax": -11557207.977570891,
+            "ymax": 2240203.8437793776,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2674,7 +2674,7 @@
         "field": "WDPAID",
         "value": 14290
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2719,10 +2719,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -9975747.989953691,
+            "ymin": 2401194.4093219466,
+            "xmax": -9972176.675564725,
+            "ymax": 2403624.348291566,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2742,7 +2742,7 @@
         "field": "WDPAID",
         "value": 18071
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2787,10 +2787,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11401438.149011027,
+            "ymin": 3086442.1240308466,
+            "xmax": -11339895.321033666,
+            "ymax": 3123707.433582382,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2810,7 +2810,7 @@
         "field": "WDPAID",
         "value": 20062
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2855,10 +2855,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -9800615.32530778,
+            "ymin": 2165143.4135071523,
+            "xmax": -9726730.180333253,
+            "ymax": 2288184.212291001,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2878,7 +2878,7 @@
         "field": "WDPAID",
         "value": 20063
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2923,10 +2923,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11057684.891375355,
+            "ymin": 2142355.6766530476,
+            "xmax": -11005696.206082335,
+            "ymax": 2170372.773074097,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -2946,7 +2946,7 @@
         "field": "WDPAID",
         "value": 20064
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -2991,10 +2991,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10391299.891272927,
+            "ymin": 1665066.6032524686,
+            "xmax": -10297896.26307769,
+            "ymax": 1758696.8183253303,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3014,7 +3014,7 @@
         "field": "WDPAID",
         "value": 20134
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3059,10 +3059,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10330394.64501117,
+            "ymin": 2033512.0311391426,
+            "xmax": -10253737.051049054,
+            "ymax": 2113954.918477392,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3082,7 +3082,7 @@
         "field": "WDPAID",
         "value": 34872
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3127,10 +3127,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11161183.983112542,
+            "ymin": 2942879.076685417,
+            "xmax": -11150930.833953414,
+            "ymax": 2956812.180220825,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3150,7 +3150,7 @@
         "field": "WDPAID",
         "value": 61401
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3195,10 +3195,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10067400.030451583,
+            "ymin": 2015797.9164363078,
+            "xmax": -9869173.409411138,
+            "ymax": 2237598.1698281,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3218,7 +3218,7 @@
         "field": "WDPAID",
         "value": 61409
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3263,10 +3263,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -12829864.907170553,
+            "ymin": 3046473.321301643,
+            "xmax": -12495155.739448104,
+            "ymax": 3249206.4974820907,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3286,7 +3286,7 @@
         "field": "WDPAID",
         "value": 67669
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3331,10 +3331,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10113386.59333244,
+            "ymin": 1878550.7475782908,
+            "xmax": -10095669.454838464,
+            "ymax": 1895569.2976490678,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3354,7 +3354,7 @@
         "field": "WDPAID",
         "value": 67670
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3399,10 +3399,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10136283.52012821,
+            "ymin": 1849990.4217553826,
+            "xmax": -10097746.301612627,
+            "ymax": 1887329.501929239,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3422,7 +3422,7 @@
         "field": "WDPAID",
         "value": 67671
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3467,10 +3467,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10146315.299236622,
+            "ymin": 1883616.2180300427,
+            "xmax": -10133456.737766946,
+            "ymax": 1888990.7643215018,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3490,7 +3490,7 @@
         "field": "WDPAID",
         "value": 67672
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3535,10 +3535,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10131233.874997824,
+            "ymin": 1902425.5456139694,
+            "xmax": -10124086.90687483,
+            "ymax": 1909544.6804440063,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3558,7 +3558,7 @@
         "field": "WDPAID",
         "value": 71021
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3603,10 +3603,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10076697.621673342,
+            "ymin": 2335676.7745058346,
+            "xmax": -10045534.443115782,
+            "ymax": 2391138.5986511293,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3626,7 +3626,7 @@
         "field": "WDPAID",
         "value": 71022
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3671,10 +3671,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -9823120.402263936,
+            "ymin": 2437757.011203554,
+            "xmax": -9742016.706281058,
+            "ymax": 2466623.552156699,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3694,7 +3694,7 @@
         "field": "WDPAID",
         "value": 95350
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3739,10 +3739,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11802209.294247491,
+            "ymin": 2453218.595054749,
+            "xmax": -11715121.078692218,
+            "ymax": 2615812.156265036,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3762,7 +3762,7 @@
         "field": "WDPAID",
         "value": 101409
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3807,10 +3807,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -12825974.187551523,
+            "ymin": 3636761.9312763773,
+            "xmax": -12647057.5332974,
+            "ymax": 3784183.6256600474,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3830,7 +3830,7 @@
         "field": "WDPAID",
         "value": 101411
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -3875,10 +3875,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -12266435.48072359,
+            "ymin": 2672812.3996794024,
+            "xmax": -12219313.871252716,
+            "ymax": 2717262.1712277755,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -3966,7 +3966,7 @@
         "field": "WDPAID",
         "value": 101414
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -4011,10 +4011,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11694889.953806236,
+            "ymin": 2198404.2539320416,
+            "xmax": -11681650.301080465,
+            "ymax": 2224226.2560549323,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -4034,7 +4034,7 @@
         "field": "WDPAID",
         "value": 101416
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -4079,10 +4079,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -11021341.689186607,
+            "ymin": 2521698.693895863,
+            "xmax": -11007310.832512097,
+            "ymax": 2560106.845404762,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
@@ -4102,7 +4102,7 @@
         "field": "WDPAID",
         "value": 101430
       },
-      "extentStatus": "national_overview_fallback",
+      "extentStatus": "live_extent_loaded",
       "webMapData": {
         "operationalLayers": [
           {
@@ -4147,10 +4147,10 @@
         "authoringAppVersion": "2026.1",
         "mapOptions": {
           "extent": {
-            "xmin": -12000000,
-            "ymin": 1800000,
-            "xmax": -9500000,
-            "ymax": 4200000,
+            "xmin": -10293932.529004645,
+            "ymin": 2047610.830488227,
+            "xmax": -10136566.412453977,
+            "ymax": 2175058.766136611,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
