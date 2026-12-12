@@ -163,7 +163,7 @@ def walk_folder(folder, inherited_wdpaid, folder_path, source_file, source_map_i
                         features, review, stats, forced_wdpaid=forced_wdpaid)
 
 
-def parse_kml(path, source_map_id, features, review, stats, forced_wdpaid=None):
+def parse_kml(path, source_map_id, features, review, stats, forced_wdpaid=None, source_label=None):
     tree = ET.parse(path)
     root = tree.getroot()
     if local(root.tag) != "kml":
@@ -173,7 +173,7 @@ def parse_kml(path, source_map_id, features, review, stats, forced_wdpaid=None):
     for container in containers:
         for child in list(container):
             if local(child.tag) == "folder":
-                walk_folder(child, None, [], str(path.relative_to(ROOT)),
+                walk_folder(child, None, [], source_label or str(path.relative_to(ROOT)),
                             source_map_id, features, review, stats,
                             forced_wdpaid=forced_wdpaid)
             elif local(child.tag) == "placemark" and forced_wdpaid:
@@ -181,7 +181,7 @@ def parse_kml(path, source_map_id, features, review, stats, forced_wdpaid=None):
                 pseudo = ET.Element("Folder")
                 ET.SubElement(pseudo, "name").text = "Individual map"
                 pseudo.append(child)
-                walk_folder(pseudo, None, [], str(path.relative_to(ROOT)),
+                walk_folder(pseudo, None, [], source_label or str(path.relative_to(ROOT)),
                             source_map_id, features, review, stats,
                             forced_wdpaid=forced_wdpaid)
 
@@ -200,10 +200,12 @@ def main():
         if item.get("scope") == "regional" and item.get("kml")
     })
     for relative in regional_files:
-        path = ROOT / relative
+        source_path = ROOT / relative
+        processed_path = ROOT / "data/processed/regions" / Path(relative).name
+        path = processed_path if processed_path.exists() else source_path
         if not path.exists():
             raise FileNotFoundError(f"Missing regional KML: {relative}")
-        parse_kml(path, "", features, review, stats)
+        parse_kml(path, "", features, review, stats, source_label=relative)
 
     individual_sources = {}
     for wdpaid, item in index.items():
