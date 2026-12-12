@@ -46,10 +46,12 @@ def request_json(url: str, params: dict[str, str], *, post: bool = False) -> dic
     )
     status_code = None
     content_type = "unknown"
+    final_url = url
     try:
         with urllib.request.urlopen(req, timeout=45) as response:
             status_code = response.status
             content_type = response.headers.get("Content-Type", "unknown")
+            final_url = response.geturl()
             payload = response.read().decode("utf-8", errors="replace")
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
@@ -67,7 +69,8 @@ def request_json(url: str, params: dict[str, str], *, post: bool = False) -> dic
             preview = preview.replace(marker, "[redacted]")
         raise RuntimeError(
             "ArcGIS returned a non-JSON response "
-            f"(HTTP {status_code}; Content-Type: {content_type}). "
+            f"(HTTP {status_code}; Content-Type: {content_type}; "
+            f"final response URL: {final_url}). "
             f"Response preview (first 240 characters): {preview!r}. "
             "Do not share any URL or text containing an authorization code or token."
         ) from exc
