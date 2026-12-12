@@ -36,7 +36,7 @@ for number, feature in enumerate(data.get("features", []), start=1):
         elif not (-180 <= lon <= 180 and -90 <= lat <= 90):
             errors.append(f"Feature {number}: coordinates outside longitude/latitude bounds")
     key = (wdpaid, str(props.get("name", "")).casefold(),
-           tuple(round(v, 7) for v in coords[:2]) if len(coords) >= 2 else ())
+           tuple(round(v, 5) for v in coords[:2]) if len(coords) >= 2 else ())
     if key in seen:
         errors.append(f"Feature {number}: duplicate WDPAID/name/coordinates")
     seen.add(key)
