@@ -135,11 +135,12 @@ async function showMap(wdpaid, updateUrl = true) {
     }).addTo(map);
 
     let landmarkCount = 0;
+    let landmarkError = null;
     try {
       landmarkCount = await loadLandmarks(wdpaid);
     } catch (error) {
       console.error("Landmark dataset could not be loaded:", error);
-      setStatus("Boundary loaded, but landmark data could not be loaded: " + error.message);
+      landmarkError = error;
     }
 
     const bounds = boundaryLayer.getBounds();
@@ -156,9 +157,11 @@ async function showMap(wdpaid, updateUrl = true) {
 
     const properties = geojson.features[0].properties || {};
     const name = properties.NAME || properties.name || properties.NAME_EN || properties.name_en || "";
-    const landmarkText = landmarkCount
-      ? " · " + landmarkCount + " landmark(s)"
-      : " · no mapped landmarks";
+    const landmarkText = landmarkError
+      ? " · landmark data unavailable (" + landmarkError.message + ")"
+      : landmarkCount
+        ? " · " + landmarkCount + " landmark(s)"
+        : " · no mapped landmarks";
     setStatus((name ? name + " · " : "") + "WDPAID " + wdpaid + " · " +
       geojson.features.length + " boundary feature(s)" + landmarkText + ".");
 
