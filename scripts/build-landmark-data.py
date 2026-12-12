@@ -38,9 +38,14 @@ def placemark_name(pm):
 
 def placemark_description(pm):
     value = text_of(pm, "description")
-    value = re.sub(r"<!\[CDATA\[|\]\]>", "", value)
-    return html.unescape(value).strip()
-
+    value = re.sub(r"<!\\[CDATA\\[|\\]\\]>", "", value)
+    value = re.sub(r"<[^>]+>", " ", value)
+    value = re.sub(r"\\s+", " ", html.unescape(value)).strip()
+    # Google My Maps sometimes exports an empty WDPA attribute table as a
+    # description. Do not show a list of empty field labels in the map popup.
+    if value and re.fullmatch(r"(?:[A-Z0-9_ ]+:\\s*)+", value, flags=re.I):
+        return ""
+    return value
 
 def placemark_wdpaids(pm):
     found = []
