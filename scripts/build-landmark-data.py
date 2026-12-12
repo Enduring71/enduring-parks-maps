@@ -267,8 +267,8 @@ def main():
     }
     REPORT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
                            encoding="utf-8")
-    print(f"Built {len(unique)} landmark features; {len(review)} review items; "
-          f"{len(duplicates)} duplicate markers omitted.")
+    print(f"Built {len(features)} landmark features; {len(review)} review items; "
+          f"{len(duplicates)} repeated markers detected and retained.")
 
 
 if __name__ == "__main__":
