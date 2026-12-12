@@ -12,8 +12,51 @@
     "data/sierra-gorda.kml"
   ],
   "pointPlacemarksSeen": 59,
-  "includedFeatures": 59,
-  "duplicateMarkersOmitted": 0,
+  "includedFeatures": 53,
+  "duplicateMarkersOmitted": 6,
   "reviewItems": [],
-  "duplicates": []
+  "duplicates": [
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Cueva Tejón",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Chanaj",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Ya'ajche",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Yatoch Barum",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Poza Po´op Chan",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    },
+    {
+      "WDPAID": "67671",
+      "name": "Campamento Lacandones",
+      "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+      "duplicateFolder": "Bonampak",
+      "keptFolder": "Bonampak"
+    }
+  ]
 }
