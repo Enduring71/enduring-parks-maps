@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build protected-area landmark GeoJSON from regional and individual KML exports.
 
+This build is intentionally deterministic so repeated exports produce stable map data.
+
 Regional KML points inherit the WDPAID from a polygon in their nearest containing
 folder. Individual KMLs are used only for map-index entries without regionalKml.
 Original KML files are never modified by this script.
