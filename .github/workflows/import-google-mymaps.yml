@@ -8,6 +8,7 @@ on:
       - 'scripts/reconcile-regional-wdpaids.py'
       - 'scripts/build-landmark-data.py'
       - 'scripts/validate-landmark-data.py'
+      - 'app.js'
   workflow_dispatch:
 
 permissions:
