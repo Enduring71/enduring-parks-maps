@@ -5,10 +5,18 @@ on:
     paths:
       - 'data/mymaps-index.json'
       - '.github/workflows/import-google-mymaps.yml'
+      - 'scripts/reconcile-regional-wdpaids.py'
+      - 'scripts/build-landmark-data.py'
+      - 'scripts/validate-landmark-data.py'
+      - 'app.js'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: enduring-parks-landmark-import
+  cancel-in-progress: false
 
 jobs:
   import-google-maps:
@@ -28,8 +36,10 @@ jobs:
           index = json.loads(Path("data/mymaps-index.json").read_text(encoding="utf-8"))
           maps = {}
           for wdpaid, item in index.items():
-              # Some protected areas are covered only by a regional export and
-              # do not have a separate individual Google My Maps source.
+              # Regional KML is the authoritative landmark source for these
+              # protected areas. Do not refresh their legacy individual exports.
+              if item.get("regionalKml"):
+                  continue
               if not item.get("mapId") or not item.get("kml"):
                   continue
               maps.setdefault(item["mapId"], {"mapId": item["mapId"], "names": [], "path": item["kml"]})
@@ -98,11 +108,20 @@ jobs:
           PY
       - name: Reconcile regional WDPAIDs against the Excel workbook
         run: python scripts/reconcile-regional-wdpaids.py
-      - name: Commit downloaded map exports and import report
+      # Keep generated GeoJSON synchronized with the exact KML exports downloaded above.
+      # Repeated source markers are reported for later review, not removed during this phase.
+      # Keep source KMLs and reconciled working copies in separate paths.
+      - name: Build and validate protected-area landmark data
+        run: |
+          python -m py_compile scripts/build-landmark-data.py scripts/validate-landmark-data.py scripts/reconcile-regional-wdpaids.py
+          node --check app.js
+          python scripts/build-landmark-data.py
+          python scripts/validate-landmark-data.py
+      - name: Commit downloaded map exports and generated landmark data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/mymaps data/regions data/mymaps-import-report.json
+          git add data/mymaps data/regions data/processed/regions data/mymaps-import-report.json data/landmarks.geojson data/landmarks-build-report.json
           if git diff --cached --quiet; then
             echo "No new KML files or report changes to commit."
           else

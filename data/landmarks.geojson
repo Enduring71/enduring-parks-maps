@@ -1,0 +1,1127 @@
+{
+  "type": "FeatureCollection",
+  "name": "Enduring Parks landmarks",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9477408321771,
+          15.8635266945847
+        ]
+      },
+      "properties": {
+        "name": "Ecobiosfera Expediciones - Rutas del Agua",
+        "description": "Note: Community based tourism projects could not be found in and around this Protected Area. This project originates in Tuxtla Gutierrez and claims to provide benefits to the communities of El Triunfo. Your feedback on their efforts is needed! To reserve, contact them via Whatsapp at +52 961 193 30 57. https://ecobiosfera.site/?cpt_services=rutas-del-agua-reserva-de-la-biosfera-el-triunfo Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "18062",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "El Triunfo Biosphere Reserve",
+        "sourcePlacemark": "Ecobiosfera Expediciones - Rutas del Agua"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.5882100054778,
+          16.1523559845504
+        ]
+      },
+      "properties": {
+        "name": "Centro Ecoturistico Sierra Morena",
+        "description": "This community based tourism project offers accommodations, a camping area, restaurant and guided hikes. Call or write via Whatsapp at +525551501455 or +52 961 269 5887 https://chiapasexperiencias.com/reserva-de-la-biosfera-la-sepultura/ https://www.facebook.com/profile.php?id=100064767334276 Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "903011",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "La Sepultura",
+        "sourcePlacemark": "Centro Ecoturistico Sierra Morena"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.5272374039782,
+          16.7583618056954
+        ]
+      },
+      "properties": {
+        "name": "COOPERATIVA CASCADA EL AGUACERO Cooperativa Cascada El Aguacero",
+        "description": "This cooperative offers accommodations for camping only, restaurant and guided tours. Guided hikes will lead you up a canyon to see caves, waterfalls and spectacular views. https://infosendasur.wixsite.com/ecoexcursionsendasur/cooperativa-cascada-el-aguaceroNeed help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "903017",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Selva El Ocote Biosphere Reserve",
+        "sourcePlacemark": "COOPERATIVA CASCADA EL AGUACERO Cooperativa Cascada El Aguacero"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.4756048826928,
+          17.0468903890074
+        ]
+      },
+      "properties": {
+        "name": "COOPERATIVA TOTOPAC-APIC PAC Cooperativa Totopac-Apic Pac",
+        "description": "This cooperative offers accommodations and camping sites, restaurant and guided boat tours. Boat tours will take you up a canyon to see caves, waterfalls and spectacular views. https://infosendasur.wixsite.com/ecoexcursionsendasur/cooperativa--totopac-apic-pac Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "903017",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Selva El Ocote Biosphere Reserve",
+        "sourcePlacemark": "COOPERATIVA TOTOPAC-APIC PAC Cooperativa Totopac-Apic Pac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.4736759,
+          16.8083812
+        ]
+      },
+      "properties": {
+        "name": "CENTRO ECOTURISTICO SIMA DE LAS COTORRAS",
+        "description": "This cooperative offers accommodations, a camping area, restaurant and guided tours. Guided hikes will lead you to a large cave where hundreds of parrots congregate annually. The tour also offers the opportunity to rappel into the cave. https://paraisosindigenas.com/chiapas/sima-de-las-cotorras https://infosendasur.wixsite.com/ecoexcursionsendasur/cooperativa-sima-de-las-cotorras Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "903017",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Selva El Ocote Biosphere Reserve",
+        "sourcePlacemark": "CENTRO ECOTURISTICO SIMA DE LAS COTORRAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.8149119747616,
+          15.2030406282076
+        ]
+      },
+      "properties": {
+        "name": "Red de Ecoturismo La Encrucijada",
+        "description": "This community cooperative offers boat tours to nearby beaches and bird watching spots. Boats to nearby small communities are available. They also offer lodging and camping spots along with local cuisine. Call or write via Whatsapp at +52 918 596 2514 https://www.facebook.com/redecoturismolaencrucijada?locale=es_LA Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "20064",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "La Encrucijada",
+        "sourcePlacemark": "Red de Ecoturismo La Encrucijada"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.6016649,
+          15.7990982
+        ]
+      },
+      "properties": {
+        "name": "Ecoturismo El Madresal",
+        "description": "This community cooperative offers boat tours to mangroves and bird watching spots. They also offer lodging with local cuisine. Call or write via Whatsapp at +52 966 666 6147 or +52 966 100 7296 https://www.elmadresal.com/ Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "20064",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "La Encrucijada",
+        "sourcePlacemark": "Ecoturismo El Madresal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.7390625,
+          15.7255625
+        ]
+      },
+      "properties": {
+        "name": "Santuario la Escobilla",
+        "description": "Sanctuary and nature preserve. Community ecotourism services include lodging, food, laguna tours and nighttime turtle tours on the beach. Contact via Whatsapp at +52 958 587 9882. https://www.ecoturismoenoaxaca.com/laescobilla.html Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "306834",
+        "sourceFile": "data/regions/1BVtBnjWkGDfvKqm69qzchNyOhhKVi98.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Playa de Escobilla Sanctuary",
+        "sourcePlacemark": "Santuario la Escobilla"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.8880267115348,
+          16.8221073418126
+        ]
+      },
+      "properties": {
+        "name": "Nueva Alianza Centro Ecoturístico",
+        "description": "Community based tourism. Stay at the accommodations in Frontera Corozal and then hire a guide service to take you to the archaeological site. Tour the nearby archaeological site and get there by traveling up-river in a boat. Call or write via Whatsapp at ++52 916 108 0433 https://www.hotelnuevaalianza.org/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67672",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Yaxchilán Natural Monument",
+        "sourcePlacemark": "Nueva Alianza Centro Ecoturístico"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.8851013054616,
+          16.8226062142833
+        ]
+      },
+      "properties": {
+        "name": "Escudo Jaguar Centro Ecoturístico",
+        "description": "Community based tourism. Stay at the accommodations in Frontera Corozal and then hire a guide service to take you to the archaeological site. Tour the nearby archaeological site and get there by traveling up-river in a boat. Call or write via Whatsapp at +529614231788 https://escudojaguarhotel.wixsite.com/escudo-jaguar. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67672",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Yaxchilán Natural Monument",
+        "sourcePlacemark": "Escudo Jaguar Centro Ecoturístico"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.88805,
+          16.81584
+        ]
+      },
+      "properties": {
+        "name": "Cooperativa Pájaro Jaguar IV",
+        "description": "Community based tourism. Stay at the accommodations in Frontera Corozal and then hire a guide service to take you to the archaeological site. Tour the nearby archaeological site and get there by traveling up-river in a boat. https://infosendasur.wixsite.com/ecoexcursionsendasur/cooperativa-pajaro-jaguar Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67672",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Yaxchilán Natural Monument",
+        "sourcePlacemark": "Cooperativa Pájaro Jaguar IV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.132542304634,
+          16.7581045521192
+        ]
+      },
+      "properties": {
+        "name": "Top Che Ecolodge/Campamento Top Che",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, rafting, and farm tours. Call or write via Whatsapp at +529161016959 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-top-che http://topche.mx/#section-home Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Top Che Ecolodge/Campamento Top Che"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1131531054629,
+          16.7657979659646
+        ]
+      },
+      "properties": {
+        "name": "Campamento Cueva Tejón",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--cueva-del-tejon Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Cueva Tejón"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1039929342992,
+          16.7703916115018
+        ]
+      },
+      "properties": {
+        "name": "Campamento Chanaj",
+        "description": "This family owned outfit offers accommodations, restaurant and guided tours. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-chanaj Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Chanaj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.128713305463,
+          16.763604311141
+        ]
+      },
+      "properties": {
+        "name": "Campamento Ya'ajche",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-yaajche Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Ya'ajche"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1186945698814,
+          16.7579109157372
+        ]
+      },
+      "properties": {
+        "name": "Campamento Rio Lacanjá",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, and rafting. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-rio-lacanja Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Rio Lacanjá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.133937841045,
+          16.7576423840371
+        ]
+      },
+      "properties": {
+        "name": "Campamento Yatoch Barum",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--yatoch-barumNeed help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Yatoch Barum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.2734973342979,
+          16.8235990536276
+        ]
+      },
+      "properties": {
+        "name": "Campamento Poza Po´op Chan",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--yatoch-barumNeed help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Poza Po´op Chan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1261379342993,
+          16.7682392477078
+        ]
+      },
+      "properties": {
+        "name": "Campamento Lacandones",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, and rafting. https://paraisosindigenas.com/chiapas/campamento-lacandones or contact via Whatsapp at +52 916 140 3502 Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Lacandones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.8614393343117,
+          16.2568887846052
+        ]
+      },
+      "properties": {
+        "name": "Las Guacamayas, Centro Ecoturístico/Ecolodge Ara Macao, Las Guacamayas",
+        "description": "This cooperative offers accommodations, restaurant, guided hikes, kayaking, wildlife viewing of red macaws. Write or call via Whatsapp at +529631514803 https://infosendasur.wixsite.com/ecoexcursionsendasur/centro-ecoturistico-las-guacamayas https://lasguacamayas.org.mx/en/ Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "227",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Montes Azules Biosphere Reserve",
+        "sourcePlacemark": "Las Guacamayas, Centro Ecoturístico/Ecolodge Ara Macao, Las Guacamayas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.9022209208219,
+          16.2089188356859
+        ]
+      },
+      "properties": {
+        "name": "Canto de la Selva Jungle Lodge",
+        "description": "This cooperative offers accommodations, restaurant, guided hikes, kayaking. Write or call via Whatsapp at +52 55 7450 0192 https://paraisosindigenas.com/chiapas/canto-de-la-selva https://www.cantodelaselva.com.mx/ Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "227",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Montes Azules Biosphere Reserve",
+        "sourcePlacemark": "Canto de la Selva Jungle Lodge"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1446826054611,
+          16.8415187195869
+        ]
+      },
+      "properties": {
+        "name": "Tres Lagunas",
+        "description": "This cooperative offers accommodations, restaurant, guided hikes, kayaking. Write or call via Whatsapp at +52 961 192 23 52 or +52 916 126 2075 http://www.treslagunas.com.mx/ Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "227",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Montes Azules Biosphere Reserve",
+        "sourcePlacemark": "Tres Lagunas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.3302522869143,
+          16.1981699862911
+        ]
+      },
+      "properties": {
+        "name": "Centro Ecoturístico Las Nubes",
+        "description": "This outfit offers accommodations, areas to camp, restaurant and guided hikes. Call or write via Whatsapp at +50249720204 https://paraisosindigenas.com/chiapas/centro-turistico-causas-verdes-las-nubes Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "227",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Montes Azules Biosphere Reserve",
+        "sourcePlacemark": "Centro Ecoturístico Las Nubes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5850621511183,
+          16.9793131963769
+        ]
+      },
+      "properties": {
+        "name": "Nahá Ecoturismo/Centro Ecoturístico Nahá",
+        "description": "This cooperative offers accommodations, restaurant, guided hikes, kayaking. Write or call via Whatsapp at +52 919 156 8339 or +52 916 101 8664 https://paraisosindigenas.com/chiapas/centro-ecoturistico-naha Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "902282",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Nahá-Metzabok Biosphere Reserve and Protection Area of Flora and Fauna",
+        "sourcePlacemark": "Nahá Ecoturismo/Centro Ecoturístico Nahá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.132542,
+          16.758105
+        ]
+      },
+      "properties": {
+        "name": "Top Che Ecolodge/Campamento Top Che",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, rafting, and farm tours. Call or write via Whatsapp at +529161016959 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-top-che http://topche.mx/#section-home Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Top Che Ecolodge/Campamento Top Che"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.113153,
+          16.765798
+        ]
+      },
+      "properties": {
+        "name": "Campamento Cueva Tejón",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--cueva-del-tejon Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Cueva Tejón"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.103993,
+          16.770392
+        ]
+      },
+      "properties": {
+        "name": "Campamento Chanaj",
+        "description": "This family owned outfit offers accommodations, restaurant and guided tours. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-chanaj Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Chanaj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.128713,
+          16.763604
+        ]
+      },
+      "properties": {
+        "name": "Campamento Ya'ajche",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-yaajche Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Ya'ajche"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.118695,
+          16.757911
+        ]
+      },
+      "properties": {
+        "name": "Campamento Rio Lacanjá",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, and rafting. https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento-rio-lacanja Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Rio Lacanjá"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.133938,
+          16.757642
+        ]
+      },
+      "properties": {
+        "name": "Campamento Yatoch Barum",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--yatoch-barumNeed help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Yatoch Barum"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.273497,
+          16.823599
+        ]
+      },
+      "properties": {
+        "name": "Campamento Poza Po´op Chan",
+        "description": "This outfit offers accommodations, restaurant and guided hikes. Call or write via Whatsapp at +529676783909 https://infosendasur.wixsite.com/ecoexcursionsendasur/campamento--yatoch-barum Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Poza Po´op Chan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.126138,
+          16.768239
+        ]
+      },
+      "properties": {
+        "name": "Campamento Lacandones",
+        "description": "This outfit offers accommodations, restaurant, guided hikes, and rafting. https://paraisosindigenas.com/chiapas/campamento-lacandones or contact via Whatsapp at +52 916 140 3502 Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "67671",
+        "sourceFile": "data/regions/1DOIN05MgWswhgZ4P07tosplAwqqIBcI.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Bonampak",
+        "sourcePlacemark": "Campamento Lacandones"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.0672400053898,
+          19.4764264818231
+        ]
+      },
+      "properties": {
+        "name": "BÁALAM NAH\nLA CASA DEL SIGILO",
+        "description": "Community based tourism.. Camping, Cenotes, Local Cuisine. Contact via Whatsapp at +529831245744. https://www.viajaturismocomunitario.com/en/baalam-nah-casa-del-jaguar. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "20062",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Sian Ka'an Marine Protected Area and Terrestrial and Inland Waters Protected Area",
+        "sourcePlacemark": "BÁALAM NAH\nLA CASA DEL SIGILO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6164491999999,
+          20.0751148318993
+        ]
+      },
+      "properties": {
+        "name": "COMMUNITY TOURS SIAN KA'AN",
+        "description": "Community based tourism. Birdwatching, kayaking. Call or write via Whatsapp at +529841140750 https://www.viajaturismocomunitario.com/en/community-tours-sian-kaan. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "20062",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Sian Ka'an Marine Protected Area and Terrestrial and Inland Waters Protected Area",
+        "sourcePlacemark": "COMMUNITY TOURS SIAN KA'AN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.0547077624013,
+          19.4764214554055
+        ]
+      },
+      "properties": {
+        "name": "SÍIJIL NOH HÁ",
+        "description": "Community based tourism. Cabins, cenotes, kayaking, birdwatching, local cuisine. Contact via Whatsapp at +529832113346. https://www.viajaturismocomunitario.com/en/siijil-noh-ha. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "20062",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Sian Ka'an Marine Protected Area and Terrestrial and Inland Waters Protected Area",
+        "sourcePlacemark": "SÍIJIL NOH HÁ"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.1336741860587,
+          19.8428359668521
+        ]
+      },
+      "properties": {
+        "name": "XYAAT ECOTURISMO COMUNITARIO MAYA",
+        "description": "Community based tourism. Cabins, local culture and cuisine, guided tours, birdwatching. Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "20062",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Sian Ka'an Marine Protected Area and Terrestrial and Inland Waters Protected Area",
+        "sourcePlacemark": "XYAAT ECOTURISMO COMUNITARIO MAYA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.291195,
+          18.810849
+        ]
+      },
+      "properties": {
+        "name": "El Centro Etnoecoturístico La Raíz del Futuro",
+        "description": "Tent camping, hiking, birdwatching, regional food and culture. Call or write via Whatsapp at +52 981 171 77 83 https://www.visitcalakmul.com/union-20-de-junio-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "El Centro Etnoecoturístico La Raíz del Futuro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.441579,
+          18.398685
+        ]
+      },
+      "properties": {
+        "name": "Servicios Ecoturístico el Hormiguero",
+        "description": "Cabins, camping, hiking, archaeology, local culture and cuisine. Contact via Whatsapp at +529831195598. https://www.visitcalakmul.com/eugenio-echeverria-castellot-ii-2/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "Servicios Ecoturístico el Hormiguero"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.448974,
+          18.551184
+        ]
+      },
+      "properties": {
+        "name": "Valentín Natural, Servicios Ecoturístico",
+        "description": "Camping, birdwatching and local cuisine. Contact via Whatsapp at +52 981 171 77 83. https://www.visitcalakmul.com/valentin-gomez-farias-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "Valentín Natural, Servicios Ecoturístico"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.306831,
+          18.451548
+        ]
+      },
+      "properties": {
+        "name": "20 de Noviembre",
+        "description": "Archaeology, local arts and crafts workshops, local cuisine. Contact via Whatsapp at +525565273428. https://www.visitcalakmul.com/20-noviembre-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "20 de Noviembre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.454061,
+          18.222902
+        ]
+      },
+      "properties": {
+        "name": "Grutas de Colón",
+        "description": "Caving, local cuisine. Contact via Whatsapp at +52 981 171 77 83. https://www.visitcalakmul.com/cristobal-colon-community/. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "Grutas de Colón"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.893251,
+          18.488172
+        ]
+      },
+      "properties": {
+        "name": "Campamento Yaax'che",
+        "description": "Camping, caving, hiking, birdwatching, archaeology, local cuisine. Contact via Whatsapp at +529831011921. https://www.viajaturismocomunitario.com/en/campamento-yaax-che. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "Campamento Yaax'che"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.806042,
+          19.930126
+        ]
+      },
+      "properties": {
+        "name": "Béej Ka'ax Ha KANTEMÓ \nLA CUEVA DE LAS SERPIENTES COLGANTES",
+        "description": "Cabins, camping, birdwatching, wildlife caving, local cuisine. Contact via Whatsapp at +529979774920. https://www.viajaturismocomunitario.com/en/beej-kaax-ha-kantemo. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "Béej Ka'ax Ha KANTEMÓ \nLA CUEVA DE LAS SERPIENTES COLGANTES"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.593774,
+          19.4968
+        ]
+      },
+      "properties": {
+        "name": "KÍICHPAM K'ÁAX CENTRO ECOTURÍSTICO",
+        "description": "Lodging, local cuisine, cenotes, nature & culture tours. Contact via Whatsapp at ++529831129044. https://www.viajaturismocomunitario.com/en/kiichpam-kaax-centro-ecoturistico. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "61401",
+        "sourceFile": "data/regions/1QFl5zv7rZx8ZeHKiyzfQbB3z3yu7h1A.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Biosphere Reserve Calakmul",
+        "sourcePlacemark": "KÍICHPAM K'ÁAX CENTRO ECOTURÍSTICO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.1550198743809,
+          21.5969931708347
+        ]
+      },
+      "properties": {
+        "name": "Rio Lagartos Xplore",
+        "description": "Descripción: https://www.viajaturismocomunitario.com/rio-lagartos-xplore. Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "71022",
+        "sourceFile": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Ría Lagartos Terrestrial and Inland Waters Protected Area",
+        "sourcePlacemark": "Rio Lagartos Xplore"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.2320246099256,
+          21.5680631825562
+        ]
+      },
+      "properties": {
+        "name": "Punta Nichili San Felipe y Naturaleza",
+        "description": "Descripción: Community based tourism. https://www.viajaturismocomunitario.com/punta-nichili-san-felipe Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "71022",
+        "sourceFile": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Ría Lagartos Terrestrial and Inland Waters Protected Area",
+        "sourcePlacemark": "Punta Nichili San Felipe y Naturaleza"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.490115,
+          18.788574
+        ]
+      },
+      "properties": {
+        "name": "Isla de Pájaro",
+        "description": "https://www.viajaturismocomunitario.com/en/isla-de-pajaros. Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "101430",
+        "sourceFile": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Laguna de Términos Marine Protected Area",
+        "sourcePlacemark": "Isla de Pájaro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.490115,
+          18.788635
+        ]
+      },
+      "properties": {
+        "name": "Isla Valor",
+        "description": "https://www.viajaturismocomunitario.com/en/isla-valor. Need help? Write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "101430",
+        "sourceFile": "data/regions/1scV4NSLqQKeSuFXQ-mp44S4LaWlKYjE.kml",
+        "sourceMapId": "",
+        "sourceFolder": "Laguna de Términos Marine Protected Area",
+        "sourcePlacemark": "Isla Valor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.0323220197665,
+          17.8625029563971
+        ]
+      },
+      "properties": {
+        "name": "Tejedores de Aventura",
+        "description": "description: Macaw guide services by the community of San Pedro Jocotipac. Community based ecotourism guide services for seeing green macaws in the wild by Tejedores de Aventura from the community of San Pedro Jocotipac, Oaxaca. Contact Don Floriberto via Whatsapp at (+52 951 474 2475). Or contact Gladys at (+52 951 161 3476). Accommodations can be found in the nearby city of San Juan Bautista Cuicatlan. Posada Don Pedro (+52 236 374 0036) has been vetted. Note that the city is very hot during the macaw viewing season and the hotels do not have air conditioning. Ask the guides about the option for open air hammock accommodations at the Canyon.",
+        "WDPAID": "166970",
+        "sourceFile": "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+        "sourceMapId": "1LDYgCeAwG6ue7946RUEx5idhuHvrdwU",
+        "sourceFolder": "Biosphere Reserve Tehuacán-Cuicatlán",
+        "sourcePlacemark": "Tejedores de Aventura"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.6174206192824,
+          18.3140338280904
+        ]
+      },
+      "properties": {
+        "name": "Centro Ecoturístico San Juan Raya",
+        "description": "description: http://www.sanjuanraya.com/inicio.html Whatsapp: +52 238 178 2005",
+        "WDPAID": "166970",
+        "sourceFile": "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+        "sourceMapId": "1LDYgCeAwG6ue7946RUEx5idhuHvrdwU",
+        "sourceFolder": "Biosphere Reserve Tehuacán-Cuicatlán",
+        "sourcePlacemark": "Centro Ecoturístico San Juan Raya"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.3307574477362,
+          18.811013221241
+        ]
+      },
+      "properties": {
+        "name": "Zinacantan:  Conservation and Mezcal",
+        "description": "description: A conservation project that produces mezcal. Contact Fabiola on Whatsapp at +52 244 123 6602 to arrange a tour of the areas of restoration, the mezcal factory and the mezcaleria. Or, message Diana thru Instagram via @zinacantan.mezcal. Visit an older world and sip mezcal with the sounds and smells of the countryside.",
+        "WDPAID": "166970",
+        "sourceFile": "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+        "sourceMapId": "1LDYgCeAwG6ue7946RUEx5idhuHvrdwU",
+        "sourceFolder": "Sierra de Tentzo",
+        "sourcePlacemark": "Zinacantan:  Conservation and Mezcal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.02459335,
+          18.36888363
+        ]
+      },
+      "properties": {
+        "name": "Reserva Ecologica Benito Juarez",
+        "description": "Community based ecotourism guide services and accommodations near Catemaco, Veracruz named Reserva Ecologica Benito Juarez (+522941557882). http://xn--cabaascascadasencantadas-3kc.com/#details",
+        "WDPAID": "166970",
+        "sourceFile": "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+        "sourceMapId": "1LDYgCeAwG6ue7946RUEx5idhuHvrdwU",
+        "sourceFolder": "Los Tuxtlas",
+        "sourcePlacemark": "Reserva Ecologica Benito Juarez"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.9317777777778,
+          18.3775
+        ]
+      },
+      "properties": {
+        "name": "La Reserva Ecológica La Otra Opción",
+        "description": "Community based ecotourism and restoration project with accommodations and guide services near Catemaco, Veracruz by La Otra Opcion (+522941079258). https://laotraopcion.mx/",
+        "WDPAID": "166970",
+        "sourceFile": "data/mymaps/1LDYgCeAwG6ue7946RUEx5idhuHvrdwU.kml",
+        "sourceMapId": "1LDYgCeAwG6ue7946RUEx5idhuHvrdwU",
+        "sourceFolder": "Los Tuxtlas",
+        "sourcePlacemark": "La Reserva Ecológica La Otra Opción"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0613431,
+          19.0124906
+        ]
+      },
+      "properties": {
+        "name": "Adventutitlan",
+        "description": "Descripción: https://adventutitlan-tepoztlan.negocio.site/ https://www.facebook.com/profile.php?id=100046908145709",
+        "WDPAID": "5379",
+        "sourceFile": "data/mymaps/1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc.kml",
+        "sourceMapId": "1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc",
+        "sourceFolder": "WDPA_WDOECM_Jan2024_Public_5379_shp-polygons",
+        "sourcePlacemark": "Adventutitlan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.0596372204238,
+          19.013423831767
+        ]
+      },
+      "properties": {
+        "name": "Hospedaje Xochitepetl",
+        "description": "Descripción: Whatsapp +52 739 395 5374",
+        "WDPAID": "5379",
+        "sourceFile": "data/mymaps/1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc.kml",
+        "sourceMapId": "1QeeXcCXt6kaFfYMLZXL8Ijhhd5cmgUc",
+        "sourceFolder": "WDPA_WDOECM_Jan2024_Public_5379_shp-polygons",
+        "sourcePlacemark": "Hospedaje Xochitepetl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.8565706899838,
+          21.4380503651025
+        ]
+      },
+      "properties": {
+        "name": "Grupo Ecoturistico El Platanal",
+        "description": "Community based ecotourism Grupo Ecoturistico El Platanal located in El Platanal, Guanajuato. Call or write via Whatsapp +52 487 140 7357 or +52 487 146 3749 to ask about what services are offered and to reserve. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help. https://www.facebook.com/GRUPO-Ecotur%C3%ADstico-El-platanal-101968482080475",
+        "WDPAID": "103166",
+        "sourceFile": "data/sierra-gorda.kml",
+        "sourceMapId": "1i5kUIlmacDOPaFBjZkX3xztjy6CEB4Y",
+        "sourceFolder": "WDPA_WDOECM_Feb2024_Public_103166_shp-polygons",
+        "sourcePlacemark": "Grupo Ecoturistico El Platanal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1721052015034,
+          21.5140456599958
+        ]
+      },
+      "properties": {
+        "name": "Valle Verde",
+        "description": "Community based ecotourism at Valle Verde, Queretaro. Call or write via Whatsapp +52 441 103 9239 to ask about what services are offered and to reserve. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "103166",
+        "sourceFile": "data/sierra-gorda.kml",
+        "sourceMapId": "1i5kUIlmacDOPaFBjZkX3xztjy6CEB4Y",
+        "sourceFolder": "WDPA_WDOECM_Feb2024_Public_103166_shp-polygons",
+        "sourcePlacemark": "Valle Verde"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.6549097449628,
+          21.3310889739417
+        ]
+      },
+      "properties": {
+        "name": "Centro Turístico Santa María de Cocos Sótano del Barro",
+        "description": "Community based ecotourism Community based ecotourism Centro Turístico Santa María de los Cocos Sótano del Barro located in Santa Maria de los Cocos, Queretaro. Call or write via Whatsapp +52 441 204 3462 to ask about what services are offered and to reserve. https://www.facebook.com/S%C3%B3tano-DEL-BARRO-284739961664412/ located in Santa Maria de Cocos, Queretaro. Call or write via Whatsapp +52 441 204 3462 to ask about what services are offered and to reserve. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help. https://www.facebook.com/S%C3%B3tano-DEL-BARRO-284739961664412/",
+        "WDPAID": "103166",
+        "sourceFile": "data/sierra-gorda.kml",
+        "sourceMapId": "1i5kUIlmacDOPaFBjZkX3xztjy6CEB4Y",
+        "sourceFolder": "WDPA_WDOECM_Feb2024_Public_103166_shp-polygons",
+        "sourcePlacemark": "Centro Turístico Santa María de Cocos Sótano del Barro"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.6095445928236,
+          21.2377038569474
+        ]
+      },
+      "properties": {
+        "name": "Sauz de Guadalupe",
+        "description": "Community based ecotourism at Sauz de Guadalupe, Queretaro. Call or write via Whatsapp +52 441 116 9231 to ask about what services are offered and to reserve. Or write us at enduringparks@gmail.com or +1 830 822 7103 and see how we can help.",
+        "WDPAID": "103166",
+        "sourceFile": "data/sierra-gorda.kml",
+        "sourceMapId": "1i5kUIlmacDOPaFBjZkX3xztjy6CEB4Y",
+        "sourceFolder": "WDPA_WDOECM_Feb2024_Public_103166_shp-polygons",
+        "sourcePlacemark": "Sauz de Guadalupe"
+      }
+    }
+  ]
+}

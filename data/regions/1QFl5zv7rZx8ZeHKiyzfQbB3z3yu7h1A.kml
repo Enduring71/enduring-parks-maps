@@ -299,14 +299,14 @@
       <name><![CDATA[Sian Ka'an Marine Protected Area and Terrestrial and Inland Waters Protected Area]]></name>
       <Placemark>
         <name><![CDATA[Sian Ka'an]]></name>
-        <description><![CDATA[description: <br>WDPAID: 20062<br>WDPA_PID: 902281<br>PA_DEF: 1<br>NAME: Sian Ka'an<br>ORIG_NAME: Sian Ka'an<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)<br>MARINE: 1<br>REP_M_AREA: 0<br>GIS_M_AREA: 1880.86<br>REP_AREA: 6521.93<br>GIS_AREA: 6559.4<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2003<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-ROO<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 902281<br>WDPA_PID: 902281<br>PA_DEF: 1<br>NAME: Sian Ka'an<br>ORIG_NAME: Sian Ka'an<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)<br>MARINE: 1<br>REP_M_AREA: 0<br>GIS_M_AREA: 1880.86<br>REP_AREA: 6521.93<br>GIS_AREA: 6559.4<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2003<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-ROO<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-1A237E-2301-92</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>20062</value>
+            <value>902281</value>
           </Data>
           <Data name="WDPA_PID">
             <value>902281</value>
@@ -898,14 +898,14 @@ LA CASA DEL SIGILO</name>
       <name>Biosphere Reserve Ría Celestún Marine Protected Area  and Terrestrial and Inland Waters Protected Area</name>
       <Placemark>
         <name>Biosphere Reserve Ría Celestún Marine Protected Area and Terrestrial and Inland Waters Protected Area</name>
-        <description><![CDATA[description: <br>WDPAID: 71021<br>WDPA_PID: 902284<br>PA_DEF: 1<br>NAME: Reserva de la Biosfera Ría Celestún<br>ORIG_NAME: Reserva de la Biosfera Ría Celestún<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)(iv)(v)<br>MARINE: 1<br>REP_M_AREA: 0<br>GIS_M_AREA: 211.341<br>REP_AREA: 814.82<br>GIS_AREA: 817.686<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 902284<br>WDPA_PID: 902284<br>PA_DEF: 1<br>NAME: Reserva de la Biosfera Ría Celestún<br>ORIG_NAME: Reserva de la Biosfera Ría Celestún<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iii)(iv)(v)<br>MARINE: 1<br>REP_M_AREA: 0<br>GIS_M_AREA: 211.341<br>REP_AREA: 814.82<br>GIS_AREA: 817.686<br>NO_TAKE: Not Reported<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2004<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-YUC<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-097138-1000-130</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>71021</value>
+            <value>902284</value>
           </Data>
           <Data name="WDPA_PID">
             <value>902284</value>
@@ -2739,14 +2739,14 @@ LA CUEVA DE LAS SERPIENTES COLGANTES]]></name>
       <name>Biosphere Reserve Pantanos de Centla Terrestrial and Inland Waters Protected Area</name>
       <Placemark>
         <name>Pantanos de Centla</name>
-        <description><![CDATA[description: <br>WDPAID: 20134<br>WDPA_PID: 95351<br>PA_DEF: 1<br>NAME: Reserva de la Biosfera Pantanos de Centla<br>ORIG_NAME: Reserva de la Biosfera Pantanos de Centla<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iv)<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 3027.06<br>GIS_AREA: 3052.37<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1995<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-TAB<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 95351<br>WDPA_PID: 95351<br>PA_DEF: 1<br>NAME: Reserva de la Biosfera Pantanos de Centla<br>ORIG_NAME: Reserva de la Biosfera Pantanos de Centla<br>DESIG: Sitio Ramsar, Humedal de Importancia Internacional<br>DESIG_ENG: Ramsar Site, Wetland of International Importance<br>DESIG_TYPE: International<br>IUCN_CAT: Not Reported<br>INT_CRIT: (i)(ii)(iv)<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 3027.06<br>GIS_AREA: 3052.37<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1995<br>GOV_TYPE: Not Reported<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Not Reported<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1856<br>SUB_LOC: MX-TAB<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-097138-1000-94</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>20134</value>
+            <value>95351</value>
           </Data>
           <Data name="WDPA_PID">
             <value>95351</value>
