@@ -23,7 +23,7 @@ The application currently tries the WDPAID field names \`WDPAID\`, \`wdpaid_1\`,
 
 - The four regional KML exports are the source for protected areas represented in those regional maps.
 - Individual KML exports are imported only for protected areas without regional coverage.
-- Original KML exports are preserved as source files.
+- Original regional KML exports are preserved unchanged under `data/regions/`; WDPAID-reconciled working copies are written under `data/processed/regions/`.
 - \`scripts/build-landmark-data.py\` extracts point features and assigns regional points using the WDPAID attached to a polygon in the point's containing folder (inherited from the nearest ancestor folder when necessary).
 - \`scripts/validate-landmark-data.py\` checks point geometry, coordinates, names, and WDPAID references against the map index.
 - The generated \`data/landmarks.geojson\` contains point features only. The build report records points that need review and duplicate markers omitted from the public dataset.
