@@ -16,7 +16,7 @@ The three CONANP GeoJSON working copies are not yet published as a managed ArcGI
 - `webmap-drafts.json` — one ArcGIS Web Map JSON payload for each of the 119 areas with a usable FeatureServer source, plus a list of the five pending areas.
 - `map-readiness.csv` — concise per-area map readiness register.
 
-The source inventory snapshot is `data/protected-area-polygons/protected-area-inventory.csv`.
+The source inventory snapshot is `data/protected-area-polygons/protected-area-inventory.csv`. The current generated manifest has **119 of 119 live opening extents** and five pending source records.
 
 ## Regeneration
 
