@@ -26,26 +26,23 @@ The two Ría Celestún records must remain separately flagged for review. Do not
 
 ## Inventory gaps
 
-The following six inventory WDPAIDs were previously found absent from the primary FeatureServer and were also absent from the live targeted query on the date above:
+The following five in-scope WDPAIDs were previously found absent from the primary FeatureServer and were also absent from the live targeted query on the date above:
 
 - 3071 — Nevado de Toluca
 - 5397 — Pico de Tancítaro
 - 18062 — El Triunfo
 - 101412 — Archipiélago de Revillagigedo
 - 306809 — Islas Marías
-- 107508 — Área de Protección del Águila Real de la Serranía de Juan Grande
 
 Separate source handling already established for some of these:
-- Nevado de Toluca, Pico de Tancítaro and Islas Marías: CONANP shapefile-derived GeoJSON files are maintained in `data/protected-area-polygons/conanp/geojson/`.
+- Nevado de Toluca, Pico de Tancítaro, El Triunfo and Islas Marías: validated CONANP June 2026 polygons are maintained in `data/protected-area-polygons/managed/supplemental-protected-area-boundaries.geojson`; source archive and overlay metrics are retained separately.
 - Archipiélago de Revillagigedo: a separate public FeatureServer is available. Its source `SITE_ID` is 902308; this is not the same identifier as workbook WDPAID 101412. Maintain an explicit crosswalk and keep the identifiers distinct.
-- El Triunfo: a candidate polygon exists in the regional KML source, but its boundary still needs confirmation before treating it as the final source.
-- Águila Real de la Serranía de Juan Grande: no replacement boundary is confirmed in this note.
 
 ## Workflow decision
 
 1. Use the primary FeatureServer for areas with a verified WDPAID match, but label these as **source match — geometry not yet individually verified** until each target boundary is reviewed.
 2. Preserve duplicate feature records and record a review flag rather than making assumptions.
-3. Use the separate CONANP, Revillagigedo and KML source paths for the relevant gaps, with provenance and identifier crosswalks.
+3. Use the managed CONANP supplemental dataset and the separate Revillagigedo FeatureServer for the remaining in-scope gaps, with provenance and identifier crosswalks.
 4. Keep raw source files unchanged. Any normalized/curated dataset must be a separate managed layer or generated artifact.
 5. Do not publish Web Maps or change the production site as part of this validation step.
 
@@ -54,7 +51,7 @@ Separate source handling already established for some of these:
 Attribute-only check:
 
 ```
-https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Enduring_Parks_Nov/FeatureServer/0/query?where=WDPAID%20IN%20(20062%2C71021%2C61401%2C3071%2C5397%2C18062%2C101412%2C306809%2C107508)&outFields=WDPAID%2Cname&returnGeometry=false&f=pjson
+https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Enduring_Parks_Nov/FeatureServer/0/query?where=WDPAID%20IN%20(20062%2C71021%2C61401%2C3071%2C5397%2C18062%2C101412%2C306809)&outFields=WDPAID%2Cname&returnGeometry=false&f=pjson
 ```
 
 Geometry spot-check query:
