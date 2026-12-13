@@ -2,17 +2,16 @@
   "title": "Enduring Parks — Supplemental Individual ArcGIS Web Map Drafts",
   "status": "SUPPLEMENTAL DRAFTS ONLY — not ArcGIS Online items; not published",
   "counts": {
-    "supplementalDrafts": 4,
+    "supplementalDrafts": 3,
     "conanpGeoJSONDrafts": 3,
-    "conanpAttributedFeatureServerDrafts": 1
+    "conanpAttributedFeatureServerDrafts": 0
   },
   "notes": [
-    "These four drafts supplement, but do not yet alter, the primary 119-draft manifest or its generator script.",
-    "The three GeoJSON layers reference the repository's public raw GeoJSON URLs. The files are derived from original CONANP shapefiles; original ZIP and SHP components remain unchanged.",
-    "The Águila Real source query returned one Polygon feature with ADVC name, Certificate CONANP-76/2006, and 2,589.45 ha. The workbook WDPAID 107508 is kept distinct from the source FID and certificate identifier.",
-    "GeoJSON URL loading and browser-side CORS still require validation in ArcGIS Map Viewer. These layers are source-linked and read-only; future editable landmarks or other map content should be added as separate editable layers.",
-    "ArcGIS Map Viewer proof-of-load passed for Pico de Tancítaro GeoJSON and the Águila Real FeatureServer layer. No map was saved or published during either test.",
-    "Follow-up ArcGIS Map Viewer test passed for both Nevado de Toluca and Islas Marías GeoJSON URLs. Together with the earlier Pico and Águila Real tests, all four supplemental source layers have now passed a browser load/render check without CORS or format errors."
+    "These are legacy draft payloads only; they are not ArcGIS Online items and have not been published.",
+    "Their source URLs point to earlier processed copies. The current authoritative supplemental boundaries are maintained in data/protected-area-polygons/managed/supplemental-protected-area-boundaries.geojson.",
+    "Current CONANP identifiers are ANP00607003 / 6.7.01.003 for Nevado de Toluca, ANP00507040 / 5.7.01.040 for Pico de Tancítaro, and ANP00501147 / 5.1.03.147 for Islas Marías. The historical identifiers in these legacy draft records should not be used for new publication.",
+    "The four current managed boundaries include El Triunfo, whose regional KML reference was compared with the June 2026 national CONANP polygon.",
+    "No Web Map was saved or published as part of this boundary update."
   ],
   "drafts": [
     {
@@ -106,7 +105,7 @@
       "sourceIdentifier": {
         "field": "WDPAID",
         "value": 5397,
-        "conanpID_ANP": "5.7.01.039"
+        "conanpID_ANP": "5.7.01.040"
       },
       "extentStatus": "computed_from_validated_geojson_bbox",
       "webMapData": {
@@ -187,7 +186,7 @@
       "sourceIdentifier": {
         "field": "WDPAID",
         "value": 306809,
-        "conanpID_ANP": "5.1.03.142"
+        "conanpID_ANP": "5.1.03.147"
       },
       "extentStatus": "computed_from_validated_geojson_bbox",
       "webMapData": {
@@ -250,114 +249,6 @@
             "ymin": 2382681.1723678936,
             "xmax": -11783650.956329048,
             "ymax": 2524832.3999804985,
-            "spatialReference": {
-              "wkid": 102100,
-              "latestWkid": 3857
-            }
-          }
-        }
-      }
-    },
-    {
-      "wdpaid": 107508,
-      "protectedArea": "Área de Protección del Águila Real de la Serranía de Juan Grande",
-      "title": "Área de Protección del Águila Real de la Serranía de Juan Grande — Enduring Parks",
-      "status": "supplemental_draft_ready",
-      "sourceType": "CONANP-attributed ArcGIS FeatureServer",
-      "sourceUrl": "https://services7.arcgis.com/DRM2ftezSpbrLDLB/ArcGIS/rest/services/Mapa_Visor_Urbano_de_El_Llano_WFL1/FeatureServer/34",
-      "sourceIdentifier": {
-        "field": "FID",
-        "value": 1,
-        "crosswalk": {
-          "workbookWDPAID": 107508,
-          "certificate": "CONANP-76/2006",
-          "sourceFeatureID": 1
-        }
-      },
-      "extentStatus": "live_extent_loaded",
-      "webMapData": {
-        "operationalLayers": [
-          {
-            "id": "protected-area-boundary",
-            "title": "Águila Real reserve boundary",
-            "url": "https://services7.arcgis.com/DRM2ftezSpbrLDLB/ArcGIS/rest/services/Mapa_Visor_Urbano_de_El_Llano_WFL1/FeatureServer/34",
-            "layerType": "ArcGISFeatureLayer",
-            "visibility": true,
-            "opacity": 0.72,
-            "layerDefinition": {
-              "definitionExpression": "FID = 1"
-            },
-            "popupInfo": {
-              "title": "Área de Protección del Águila Real de la Serranía de Juan Grande — Enduring Parks",
-              "fieldInfos": [
-                {
-                  "fieldName": "ADVC",
-                  "label": "ADVC",
-                  "visible": true
-                },
-                {
-                  "fieldName": "NO_CERT",
-                  "label": "NO_CERT",
-                  "visible": true
-                },
-                {
-                  "fieldName": "INSTRUMENT",
-                  "label": "INSTRUMENT",
-                  "visible": true
-                },
-                {
-                  "fieldName": "FECHA_EXP",
-                  "label": "FECHA_EXP",
-                  "visible": true
-                },
-                {
-                  "fieldName": "VIGENCIA",
-                  "label": "VIGENCIA",
-                  "visible": true
-                },
-                {
-                  "fieldName": "HA_CERT",
-                  "label": "HA_CERT",
-                  "visible": true
-                },
-                {
-                  "fieldName": "ECOSISTEMA",
-                  "label": "ECOSISTEMA",
-                  "visible": true
-                },
-                {
-                  "fieldName": "TIPO_PROP",
-                  "label": "TIPO_PROP",
-                  "visible": true
-                }
-              ],
-              "description": "CONANP-attributed polygon published in the El Llano municipal ArcGIS service. The queried feature identifies Certificate CONANP-76/2006 and 2,589.45 ha. Source service is not edited."
-            }
-          }
-        ],
-        "baseMap": {
-          "title": "World Topographic Map",
-          "baseMapLayers": [
-            {
-              "id": "World_Topo_Map",
-              "layerType": "ArcGISTiledMapServiceLayer",
-              "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer"
-            }
-          ]
-        },
-        "spatialReference": {
-          "wkid": 102100,
-          "latestWkid": 3857
-        },
-        "version": "2.30",
-        "authoringApp": "ArcGISMapViewer",
-        "authoringAppVersion": "2026.1",
-        "mapOptions": {
-          "extent": {
-            "xmin": -11347722.1582,
-            "ymin": 2500358.8836,
-            "xmax": -11341253.6609,
-            "ymax": 2509001.6619,
             "spatialReference": {
               "wkid": 102100,
               "latestWkid": 3857
