@@ -117,3 +117,90 @@ output = {
 )
 for row in results:
     print(json.dumps(row, ensure_ascii=False))
+
+# Build a separate, curated supplemental dataset only after all geometry and
+# reference checks above have succeeded. The source archive remains untouched.
+WDPAIDS = {
+    "Nevado de Toluca": 3071,
+    "Pico de Tancítaro": 5397,
+    "El Triunfo": 18062,
+    "Islas Marías": 306809,
+}
+METRICS_BY_NAME = {row["name"]: row for row in results}
+EXPECTED_NAMES = set(WDPAIDS)
+if set(TARGET_BY_NAME) != EXPECTED_NAMES or set(METRICS_BY_NAME) != EXPECTED_NAMES:
+    raise ValueError("Managed dataset requires exactly the four approved target areas.")
+
+managed_features = []
+for name in sorted(EXPECTED_NAMES, key=lambda n: WDPAIDS[n]):
+    feature = TARGET_BY_NAME[name]
+    attrs = feature["properties"]["attributes"]
+    metrics = METRICS_BY_NAME[name]
+    if not metrics["valid"] or not metrics["reference_valid"]:
+        raise ValueError(f"Geometry validation failed for {name}")
+    if metrics["intersection_over_union"] < 0.999:
+        raise ValueError(f"Boundary overlap below acceptance threshold for {name}")
+    if metrics["hausdorff_distance_m"] > 2:
+        raise ValueError(f"Boundary separation exceeds 2 m for {name}")
+    if abs(metrics["area_difference_from_declared_pct"]) > 0.2:
+        raise ValueError(f"Geodesic area differs from CONANP stated area by >0.2% for {name}")
+
+    properties = {
+        "WDPAID": WDPAIDS[name],
+        "name": name,
+        "category": attrs["CAT_MANEJO"],
+        "state": attrs["ESTADOS"],
+        "conanp_region": attrs["REGION"],
+        "conanp_num_anp": attrs["NUM_ANP"],
+        "conanp_id_anp": attrs["ID_ANP"],
+        "conanp_id_dof": attrs["ID_DOF"],
+        "decree_date_first": attrs["PRIM_DEC"],
+        "latest_dof_date": attrs["ULT_DOF"],
+        "management_plan_date": attrs["PM"],
+        "area_ha_total_conanp": attrs["SUPERFICIE"],
+        "area_ha_terrestrial_conanp": attrs["S_TERRES"],
+        "area_ha_marine_conanp": attrs["S_MARINA"],
+        "area_ha_geodesic_grs80": metrics["geodesic_area_ha_grs80"],
+        "source_authority": "Comisión Nacional de Áreas Naturales Protegidas (CONANP)",
+        "source_dataset": "232-ANP_ITRF08_19162026.shp",
+        "source_archive": "data/source-archives/conanp/ANP_federales_CONANP_2026-06.zip",
+        "source_archive_sha256": "701685bdd44e17a2dbdd927f943743a511802b79d1664512ed684df1eee59e2c",
+        "source_record_index_zero_based": feature["properties"]["record_index"],
+        "source_crs": "GCS_MEXICO_ITRF_2008 (source .prj; geographic ITRF 2008)",
+        "stored_crs": "OGC:CRS84 / WGS 84 longitude-latitude (GeoJSON)",
+        "geometry_validation": "Valid Polygon; one part; no interior rings; transformed to WGS 84",
+        "reference_source": metrics["reference_path"],
+        "reference_intersection_over_union": metrics["intersection_over_union"],
+        "reference_symmetric_difference_ha": metrics["symmetric_difference_ha"],
+        "reference_symmetric_difference_pct_of_union": metrics["symmetric_difference_pct_of_union"],
+        "reference_hausdorff_distance_m": metrics["hausdorff_distance_m"],
+        "area_difference_from_conanp_declared_pct": metrics["area_difference_from_declared_pct"],
+        "validation_report": "managed-boundary-validation.json",
+    }
+    managed_features.append({
+        "type": "Feature",
+        "id": WDPAIDS[name],
+        "geometry": feature["geometry"],
+        "properties": properties,
+    })
+
+managed = {
+    "type": "FeatureCollection",
+    "name": "Enduring Parks managed supplemental protected-area boundaries",
+    "description": "Four validated federal protected-area polygons supplementing the separate primary ArcGIS FeatureServer. This is a curated copy; source archive and upstream services are not modified.",
+    "source": "CONANP national federal protected-area shapefile archive, June 2026",
+    "source_archive_sha256": "701685bdd44e17a2dbdd927f943743a511802b79d1664512ed684df1eee59e2c",
+    "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
+    "features": managed_features,
+}
+MANAGED = ROOT / "data/protected-area-polygons/managed"
+MANAGED.mkdir(parents=True, exist_ok=True)
+(MANAGED / "supplemental-protected-area-boundaries.geojson").write_text(
+    json.dumps(managed, ensure_ascii=False, separators=(",", ":")) + "\n",
+    encoding="utf-8",
+)
+(MANAGED / "managed-boundary-validation.json").write_text(
+    json.dumps(output, ensure_ascii=False, indent=2) + "\n",
+    encoding="utf-8",
+)
+print(f"Managed supplemental dataset written: {len(managed_features)} features")
