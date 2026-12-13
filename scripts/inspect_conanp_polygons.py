@@ -1,5 +1,5 @@
 from pathlib import Path
-import csv, json, zipfile, re
+import csv, json, zipfile, re, unicodedata
 import shapefile
 from pyproj import CRS, Transformer
 from shapely.geometry import shape, mapping
@@ -16,11 +16,11 @@ targets = ["nevado de toluca", "pico de tancitaro", "el triunfo", "islas marias"
            "6.7.01.003", "5.7.01.039", "5.1.03.142"]
 inventory, matches, features = [], [], []
 def norm(x):
-    return re.sub(r"[^a-z0-9]+", " ", str(x).lower()).strip()
+    value = unicodedata.normalize("NFKD", str(x).lower())\n    value = "".join(ch for ch in value if not unicodedata.combining(ch))\n    return re.sub(r"[^a-z0-9]+", " ", value).strip()
 
 for shp in WORK.rglob("*.shp"):
     try:
-        r = shapefile.Reader(str(shp), encoding="latin1")
+        r = shapefile.Reader(str(shp), encoding="utf-8")
         fields = [f[0] for f in r.fields[1:]]
         prj = shp.with_suffix(".prj")
         crs_text = prj.read_text(errors="replace") if prj.exists() else ""
