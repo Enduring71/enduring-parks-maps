@@ -180,6 +180,8 @@ def main() -> int:
     parser.add_argument("--port", type=int, default=8765, help="Local OAuth callback port (default: 8765).")
     parser.add_argument("--update-item-id", help="Update the initial viewpoint of an existing Web Map item.")
     parser.add_argument("--confirm-update", action="store_true", help="Required to update the specified existing Web Map.")
+    parser.add_argument("--batch-create", action="store_true", help="Create all 118 remaining ready drafts, excluding the Sian Ka'an pilot.")
+    parser.add_argument("--confirm-batch-create", action="store_true", help="Required with --batch-create.")
     parser.add_argument(
         "--confirm-create",
         action="store_true",
@@ -206,6 +208,10 @@ def main() -> int:
     print(f"Layer filter: {expected_filter or layer.get('layerDefinition', {}).get('definitionExpression')}")
     print("Sharing: private (ArcGIS addItem default; no share operation will be called).")
 
+    if args.batch_create != args.confirm_batch_create:
+        raise RuntimeError("Use --batch-create and --confirm-batch-create together.")
+    if args.batch_create and (args.update_item_id or args.confirm_update or args.confirm_create):
+        raise RuntimeError("Batch creation cannot be combined with single-item create or update options.")
     if args.update_item_id and args.confirm_create:
         raise RuntimeError("Use either --confirm-create or --confirm-update, not both.")
     if args.update_item_id and not args.confirm_update:
@@ -238,6 +244,113 @@ def main() -> int:
     username = token.get("username")
     if not access_token or not username:
         raise RuntimeError("ArcGIS did not return the expected authenticated user session.")
+
+    if args.batch_create:
+        with args.drafts.open("r", encoding="utf-8") as handle:
+            catalog = json.load(handle)
+        ready = catalog.get("readyToCreate", [])
+        batch = [d for d in ready if int(d.get("wdpaid", -1)) != 20062]
+        if len(batch) != 118:
+            raise RuntimeError(
+                f"Expected 118 remaining drafts after excluding Sian Ka'an (WDPAID 20062); found {len(batch)}. No items were created."
+            )
+        seen_ids, seen_titles = set(), set()
+        for item_draft in batch:
+            wid = int(item_draft.get("wdpaid", -1))
+            if wid in seen_ids or item_draft.get("title") in seen_titles:
+                raise RuntimeError("The batch contains duplicate WDPAIDs or titles. No items were created.")
+            seen_ids.add(wid)
+            seen_titles.add(item_draft.get("title"))
+            if item_draft.get("status") != "draft_ready" or not isinstance(item_draft.get("webMapData"), dict):
+                raise RuntimeError(f"WDPAID {wid} is not a complete draft_ready entry. No items were created.")
+            wm = item_draft["webMapData"]
+            extent = wm.get("mapOptions", {}).get("extent")
+            target = wm.get("initialState", {}).get("viewpoint", {}).get("targetGeometry")
+            if not extent or not target:
+                raise RuntimeError(f"WDPAID {wid} is missing its opening extent or initial viewpoint. No items were created.")
+            cx, cy = (extent["xmin"] + extent["xmax"]) / 2, (extent["ymin"] + extent["ymax"]) / 2
+            hx, hy = (extent["xmax"] - extent["xmin"]) * 0.54, (extent["ymax"] - extent["ymin"]) * 0.54
+            expected_target = {"xmin": cx-hx, "ymin": cy-hy, "xmax": cx+hx, "ymax": cy+hy, "spatialReference": extent["spatialReference"]}
+            if target != expected_target:
+                raise RuntimeError(f"WDPAID {wid} viewpoint does not match the approved 8% margin calculation. No items were created.")
+
+        print(f"Batch preflight: {len(batch)} drafts passed structure and viewpoint checks.")
+        already_verified = []
+        to_create = []
+        for item_draft in batch:
+            wid = int(item_draft["wdpaid"])
+            wm = item_draft["webMapData"]
+            layer = (wm.get("operationalLayers") or [{}])[0]
+            expected_url = item_draft.get("sourceUrl")
+            search = request_json(f"{PORTAL}/search", {
+                "q": f'owner:{username} AND title:"{item_draft["title"]}"',
+                "num": "100", "f": "json", "token": access_token,
+            })
+            duplicates = [x for x in search.get("results", []) if x.get("owner") == username and x.get("title") == item_draft["title"]]
+            if len(duplicates) > 1:
+                raise RuntimeError(f"Multiple exact-title items already exist for WDPAID {wid}. No items were created.")
+            if not duplicates:
+                to_create.append(item_draft)
+                continue
+            existing = duplicates[0]
+            if existing.get("type") != "Web Map" or existing.get("owner") != username or existing.get("access") != "private":
+                raise RuntimeError(f"Existing exact-title item for WDPAID {wid} is not a private Web Map owned by this account. No items were created.")
+            saved = request_json(f"{PORTAL}/content/items/{urllib.parse.quote(existing['id'], safe='')}/data", {"f": "json", "token": access_token})
+            saved_layer = (saved.get("operationalLayers") or [{}])[0]
+            expected_filter_saved = layer.get("layerDefinition", {}).get("definitionExpression")
+            if (saved_layer.get("url") != expected_url or
+                saved_layer.get("layerDefinition", {}).get("definitionExpression") != expected_filter_saved or
+                saved.get("initialState", {}).get("viewpoint", {}).get("targetGeometry") != wm["initialState"]["viewpoint"]["targetGeometry"]):
+                raise RuntimeError(f"Existing exact-title item for WDPAID {wid} does not match the approved draft. No items were created.")
+            already_verified.append((wid, existing["id"]))
+
+        print(f"Batch duplicate check: {len(already_verified)} matching existing maps will be left unchanged; {len(to_create)} remain to create.")
+        created = []
+        for index, item_draft in enumerate(to_create, start=1):
+            wid = int(item_draft["wdpaid"])
+            wm = item_draft["webMapData"]
+            layer = (wm.get("operationalLayers") or [{}])[0]
+            expected_url = item_draft.get("sourceUrl")
+            expected_filter = layer.get("layerDefinition", {}).get("definitionExpression")
+            print(f"\n[{index}/{len(to_create)}] Creating {item_draft.get('protectedArea')} (WDPAID {wid})...")
+            item_result = request_json(f"{PORTAL}/content/users/{urllib.parse.quote(username, safe='')}/addItem", {
+                "title": item_draft["title"], "type": "Web Map",
+                "typeKeywords": "ArcGIS Online,Map,Web Map",
+                "tags": f"Enduring Parks, protected areas, Mexico, WDPAID {wid}",
+                "snippet": f"Enduring Parks boundary map for {item_draft.get('protectedArea')}.",
+                "description": f"Individual protected-area boundary map for {item_draft.get('protectedArea')} (WDPAID {wid}). Source: {expected_url}. Created from the reviewed Enduring Parks Web Map draft. The source FeatureServer is referenced, not edited.",
+                "text": json.dumps(wm, ensure_ascii=False, separators=(",", ":")),
+                "f": "json", "token": access_token,
+            }, post=True)
+            item_id = item_result.get("id")
+            if not item_result.get("success") or not item_id:
+                raise RuntimeError(f"ArcGIS did not confirm creation for WDPAID {wid}. Completed item IDs: {created}")
+            item = request_json(f"{PORTAL}/content/items/{urllib.parse.quote(item_id, safe='')}", {"f": "json", "token": access_token})
+            saved = request_json(f"{PORTAL}/content/items/{urllib.parse.quote(item_id, safe='')}/data", {"f": "json", "token": access_token})
+            saved_layer = (saved.get("operationalLayers") or [{}])[0]
+            checks = {
+                "item_type_is_web_map": item.get("type") == "Web Map",
+                "owner_matches_signed_in_user": item.get("owner") == username,
+                "item_is_private": item.get("access") == "private",
+                "source_layer_matches": saved_layer.get("url") == expected_url,
+                "filter_matches": saved_layer.get("layerDefinition", {}).get("definitionExpression") == expected_filter,
+                "initial_viewpoint_matches": saved.get("initialState", {}).get("viewpoint", {}).get("targetGeometry") == wm["initialState"]["viewpoint"]["targetGeometry"],
+                "opening_extent_present": bool(saved.get("mapOptions", {}).get("extent")),
+                "basemap_present": bool(saved.get("baseMap", {}).get("baseMapLayers")),
+            }
+            print(f"Item ID: {item_id}")
+            for name, passed in checks.items():
+                print(f"  {'PASS' if passed else 'CHECK'} — {name}")
+            if not all(checks.values()):
+                raise RuntimeError(f"WDPAID {wid} was created but failed verification. Stop here; completed item IDs: {created + [(wid, item_id)]}")
+            created.append((wid, item_id))
+        print(f"\nBATCH SUCCESS: {len(created)} new private Web Maps created and verified; {len(already_verified)} matching existing maps left unchanged.")
+        print("Created item IDs:")
+        for wid, item_id in created:
+            print(f"  WDPAID {wid}: {item_id} — https://enduringparks.maps.arcgis.com/home/item.html?id={item_id}")
+        print("The source FeatureServer layers were only referenced; no source data was edited.")
+        print("The access token was not saved to disk or printed.")
+        return 0
 
     if args.update_item_id:
         if not args.confirm_update:
