@@ -1,0 +1,63 @@
+[
+  {
+    "shapefile": "232-ANP_ITRF08_19162026.shp",
+    "record_index": 106,
+    "matched_terms": [
+      "nevado de toluca",
+      "6.7.01.003"
+    ],
+    "attributes": {
+      "NUM_ANP": 3,
+      "ID_ANP": "ANP00607003",
+      "ID_DOF": "6.7.01.003",
+      "NOMBRE": "Nevado de Toluca",
+      "CAT_MANEJO": "APFF",
+      "ESTADOS": "Estado de MÃ©xico",
+      "REGION": "Centro y Eje NeovolcÃ¡nico",
+      "SUPERFICIE": 53590.67863,
+      "S_TERRES": 53590.67863,
+      "S_MARINA": 0.0,
+      "PRIM_DEC": "1936-01-25",
+      "ULT_DOF": "2013-10-01",
+      "PM": "2016-10-21",
+      "CERT_SINAP": ""
+    },
+    "shape_type": 5,
+    "bbox_source_crs": [
+      -99.95340188260201,
+      19.014555244085557,
+      -99.64446183201488,
+      19.305871439738894
+    ]
+  },
+  {
+    "shapefile": "232-ANP_ITRF08_19162026.shp",
+    "record_index": 120,
+    "matched_terms": [
+      "el triunfo"
+    ],
+    "attributes": {
+      "NUM_ANP": 102,
+      "ID_ANP": "ANP00801102",
+      "ID_DOF": "8.1.03.102",
+      "NOMBRE": "El Triunfo",
+      "CAT_MANEJO": "RB",
+      "ESTADOS": "Chiapas",
+      "REGION": "Frontera Sur, Istmo y PacÃ­fico Sur",
+      "SUPERFICIE": 119177.29,
+      "S_TERRES": 119177.29,
+      "S_MARINA": 0.0,
+      "PRIM_DEC": "1990-03-13",
+      "ULT_DOF": "1990-06-15",
+      "PM": "2000-09-15",
+      "CERT_SINAP": "SINAP 016"
+    },
+    "shape_type": 5,
+    "bbox_source_crs": [
+      -93.21027754986562,
+      15.399135461840956,
+      -92.575770873272,
+      15.959025388816258
+    ]
+  }
+]
