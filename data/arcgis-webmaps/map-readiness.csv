@@ -118,8 +118,8 @@
 902283,Balaan Kaax,draft_ready,ArcGIS FeatureServer,https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Enduring_Parks_Nov/FeatureServer/0,WDPAID = 902283,live_extent_loaded,Create ArcGIS Online Web Map item after review; verify boundary display.
 166970,Tehuacán-Cuicatlán,draft_ready,ArcGIS FeatureServer,https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Enduring_Parks_Nov/FeatureServer/0,WDPAID = 166970,live_extent_loaded,Create ArcGIS Online Web Map item after review; verify boundary display.
 167051,Los Tuxtlas,draft_ready,ArcGIS FeatureServer,https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Enduring_Parks_Nov/FeatureServer/0,WDPAID = 167051,live_extent_loaded,Create ArcGIS Online Web Map item after review; verify boundary display.
-3071,Nevado de Toluca,pending,CONANP official shapefile (processed GeoJSON),,,not applicable,Use Protected Planet profile as independent visual reference; then approve for managed dataset
-5397,Pico de Tancítaro,pending,CONANP official shapefile (processed GeoJSON),,,not applicable,Locate current Protected Planet profile and compare visually; then approve for managed dataset
-18062,El Triunfo,pending,Google My Maps regional KML polygon candidate,,,not applicable,Compare KML candidate with Protected Planet and official sources before acceptance
-306809,Islas Marías,pending,CONANP official shapefile (processed GeoJSON),,,not applicable,Use supplied Protected Planet profile as independent visual reference; then approve for managed dataset
-107508,Área de Protección del Águila Real de la Serranía de Juan Grande,pending,None identified yet,,,not applicable,Search official CONANP/Protected Planet sources for a usable polygon
+3071,Nevado de Toluca,pending,CONANP June 2026 national shapefile; managed GeoJSON,,,not applicable,Include as supplemental layer in future hosted-boundary integration; no publication performed
+5397,Pico de Tancítaro,pending,CONANP June 2026 national shapefile; managed GeoJSON,,,not applicable,Include as supplemental layer in future hosted-boundary integration; no publication performed
+18062,El Triunfo,pending,CONANP June 2026 national shapefile; managed GeoJSON,,,not applicable,Include as supplemental layer in future hosted-boundary integration; no publication performed
+306809,Islas Marías,pending,CONANP June 2026 national shapefile; managed GeoJSON,,,not applicable,Include as supplemental layer in future hosted-boundary integration; no publication performed
+107508,Área de Protección del Águila Real de la Serranía de Juan Grande,pending,None identified yet,,,not applicable,"Do not include in project maps, managed datasets, or future inventory searches"
