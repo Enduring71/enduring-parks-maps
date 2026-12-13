@@ -40,7 +40,7 @@ In the repository's GitHub settings, enable GitHub Pages using the \`main\` bran
 ## Current validation status
 
 - The public ArcGIS FeatureServer layer 0 is queryable anonymously and its polygon geometry type is confirmed.
-- The correct inventory join field is `WDPAID`; 118 distinct non-null WDPAIDs match the 124-area inventory.
+- The correct inventory join field is `WDPAID`; 118 distinct non-null WDPAIDs match the 123-area in-scope inventory.
 - A live extent query succeeded for each of the 118 matching WDPAIDs. The separate Revillagigedo source also returned its extent using `SITE_ID = 902308`, with the source identifier kept distinct from workbook WDPAID 101412.
 - `data/arcgis-webmaps/webmap-drafts.json` contains 119 individual ArcGIS Web Map JSON drafts with area-specific opening extents: 118 from the primary FeatureServer and 1 from the separate Revillagigedo FeatureServer.
 - Four areas have validated managed supplemental polygons but still require integration into a hosted boundary layer: Nevado de Toluca, Pico de Tancítaro, El Triunfo, and Islas Marías. Their editable GeoJSON copy, provenance, and geometry-comparison report are maintained under `data/protected-area-polygons/managed/`.
