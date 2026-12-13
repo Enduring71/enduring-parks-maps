@@ -1,0 +1,33 @@
+name: Inspect CONANP protected-area polygons
+on:
+  push:
+    branches: [feature/regional-landmark-pipeline]
+    paths:
+      - .github/workflows/inspect-conanp-polygons.yml
+      - scripts/inspect_conanp_polygons.py
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/regional-landmark-pipeline
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyshp pyproj shapely
+      - run: python scripts/inspect_conanp_polygons.py
+      - name: Commit inspection results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-archives/conanp/inspection/
+          if git diff --cached --quiet; then
+            echo "No inspection changes"
+          else
+            git commit -m "Inspect CONANP federal protected-area polygons"
+            git push origin feature/regional-landmark-pipeline
+          fi
