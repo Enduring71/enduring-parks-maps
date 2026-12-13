@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate individual ArcGIS Web Map JSON drafts from the 124-area inventory.
+"""Generate individual ArcGIS Web Map JSON drafts from the current project inventory.
 
 No ArcGIS source layer is edited. The script creates draft payloads only; it
 does not publish ArcGIS Online items. Per-area extents are queried live.
@@ -77,7 +77,7 @@ def main():
     args = parser.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     with INVENTORY.open(encoding="utf-8-sig", newline="") as handle:
-        rows = list(csv.DictReader(handle))
+        rows = [row for row in csv.DictReader(handle) if int(row["WDPAID"]) != 107508]
 
     specs, pending = [], []
     for row in rows:
@@ -168,8 +168,8 @@ def main():
             })
 
     print(json.dumps(manifest["counts"], indent=2))
-    if len(rows) != 124 or len(ready) != 119 or len(pending) != 5:
-        raise SystemExit("Expected inventory totals 124 / 119 / 5; inspect the inventory snapshot.")
+    if len(rows) != 123 or len(ready) != 119 or len(pending) != 4:
+        raise SystemExit("Expected project inventory totals 123 / 119 / 4 after excluding WDPAID 107508.")
 
 
 if __name__ == "__main__":
