@@ -1,6 +1,7 @@
 name: Archive CONANP federal ANP shapefile
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - feature/regional-landmark-pipeline
