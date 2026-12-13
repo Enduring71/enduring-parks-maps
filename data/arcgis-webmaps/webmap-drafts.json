@@ -3,9 +3,9 @@
   "generatedFrom": "data/protected-area-polygons/protected-area-inventory.csv",
   "status": "DRAFTS ONLY — JSON payloads, not ArcGIS Online items; not published",
   "counts": {
-    "inventoryAreas": 124,
+    "inventoryAreas": 123,
     "draftReady": 119,
-    "pending": 5,
+    "pending": 4,
     "mainFeatureServerDrafts": 118,
     "separateFeatureServerDrafts": 1,
     "liveExtentsLoaded": 119
@@ -8159,16 +8159,6 @@
       "reason": "Include as supplemental layer in future hosted-boundary integration; no publication performed",
       "existingMapSource": "CARTO",
       "websitePage": "https://enduringparks.com/p/Islas%20Mar%C3%ADas"
-    },
-    {
-      "wdpaid": 107508,
-      "protectedArea": "Área de Protección del Águila Real de la Serranía de Juan Grande",
-      "status": "pending_source_or_hosting",
-      "sourceType": "None identified yet",
-      "sourceIdentifier": "",
-      "reason": "Do not include in project maps, managed datasets, or future inventory searches",
-      "existingMapSource": "No map reference",
-      "websitePage": ""
     }
   ]
 }
