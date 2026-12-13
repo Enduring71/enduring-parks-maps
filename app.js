@@ -1,4 +1,5 @@
 const LAYER_URL = "https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Enduring_Parks_Nov/FeatureServer/0/query";
+const LANDMARKS_URL = "data/landmarks.geojson";
 const map = L.map("map", { scrollWheelZoom: true }).setView([23.6, -102.5], 5);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
@@ -7,6 +8,8 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
 
 let boundaryLayer = null;
 let landmarkLayer = null;
+let landmarksPromise = null;
+let mapIndexPromise = null;
 const form = document.getElementById("search-form");
 const input = document.getElementById("wdpaid");
 const status = document.getElementById("status");
@@ -20,6 +23,7 @@ function escapeHtml(value) {
 }
 
 async function queryBoundary(wdpaid) {
+  // The correct field name is still subject to the live ArcGIS validation.
   const fields = ["WDPAID", "wdpaid_1", "wdpaid_12"];
   let lastError = null;
   for (const field of fields) {
@@ -44,8 +48,6 @@ async function queryBoundary(wdpaid) {
   return { type: "FeatureCollection", features: [] };
 }
 
-let mapIndexPromise = null;
-
 async function getMapIndex() {
   if (!mapIndexPromise) {
     mapIndexPromise = fetch("data/mymaps-index.json", { cache: "no-store" })
@@ -57,82 +59,61 @@ async function getMapIndex() {
   return mapIndexPromise;
 }
 
+async function getLandmarks() {
+  if (!landmarksPromise) {
+    landmarksPromise = fetch(LANDMARKS_URL, { cache: "no-store" })
+      .then(response => {
+        if (!response.ok) throw new Error("Landmark dataset returned HTTP " + response.status);
+        return response.json();
+      });
+  }
+  return landmarksPromise;
+}
+
 async function loadLandmarks(wdpaid) {
   if (landmarkLayer) {
     map.removeLayer(landmarkLayer);
     landmarkLayer = null;
   }
-  if (typeof omnivore === "undefined") return 0;
 
-  let source = null;
-  try {
-    const index = await getMapIndex();
-    const mapEntry = index[String(wdpaid)];
-    source = mapEntry && (mapEntry.regionalKml || mapEntry.kml);
-  } catch (error) {
-    console.error("Google My Maps index could not be loaded:", error);
-    return 0;
-  }
-  if (!source) return 0;
+  const [index, allLandmarks] = await Promise.all([getMapIndex(), getLandmarks()]);
+  const entry = index[String(wdpaid)] || {};
+  // Some regional KML polygons represent a combined protected-area record.
+  // These explicit aliases allow the corresponding map-index entries to use
+  // landmarks inherited from that combined regional folder until the workbook
+  // and index are consolidated.
+  const acceptedIds = new Set([
+    String(wdpaid),
+    ...(entry.regionalPolygonWdpaids || []).map(String)
+  ]);
+  const selected = (allLandmarks.features || []).filter(feature =>
+    acceptedIds.has(String((feature.properties || {}).WDPAID))
+  );
 
-  return new Promise(resolve => {
-    const layer = omnivore.kml(source);
-    landmarkLayer = layer;
-    layer.on("ready", () => {
-      let count = 0;
-      layer.eachLayer(featureLayer => {
-        const feature = featureLayer.feature;
-        if (!feature || !feature.geometry) {
-          layer.removeLayer(featureLayer);
-          return;
-        }
-        const geometryType = feature.geometry.type;
-        const properties = feature.properties || {};
-        const featureWdpaid = properties.WDPAID || properties.wdpaid;
-        // KML exports can contain boundaries for several protected areas.
-        // Keep only non-point geometries explicitly tagged for this map's WDPAID.
-        if (geometryType !== "Point" && featureWdpaid !== undefined &&
-            String(featureWdpaid).trim() !== "" && Number(featureWdpaid) !== Number(wdpaid) &&
-            !(Array.isArray((index[String(wdpaid)] || {}).regionalPolygonWdpaids) &&
-              (index[String(wdpaid)] || {}).regionalPolygonWdpaids.map(Number).includes(Number(featureWdpaid)))) {
-          layer.removeLayer(featureLayer);
-          return;
-        }
-        count += 1;
-        // Google My Maps exports can specify a blank marker image. Replace it
-        // with a visible Leaflet marker so imported point landmarks can be seen.
-        if (geometryType === "Point" && typeof featureLayer.setIcon === "function") {
-          featureLayer.setIcon(L.divIcon({
-            className: "landmark-marker-icon",
-            html: "",
-            iconSize: [16, 16],
-            iconAnchor: [8, 8]
-          }));
-        }
-        // Use a subtle overlay style so the ArcGIS protected-area boundary remains distinct.
-        if (geometryType !== "Point" && typeof featureLayer.setStyle === "function") {
-          featureLayer.setStyle({
-            color: "#b66a1d",
-            weight: 2,
-            opacity: 0.9,
-            fillColor: "#f3c67a",
-            fillOpacity: 0.18
-          });
-        }
-        const title = properties.name || properties.Name || "Google My Maps feature";
-        const description = properties.description || "";
-        const popup = "<strong>" + escapeHtml(title) + "</strong>" +
-          (description ? "<div class='popup-description'>" + escapeHtml(description) + "</div>" : "");
-        featureLayer.bindPopup(popup);
-      });
-      resolve(count);
-    });
-    layer.on("error", error => {
-      console.error("Google My Maps KML could not be loaded:", error);
-      resolve(0);
-    });
-    layer.addTo(map);
-  });
+  if (!selected.length) return 0;
+
+  landmarkLayer = L.geoJSON({
+    type: "FeatureCollection",
+    features: selected
+  }, {
+    pointToLayer: (_feature, latlng) => L.circleMarker(latlng, {
+      radius: 6,
+      color: "#ffffff",
+      weight: 1.5,
+      fillColor: "#c46b2d",
+      fillOpacity: 0.95
+    }),
+    onEachFeature: (feature, layer) => {
+      const properties = feature.properties || {};
+      const title = properties.name || "Landmark";
+      const description = properties.description || "";
+      const popup = "<strong>" + escapeHtml(title) + "</strong>" +
+        (description ? "<div class='popup-description'>" + escapeHtml(description) + "</div>" : "");
+      layer.bindPopup(popup);
+    }
+  }).addTo(map);
+
+  return selected.length;
 }
 
 async function showMap(wdpaid, updateUrl = true) {
@@ -152,17 +133,21 @@ async function showMap(wdpaid, updateUrl = true) {
     boundaryLayer = L.geoJSON(geojson, {
       style: { color: "#245b43", weight: 2, opacity: 0.95, fillColor: "#6eaa7d", fillOpacity: 0.28 }
     }).addTo(map);
-    const landmarkCount = await loadLandmarks(wdpaid);
+
+    let landmarkCount = 0;
+    let landmarkError = null;
+    try {
+      landmarkCount = await loadLandmarks(wdpaid);
+    } catch (error) {
+      console.error("Landmark dataset could not be loaded:", error);
+      landmarkError = error;
+    }
+
     const bounds = boundaryLayer.getBounds();
-    // Keep the initial view focused on the selected protected area. Include
-    // nearby point landmarks, but do not zoom out to unrelated distant features
-    // that may be present in a regional Google My Maps export.
     if (landmarkLayer && bounds.isValid()) {
       const nearbyBounds = bounds.pad(0.5);
       landmarkLayer.eachLayer(featureLayer => {
-        const feature = featureLayer.feature;
-        if (feature && feature.geometry && feature.geometry.type === "Point" &&
-            typeof featureLayer.getLatLng === "function") {
+        if (typeof featureLayer.getLatLng === "function") {
           const point = featureLayer.getLatLng();
           if (nearbyBounds.contains(point)) bounds.extend(point);
         }
@@ -172,9 +157,11 @@ async function showMap(wdpaid, updateUrl = true) {
 
     const properties = geojson.features[0].properties || {};
     const name = properties.NAME || properties.name || properties.NAME_EN || properties.name_en || "";
-    const landmarkText = landmarkCount
-      ? " · " + landmarkCount + " Google My Maps feature(s)"
-      : "";
+    const landmarkText = landmarkError
+      ? " · landmark data unavailable (" + landmarkError.message + ")"
+      : landmarkCount
+        ? " · " + landmarkCount + " landmark(s)"
+        : " · no mapped landmarks";
     setStatus((name ? name + " · " : "") + "WDPAID " + wdpaid + " · " +
       geojson.features.length + " boundary feature(s)" + landmarkText + ".");
 
@@ -185,7 +172,7 @@ async function showMap(wdpaid, updateUrl = true) {
     }
   } catch (error) {
     console.error(error);
-    setStatus("The boundary could not be loaded. The ArcGIS service may be unavailable or may block browser access (CORS). Details: " + error.message);
+    setStatus("The boundary could not be loaded. Check the ArcGIS field configuration and browser access (including CORS). Details: " + error.message);
   }
 }
 

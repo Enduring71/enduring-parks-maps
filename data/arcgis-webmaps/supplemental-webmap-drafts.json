@@ -1,0 +1,404 @@
+{
+  "title": "Enduring Parks — Supplemental Individual ArcGIS Web Map Drafts",
+  "status": "SUPPLEMENTAL DRAFTS ONLY — not ArcGIS Online items; not published",
+  "counts": {
+    "supplementalDrafts": 4,
+    "conanpGeoJSONDrafts": 3,
+    "conanpAttributedFeatureServerDrafts": 1
+  },
+  "notes": [
+    "These four drafts supplement, but do not yet alter, the primary 119-draft manifest or its generator script.",
+    "The three GeoJSON layers reference the repository's public raw GeoJSON URLs. The files are derived from original CONANP shapefiles; original ZIP and SHP components remain unchanged.",
+    "The Águila Real source query returned one Polygon feature with ADVC name, Certificate CONANP-76/2006, and 2,589.45 ha. The workbook WDPAID 107508 is kept distinct from the source FID and certificate identifier.",
+    "GeoJSON URL loading and browser-side CORS still require validation in ArcGIS Map Viewer. These layers are source-linked and read-only; future editable landmarks or other map content should be added as separate editable layers.",
+    "ArcGIS Map Viewer proof-of-load passed for Pico de Tancítaro GeoJSON and the Águila Real FeatureServer layer. No map was saved or published during either test.",
+    "Follow-up ArcGIS Map Viewer test passed for both Nevado de Toluca and Islas Marías GeoJSON URLs. Together with the earlier Pico and Águila Real tests, all four supplemental source layers have now passed a browser load/render check without CORS or format errors."
+  ],
+  "drafts": [
+    {
+      "wdpaid": 3071,
+      "protectedArea": "Nevado de Toluca",
+      "title": "Nevado de Toluca — Enduring Parks",
+      "status": "supplemental_draft_ready",
+      "sourceType": "CONANP GeoJSON derived from official shapefile",
+      "sourceUrl": "https://raw.githubusercontent.com/Enduring71/enduring-parks-maps/feature/regional-landmark-pipeline/data/protected-area-polygons/conanp/geojson/NevadoToluca2013.geojson",
+      "sourceIdentifier": {
+        "field": "WDPAID",
+        "value": 3071,
+        "conanpID_ANP": "6.7.01.003"
+      },
+      "extentStatus": "computed_from_validated_geojson_bbox",
+      "webMapData": {
+        "operationalLayers": [
+          {
+            "id": "protected-area-boundary",
+            "title": "Nevado de Toluca boundary",
+            "url": "https://raw.githubusercontent.com/Enduring71/enduring-parks-maps/feature/regional-landmark-pipeline/data/protected-area-polygons/conanp/geojson/NevadoToluca2013.geojson",
+            "layerType": "GeoJSON",
+            "visibility": true,
+            "opacity": 0.72,
+            "popupInfo": {
+              "title": "Nevado de Toluca — Enduring Parks",
+              "fieldInfos": [
+                {
+                  "fieldName": "name",
+                  "label": "name",
+                  "visible": true
+                },
+                {
+                  "fieldName": "WDPAID",
+                  "label": "WDPAID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "CONANP_ID_ANP",
+                  "label": "CONANP_ID_ANP",
+                  "visible": true
+                },
+                {
+                  "fieldName": "area_ha",
+                  "label": "area_ha",
+                  "visible": true
+                }
+              ],
+              "description": "Processed WGS84 GeoJSON derived from original CONANP shapefile; source archives and shapefile components are retained unchanged in the repository."
+            }
+          }
+        ],
+        "baseMap": {
+          "title": "World Topographic Map",
+          "baseMapLayers": [
+            {
+              "id": "World_Topo_Map",
+              "layerType": "ArcGISTiledMapServiceLayer",
+              "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer"
+            }
+          ]
+        },
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        },
+        "version": "2.30",
+        "authoringApp": "ArcGISMapViewer",
+        "authoringAppVersion": "2026.1",
+        "mapOptions": {
+          "extent": {
+            "xmin": -11128137.444748128,
+            "ymin": 2155276.389127753,
+            "xmax": -11090995.105761096,
+            "ymax": 2192353.8656524373,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          }
+        }
+      }
+    },
+    {
+      "wdpaid": 5397,
+      "protectedArea": "Pico de Tancítaro",
+      "title": "Pico de Tancítaro — Enduring Parks",
+      "status": "supplemental_draft_ready",
+      "sourceType": "CONANP GeoJSON derived from official shapefile",
+      "sourceUrl": "https://raw.githubusercontent.com/Enduring71/enduring-parks-maps/feature/regional-landmark-pipeline/data/protected-area-polygons/conanp/geojson/PideTancitaro2009.geojson",
+      "sourceIdentifier": {
+        "field": "WDPAID",
+        "value": 5397,
+        "conanpID_ANP": "5.7.01.039"
+      },
+      "extentStatus": "computed_from_validated_geojson_bbox",
+      "webMapData": {
+        "operationalLayers": [
+          {
+            "id": "protected-area-boundary",
+            "title": "Pico de Tancítaro boundary",
+            "url": "https://raw.githubusercontent.com/Enduring71/enduring-parks-maps/feature/regional-landmark-pipeline/data/protected-area-polygons/conanp/geojson/PideTancitaro2009.geojson",
+            "layerType": "GeoJSON",
+            "visibility": true,
+            "opacity": 0.72,
+            "popupInfo": {
+              "title": "Pico de Tancítaro — Enduring Parks",
+              "fieldInfos": [
+                {
+                  "fieldName": "name",
+                  "label": "name",
+                  "visible": true
+                },
+                {
+                  "fieldName": "WDPAID",
+                  "label": "WDPAID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "CONANP_ID_ANP",
+                  "label": "CONANP_ID_ANP",
+                  "visible": true
+                },
+                {
+                  "fieldName": "area_ha",
+                  "label": "area_ha",
+                  "visible": true
+                }
+              ],
+              "description": "Processed WGS84 GeoJSON derived from original CONANP shapefile; source archives and shapefile components are retained unchanged in the repository."
+            }
+          }
+        ],
+        "baseMap": {
+          "title": "World Topographic Map",
+          "baseMapLayers": [
+            {
+              "id": "World_Topo_Map",
+              "layerType": "ArcGISTiledMapServiceLayer",
+              "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer"
+            }
+          ]
+        },
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        },
+        "version": "2.30",
+        "authoringApp": "ArcGISMapViewer",
+        "authoringAppVersion": "2026.1",
+        "mapOptions": {
+          "extent": {
+            "xmin": -11400345.442549028,
+            "ymin": 2194223.2821477386,
+            "xmax": -11378150.817876933,
+            "ymax": 2217182.878314021,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          }
+        }
+      }
+    },
+    {
+      "wdpaid": 306809,
+      "protectedArea": "Islas Marías",
+      "title": "Islas Marías — Enduring Parks",
+      "status": "supplemental_draft_ready",
+      "sourceType": "CONANP GeoJSON derived from official shapefile",
+      "sourceUrl": "https://raw.githubusercontent.com/Enduring71/enduring-parks-maps/feature/regional-landmark-pipeline/data/protected-area-polygons/conanp/geojson/IMarias2000.geojson",
+      "sourceIdentifier": {
+        "field": "WDPAID",
+        "value": 306809,
+        "conanpID_ANP": "5.1.03.142"
+      },
+      "extentStatus": "computed_from_validated_geojson_bbox",
+      "webMapData": {
+        "operationalLayers": [
+          {
+            "id": "protected-area-boundary",
+            "title": "Islas Marías boundary",
+            "url": "https://raw.githubusercontent.com/Enduring71/enduring-parks-maps/feature/regional-landmark-pipeline/data/protected-area-polygons/conanp/geojson/IMarias2000.geojson",
+            "layerType": "GeoJSON",
+            "visibility": true,
+            "opacity": 0.72,
+            "popupInfo": {
+              "title": "Islas Marías — Enduring Parks",
+              "fieldInfos": [
+                {
+                  "fieldName": "name",
+                  "label": "name",
+                  "visible": true
+                },
+                {
+                  "fieldName": "WDPAID",
+                  "label": "WDPAID",
+                  "visible": true
+                },
+                {
+                  "fieldName": "CONANP_ID_ANP",
+                  "label": "CONANP_ID_ANP",
+                  "visible": true
+                },
+                {
+                  "fieldName": "area_ha",
+                  "label": "area_ha",
+                  "visible": true
+                }
+              ],
+              "description": "Processed WGS84 GeoJSON derived from original CONANP shapefile; source archives and shapefile components are retained unchanged in the repository."
+            }
+          }
+        ],
+        "baseMap": {
+          "title": "World Topographic Map",
+          "baseMapLayers": [
+            {
+              "id": "World_Topo_Map",
+              "layerType": "ArcGISTiledMapServiceLayer",
+              "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer"
+            }
+          ]
+        },
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        },
+        "version": "2.30",
+        "authoringApp": "ArcGISMapViewer",
+        "authoringAppVersion": "2026.1",
+        "mapOptions": {
+          "extent": {
+            "xmin": -11921927.59326922,
+            "ymin": 2382681.1723678936,
+            "xmax": -11783650.956329048,
+            "ymax": 2524832.3999804985,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          }
+        }
+      }
+    },
+    {
+      "wdpaid": 107508,
+      "protectedArea": "Área de Protección del Águila Real de la Serranía de Juan Grande",
+      "title": "Área de Protección del Águila Real de la Serranía de Juan Grande — Enduring Parks",
+      "status": "supplemental_draft_ready",
+      "sourceType": "CONANP-attributed ArcGIS FeatureServer",
+      "sourceUrl": "https://services7.arcgis.com/DRM2ftezSpbrLDLB/ArcGIS/rest/services/Mapa_Visor_Urbano_de_El_Llano_WFL1/FeatureServer/34",
+      "sourceIdentifier": {
+        "field": "FID",
+        "value": 1,
+        "crosswalk": {
+          "workbookWDPAID": 107508,
+          "certificate": "CONANP-76/2006",
+          "sourceFeatureID": 1
+        }
+      },
+      "extentStatus": "live_extent_loaded",
+      "webMapData": {
+        "operationalLayers": [
+          {
+            "id": "protected-area-boundary",
+            "title": "Águila Real reserve boundary",
+            "url": "https://services7.arcgis.com/DRM2ftezSpbrLDLB/ArcGIS/rest/services/Mapa_Visor_Urbano_de_El_Llano_WFL1/FeatureServer/34",
+            "layerType": "ArcGISFeatureLayer",
+            "visibility": true,
+            "opacity": 0.72,
+            "layerDefinition": {
+              "definitionExpression": "FID = 1"
+            },
+            "popupInfo": {
+              "title": "Área de Protección del Águila Real de la Serranía de Juan Grande — Enduring Parks",
+              "fieldInfos": [
+                {
+                  "fieldName": "ADVC",
+                  "label": "ADVC",
+                  "visible": true
+                },
+                {
+                  "fieldName": "NO_CERT",
+                  "label": "NO_CERT",
+                  "visible": true
+                },
+                {
+                  "fieldName": "INSTRUMENT",
+                  "label": "INSTRUMENT",
+                  "visible": true
+                },
+                {
+                  "fieldName": "FECHA_EXP",
+                  "label": "FECHA_EXP",
+                  "visible": true
+                },
+                {
+                  "fieldName": "VIGENCIA",
+                  "label": "VIGENCIA",
+                  "visible": true
+                },
+                {
+                  "fieldName": "HA_CERT",
+                  "label": "HA_CERT",
+                  "visible": true
+                },
+                {
+                  "fieldName": "ECOSISTEMA",
+                  "label": "ECOSISTEMA",
+                  "visible": true
+                },
+                {
+                  "fieldName": "TIPO_PROP",
+                  "label": "TIPO_PROP",
+                  "visible": true
+                }
+              ],
+              "description": "CONANP-attributed polygon published in the El Llano municipal ArcGIS service. The queried feature identifies Certificate CONANP-76/2006 and 2,589.45 ha. Source service is not edited."
+            }
+          }
+        ],
+        "baseMap": {
+          "title": "World Topographic Map",
+          "baseMapLayers": [
+            {
+              "id": "World_Topo_Map",
+              "layerType": "ArcGISTiledMapServiceLayer",
+              "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer"
+            }
+          ]
+        },
+        "spatialReference": {
+          "wkid": 102100,
+          "latestWkid": 3857
+        },
+        "version": "2.30",
+        "authoringApp": "ArcGISMapViewer",
+        "authoringAppVersion": "2026.1",
+        "mapOptions": {
+          "extent": {
+            "xmin": -11347722.1582,
+            "ymin": 2500358.8836,
+            "xmax": -11341253.6609,
+            "ymax": 2509001.6619,
+            "spatialReference": {
+              "wkid": 102100,
+              "latestWkid": 3857
+            }
+          }
+        }
+      }
+    }
+  ],
+  "pending": [
+    {
+      "wdpaid": 18062,
+      "protectedArea": "El Triunfo",
+      "status": "pending_vector_boundary_validation",
+      "candidateSource": "Existing regional KML Placemark with WDPAID 18062",
+      "officialReference": "https://sig.conanp.gob.mx/storage/pdf/mapas/individuales/ElTriunfo.pdf",
+      "officialBulkSource": "https://sig.conanp.gob.mx/storage/descargas/files/shape/232-ANP_ITRF08_19162026.zip",
+      "reason": "The official individual CONANP page provides a PDF map, not a separate vector file. The current regional KML polygon remains a candidate and needs comparison against the official CONANP boundary before use."
+    }
+  ],
+  "validation": {
+    "arcgisMapViewerTests": [
+      {
+        "source": "Pico de Tancítaro GeoJSON from repository raw URL",
+        "result": "passed",
+        "details": "Loaded in public ArcGIS Map Viewer; polygon rendered; no CORS, format, or loading errors; no map saved."
+      },
+      {
+        "source": "Nevado de Toluca and Islas Marías GeoJSON raw URLs",
+        "result": "passed",
+        "details": "Both layers loaded together in public ArcGIS Map Viewer and rendered; no CORS, format, or access errors; no map saved."
+      },
+      {
+        "source": "Águila Real FeatureServer layer 34",
+        "result": "passed",
+        "details": "Loaded in public ArcGIS Map Viewer; one reserve polygon rendered; no access or CORS errors; no map saved."
+      }
+    ],
+    "remainingChecks": [
+      "Boundary comparison/approval against official source references before promoting the drafts.",
+      "Create/save ArcGIS Online Web Map items only after the authenticated ArcGIS session workflow is available."
+    ]
+  }
+}

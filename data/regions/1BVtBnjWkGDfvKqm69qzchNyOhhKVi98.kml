@@ -830,14 +830,14 @@
       <name>Lagunas de Montebello National Park</name>
       <Placemark>
         <name>Lagunas de Montebello National Park</name>
-        <description><![CDATA[description: <br>WDPAID: 220<br>WDPA_PID: 555547557<br>PA_DEF: 1<br>NAME: Lagunas de Montebello<br>ORIG_NAME: Lagunas de Montebello<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 64.2549<br>GIS_AREA: 64.4939<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2009<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CHP<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 5.55548e+08<br>WDPA_PID: 555547557<br>PA_DEF: 1<br>NAME: Lagunas de Montebello<br>ORIG_NAME: Lagunas de Montebello<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 64.2549<br>GIS_AREA: 64.4939<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2009<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CHP<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-01579B-2801-92</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>220</value>
+            <value>5.55548e+08</value>
           </Data>
           <Data name="WDPA_PID">
             <value>555547557</value>
@@ -1172,14 +1172,14 @@
       <name>La Sepultura</name>
       <Placemark>
         <name/>
-        <description><![CDATA[description: <br>WDPAID: 903011<br>WDPA_PID: 166969<br>PA_DEF: 1<br>NAME: La Sepultura<br>ORIG_NAME: La Sepultura<br>DESIG: Reserva de la Biósfera<br>DESIG_ENG: Biosphere Reserve<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 1673.1<br>GIS_AREA: 1679.95<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1995<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/sepultura.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CHP<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 166969<br>WDPA_PID: 166969<br>PA_DEF: 1<br>NAME: La Sepultura<br>ORIG_NAME: La Sepultura<br>DESIG: Reserva de la Biósfera<br>DESIG_ENG: Biosphere Reserve<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 1673.1<br>GIS_AREA: 1679.95<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 1995<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/sepultura.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CHP<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-0F9D58-2501-82</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>903011</value>
+            <value>166969</value>
           </Data>
           <Data name="WDPA_PID">
             <value>166969</value>
@@ -1448,14 +1448,14 @@
       <name>Selva El Ocote Biosphere Reserve</name>
       <Placemark>
         <name>Selva El Ocote Terrestrial and Inland Waters Protected Area</name>
-        <description><![CDATA[description: <br>WDPAID: 903017<br>WDPA_PID: 306844<br>PA_DEF: 1<br>NAME: Selva El Ocote<br>ORIG_NAME: Selva El Ocote<br>DESIG: Reserva de la Biósfera<br>DESIG_ENG: Biosphere Reserve<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 1012.88<br>GIS_AREA: 1017.03<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2000<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/ocote.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CHP<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 306844<br>WDPA_PID: 306844<br>PA_DEF: 1<br>NAME: Selva El Ocote<br>ORIG_NAME: Selva El Ocote<br>DESIG: Reserva de la Biósfera<br>DESIG_ENG: Biosphere Reserve<br>DESIG_TYPE: National<br>IUCN_CAT: Ia<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 0<br>GIS_M_AREA: 0<br>REP_AREA: 1012.88<br>GIS_AREA: 1017.03<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2000<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: State<br>MANG_AUTH: National Commission of Natural Protected Areas<br>MANG_PLAN: http://www.conanp.gob.mx/que_hacemos/pdf/programas_manejo/ocote.pdf<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-CHP<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-097138-3000-94</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>903017</value>
+            <value>306844</value>
           </Data>
           <Data name="WDPA_PID">
             <value>306844</value>
@@ -2456,14 +2456,14 @@
       <name>Huatulco National Park and Biosphere Reserve</name>
       <Placemark>
         <name>Huatulco National Park and Biosphere Reserve</name>
-        <description><![CDATA[description: <br>WDPAID: 103157<br>WDPA_PID: 903008<br>PA_DEF: 1<br>NAME: Huatulco<br>ORIG_NAME: Huatulco<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 55.0075<br>GIS_M_AREA: 0<br>REP_AREA: 118.91<br>GIS_AREA: 119.268<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2006<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-OAX<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
+        <description><![CDATA[description: <br>WDPAID: 903008<br>WDPA_PID: 903008<br>PA_DEF: 1<br>NAME: Huatulco<br>ORIG_NAME: Huatulco<br>DESIG: UNESCO-MAB Biosphere Reserve<br>DESIG_ENG: UNESCO-MAB Biosphere Reserve<br>DESIG_TYPE: International<br>IUCN_CAT: Not Applicable<br>INT_CRIT: Not Applicable<br>MARINE: 0<br>REP_M_AREA: 55.0075<br>GIS_M_AREA: 0<br>REP_AREA: 118.91<br>GIS_AREA: 119.268<br>NO_TAKE: Not Applicable<br>NO_TK_AREA: 0<br>STATUS: Designated<br>STATUS_YR: 2006<br>GOV_TYPE: Federal or national ministry or agency<br>OWN_TYPE: Not Reported<br>MANG_AUTH: Ministry of the Environment and Natural Resources through the National Commission of Natural Protected Areas<br>MANG_PLAN: Not Reported<br>VERIF: State Verified<br>METADATAID: 1850<br>SUB_LOC: MX-OAX<br>PARENT_ISO: MEX<br>ISO3: MEX<br>SUPP_INFO: Not Applicable<br>CONS_OBJ: Not Applicable]]></description>
         <styleUrl>#poly-F57C00-2101-97</styleUrl>
         <ExtendedData>
           <Data name="description">
             <value/>
           </Data>
           <Data name="WDPAID">
-            <value>103157</value>
+            <value>903008</value>
           </Data>
           <Data name="WDPA_PID">
             <value>903008</value>
