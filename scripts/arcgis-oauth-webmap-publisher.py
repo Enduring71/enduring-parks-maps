@@ -206,8 +206,14 @@ def main() -> int:
     print(f"Layer filter: {expected_filter or layer.get('layerDefinition', {}).get('definitionExpression')}")
     print("Sharing: private (ArcGIS addItem default; no share operation will be called).")
 
-    if not args.confirm_create:
-        print("\nPreview only. Re-run with --confirm-create when ready to create this one item.")
+    if args.update_item_id and args.confirm_create:
+        raise RuntimeError("Use either --confirm-create or --confirm-update, not both.")
+    if args.update_item_id and not args.confirm_update:
+        raise RuntimeError("--confirm-update is required when --update-item-id is supplied.")
+    if args.confirm_update and not args.update_item_id:
+        raise RuntimeError("--update-item-id is required when --confirm-update is supplied.")
+    if not args.confirm_create and not (args.update_item_id and args.confirm_update):
+        print("\\nPreview only. Re-run with --confirm-create to create, or --update-item-id ITEM_ID --confirm-update to update an existing item.")
         return 0
 
     if not args.client_id.strip():
