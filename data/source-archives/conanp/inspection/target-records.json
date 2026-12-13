@@ -1,6 +1,36 @@
 [
   {
     "shapefile": "232-ANP_ITRF08_19162026.shp",
+    "record_index": 78,
+    "matched_terms": [
+      "pico de tancitaro"
+    ],
+    "attributes": {
+      "NUM_ANP": 40,
+      "ID_ANP": "ANP00507040",
+      "ID_DOF": "5.7.01.040",
+      "NOMBRE": "Pico de Tancítaro",
+      "CAT_MANEJO": "APFF",
+      "ESTADOS": "Michoacán",
+      "REGION": "Occidente y Pacífico Centro",
+      "SUPERFICIE": 23405.92096,
+      "S_TERRES": 23405.92096,
+      "S_MARINA": 0.0,
+      "PRIM_DEC": "1940-07-27",
+      "ULT_DOF": "2009-08-19",
+      "PM": "2013-04-02",
+      "CERT_SINAP": ""
+    },
+    "shape_type": 5,
+    "bbox_source_crs": [
+      -102.40206241727645,
+      19.341836672142506,
+      -102.22065104264169,
+      19.519396184049754
+    ]
+  },
+  {
+    "shapefile": "232-ANP_ITRF08_19162026.shp",
     "record_index": 106,
     "matched_terms": [
       "nevado de toluca",
@@ -12,8 +42,8 @@
       "ID_DOF": "6.7.01.003",
       "NOMBRE": "Nevado de Toluca",
       "CAT_MANEJO": "APFF",
-      "ESTADOS": "Estado de MÃ©xico",
-      "REGION": "Centro y Eje NeovolcÃ¡nico",
+      "ESTADOS": "Estado de México",
+      "REGION": "Centro y Eje Neovolcánico",
       "SUPERFICIE": 53590.67863,
       "S_TERRES": 53590.67863,
       "S_MARINA": 0.0,
@@ -43,7 +73,7 @@
       "NOMBRE": "El Triunfo",
       "CAT_MANEJO": "RB",
       "ESTADOS": "Chiapas",
-      "REGION": "Frontera Sur, Istmo y PacÃ­fico Sur",
+      "REGION": "Frontera Sur, Istmo y Pacífico Sur",
       "SUPERFICIE": 119177.29,
       "S_TERRES": 119177.29,
       "S_MARINA": 0.0,
@@ -58,6 +88,36 @@
       15.399135461840956,
       -92.575770873272,
       15.959025388816258
+    ]
+  },
+  {
+    "shapefile": "232-ANP_ITRF08_19162026.shp",
+    "record_index": 121,
+    "matched_terms": [
+      "islas marias"
+    ],
+    "attributes": {
+      "NUM_ANP": 147,
+      "ID_ANP": "ANP00501147",
+      "ID_DOF": "5.1.03.147",
+      "NOMBRE": "Islas Marías",
+      "CAT_MANEJO": "RB",
+      "ESTADOS": "Nayarit",
+      "REGION": "Occidente y Pacífico Centro",
+      "SUPERFICIE": 641284.7374,
+      "S_TERRES": 24295.16619,
+      "S_MARINA": 616989.5712,
+      "PRIM_DEC": "2000-11-27",
+      "ULT_DOF": "2000-11-27",
+      "PM": "2022-08-05",
+      "CERT_SINAP": ""
+    },
+    "shape_type": 5,
+    "bbox_source_crs": [
+      -107.05049176107059,
+      20.967015965800215,
+      -105.90034354674731,
+      22.066968834331476
     ]
   }
 ]
