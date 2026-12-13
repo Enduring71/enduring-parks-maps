@@ -44,7 +44,7 @@ for shp in WORK.rglob("*.shp"):
             normalized = norm(text_blob)
             hit = [t for t in targets if norm(t) in normalized]
             if hit:
-                rec = {"shapefile": str(shp.relative_to(W)), "record_index": i,
+                rec = {"shapefile": str(shp.relative_to(WORK)), "record_index": i,
                        "matched_terms": hit, "attributes": attrs,
                        "shape_type": sr.shape.shapeType, "bbox_source_crs": list(sr.shape.bbox) if sr.shape.bbox else None}
                 matches.append(rec)
@@ -60,7 +60,7 @@ for shp in WORK.rglob("*.shp"):
                     except Exception as e:
                         rec["geojson_error"] = str(e)
     except Exception as e:
-        inventory.append({"shapefile":str(shp.relative_to(W)),"error":str(e)})
+        inventory.append({"shapefile":str(shp.relative_to(WORK)),"error":str(e)})
 
 out = Path("data/source-archives/conanp/inspection")
 out.mkdir(parents=True, exist_ok=True)
