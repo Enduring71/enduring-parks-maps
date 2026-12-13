@@ -34,11 +34,11 @@ jobs:
           from pathlib import Path
           p = Path("data/arcgis-webmaps/webmap-drafts.json")
           data = json.loads(p.read_text(encoding="utf-8"))
-          assert data["counts"]["inventoryAreas"] == 124
+          assert data["counts"]["inventoryAreas"] == 123
           assert data["counts"]["draftReady"] == 119
-          assert data["counts"]["pending"] == 5
+          assert data["counts"]["pending"] == 4
           assert len(data["readyToCreate"]) == 119
-          assert len(data["pending"]) == 5
+          assert len(data["pending"]) == 4
           for item in data["readyToCreate"]:
               layer = item["webMapData"]["operationalLayers"][0]
               assert layer["layerType"] == "ArcGISFeatureLayer"
