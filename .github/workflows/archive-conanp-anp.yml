@@ -1,0 +1,47 @@
+name: Archive CONANP federal ANP shapefile
+
+on:
+  push:
+    branches:
+      - feature/regional-landmark-pipeline
+    paths:
+      - .github/workflows/archive-conanp-anp.yml
+
+permissions:
+  contents: write
+
+jobs:
+  download-and-archive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out project branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/regional-landmark-pipeline
+
+      - name: Download and validate official CONANP ZIP
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p data/source-archives/conanp
+          archive="data/source-archives/conanp/ANP_federales_CONANP_2026-06.zip"
+          url="https://sig.conanp.gob.mx/storage/descargas/files/shape/232-ANP_ITRF08_19162026.zip"
+          curl --fail --location --retry 3 --retry-delay 5 --output "$archive" "$url"
+          size=$(stat -c%s "$archive")
+          echo "Downloaded bytes: $size"
+          if [ "$size" -gt 90000000 ]; then
+            echo "Archive exceeds the 90 MB repository safety threshold; not committing it."
+            exit 1
+          fi
+          unzip -t "$archive"
+          sha256sum "$archive" > "${archive}.sha256"
+
+      - name: Commit archive and checksum
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/source-archives/conanp/ANP_federales_CONANP_2026-06.zip data/source-archives/conanp/ANP_federales_CONANP_2026-06.zip.sha256
+          git commit -m "Archive official CONANP federal ANP shapefile June 2026"
+          git push origin HEAD:feature/regional-landmark-pipeline
