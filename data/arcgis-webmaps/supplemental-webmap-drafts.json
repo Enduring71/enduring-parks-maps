@@ -24,7 +24,8 @@
       "sourceIdentifier": {
         "field": "WDPAID",
         "value": 3071,
-        "conanpID_ANP": "6.7.01.003"
+        "conanpID_ANP": "ANP00607003",
+        "conanpID_DOF": "6.7.01.003"
       },
       "extentStatus": "computed_from_validated_geojson_bbox",
       "webMapData": {
@@ -105,7 +106,8 @@
       "sourceIdentifier": {
         "field": "WDPAID",
         "value": 5397,
-        "conanpID_ANP": "5.7.01.040"
+        "conanpID_ANP": "ANP00507040",
+        "conanpID_DOF": "5.7.01.040"
       },
       "extentStatus": "computed_from_validated_geojson_bbox",
       "webMapData": {
@@ -186,7 +188,8 @@
       "sourceIdentifier": {
         "field": "WDPAID",
         "value": 306809,
-        "conanpID_ANP": "5.1.03.147"
+        "conanpID_ANP": "ANP00501147",
+        "conanpID_DOF": "5.1.03.147"
       },
       "extentStatus": "computed_from_validated_geojson_bbox",
       "webMapData": {
