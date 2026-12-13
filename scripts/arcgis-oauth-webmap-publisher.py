@@ -218,8 +218,8 @@ def main() -> int:
         raise RuntimeError("--confirm-update is required when --update-item-id is supplied.")
     if args.confirm_update and not args.update_item_id:
         raise RuntimeError("--update-item-id is required when --confirm-update is supplied.")
-    if not args.confirm_create and not (args.update_item_id and args.confirm_update):
-        print("\\nPreview only. Re-run with --confirm-create to create, or --update-item-id ITEM_ID --confirm-update to update an existing item.")
+    if not args.batch_create and not args.confirm_create and not (args.update_item_id and args.confirm_update):
+        print("\\nPreview only. Re-run with --confirm-create to create, --batch-create --confirm-batch-create for the approved remaining batch, or --update-item-id ITEM_ID --confirm-update to update an existing item.")
         return 0
 
     if not args.client_id.strip():
