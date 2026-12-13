@@ -65,9 +65,18 @@ The script requires Python 3.10 or newer and uses only the Python standard
 library. The local callback listens only on 127.0.0.1 and closes after one
 response or a five-minute timeout.
 
-## Scaling
+## Scaling and controlled batch publication
 
-Do not batch-create the other maps yet. First open the Sian Ka'an item in
-ArcGIS Online and visually verify it. After approval, run the same command
-one WDPAID at a time or extend the process to a controlled batch with duplicate
-checks and a creation log.
+The Sian Ka'an pilot and 118 subsequent maps have been published (119 total). Four additional protected-area polygons have now been inserted into the shared `Enduring_Parks_Nov/FeatureServer/0` using an insert-only ArcGIS `applyEdits` request. The source layer remains shared and the new Web Maps are intended to remain private.
+
+The inventory now identifies all 123 in-scope protected areas as map-ready: 122 use the shared Enduring Parks FeatureServer (including the four newly added polygons), and Revillagigedo continues to use its separate FeatureServer with `SITE_ID = 902308`. The draft builder generates live extents and the opening `initialState.viewpoint` with the same 8% margin used by the publisher's validation.
+
+The batch publisher preflights all 122 non-pilot drafts, searches for exact-title duplicates, leaves matching existing private maps unchanged, creates only missing items, and verifies each new item's owner, private access, source layer, WDPAID filter, basemap, and opening viewpoint. With the existing 119 maps recorded in `published-webmaps.csv`, the expected next batch is four new maps and 118 existing maps left unchanged (plus the Sian Ka'an pilot).
+
+Run from a local repository checkout only if the controlled batch needs to be executed outside the browser workflow:
+
+```powershell
+py scripts/arcgis-oauth-webmap-publisher.py --client-id YOUR_PUBLIC_CLIENT_ID --batch-create --confirm-batch-create
+```
+
+The OAuth client ID is public; no password, client secret, or token should be shared or committed. The script keeps the authorization code and access token in process memory and creates items privately without calling a sharing operation.

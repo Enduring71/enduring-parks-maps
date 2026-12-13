@@ -51,6 +51,16 @@ def get_extent(url, field, value):
 
 
 def make_webmap(area, title, url, expression, source_label, extent, popup_fields):
+    map_extent = extent or FALLBACK_EXTENT
+    cx = (map_extent["xmin"] + map_extent["xmax"]) / 2
+    cy = (map_extent["ymin"] + map_extent["ymax"]) / 2
+    hx = (map_extent["xmax"] - map_extent["xmin"]) * 0.54
+    hy = (map_extent["ymax"] - map_extent["ymin"]) * 0.54
+    target_geometry = {
+        "xmin": cx - hx, "ymin": cy - hy,
+        "xmax": cx + hx, "ymax": cy + hy,
+        "spatialReference": map_extent["spatialReference"]
+    }
     return {
         "operationalLayers": [{
             "id": "protected-area-boundary", "title": f"{area} boundary",
@@ -67,9 +77,9 @@ def make_webmap(area, title, url, expression, source_label, extent, popup_fields
         "spatialReference": {"wkid": 102100, "latestWkid": 3857},
         "version": "2.30", "authoringApp": "ArcGISMapViewer",
         "authoringAppVersion": "2026.1",
-        "mapOptions": {"extent": extent or FALLBACK_EXTENT}
+        "mapOptions": {"extent": map_extent},
+        "initialState": {"viewpoint": {"targetGeometry": target_geometry}}
     }
-
 
 def main():
     parser = argparse.ArgumentParser()
@@ -168,8 +178,8 @@ def main():
             })
 
     print(json.dumps(manifest["counts"], indent=2))
-    if len(rows) != 123 or len(ready) != 119 or len(pending) != 4:
-        raise SystemExit("Expected project inventory totals 123 / 119 / 4 after excluding WDPAID 107508.")
+    if len(rows) != 123 or len(ready) != 123 or len(pending) != 0:
+        raise SystemExit("Expected project inventory totals 123 / 123 / 0 after excluding WDPAID 107508.")
 
 
 if __name__ == "__main__":

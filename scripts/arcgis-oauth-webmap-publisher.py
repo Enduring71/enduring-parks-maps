@@ -180,7 +180,7 @@ def main() -> int:
     parser.add_argument("--port", type=int, default=8765, help="Local OAuth callback port (default: 8765).")
     parser.add_argument("--update-item-id", help="Update the initial viewpoint of an existing Web Map item.")
     parser.add_argument("--confirm-update", action="store_true", help="Required to update the specified existing Web Map.")
-    parser.add_argument("--batch-create", action="store_true", help="Create all 118 remaining ready drafts, excluding the Sian Ka'an pilot.")
+    parser.add_argument("--batch-create", action="store_true", help="Create all 122 remaining ready drafts, excluding the Sian Ka'an pilot.")
     parser.add_argument("--confirm-batch-create", action="store_true", help="Required with --batch-create.")
     parser.add_argument(
         "--confirm-create",
@@ -250,9 +250,9 @@ def main() -> int:
             catalog = json.load(handle)
         ready = catalog.get("readyToCreate", [])
         batch = [d for d in ready if int(d.get("wdpaid", -1)) != 20062]
-        if len(batch) != 118:
+        if len(batch) != 122:
             raise RuntimeError(
-                f"Expected 118 remaining drafts after excluding Sian Ka'an (WDPAID 20062); found {len(batch)}. No items were created."
+                f"Expected 122 remaining drafts after excluding Sian Ka'an (WDPAID 20062); found {len(batch)}. No items were created."
             )
         seen_ids, seen_titles = set(), set()
         for item_draft in batch:
