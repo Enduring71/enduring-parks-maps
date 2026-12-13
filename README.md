@@ -43,8 +43,9 @@ In the repository's GitHub settings, enable GitHub Pages using the \`main\` bran
 - The correct inventory join field is `WDPAID`; 118 distinct non-null WDPAIDs match the 124-area inventory.
 - A live extent query succeeded for each of the 118 matching WDPAIDs. The separate Revillagigedo source also returned its extent using `SITE_ID = 902308`, with the source identifier kept distinct from workbook WDPAID 101412.
 - `data/arcgis-webmaps/webmap-drafts.json` contains 119 individual ArcGIS Web Map JSON drafts with area-specific opening extents: 118 from the primary FeatureServer and 1 from the separate Revillagigedo FeatureServer.
-- Five areas remain pending a usable managed boundary source: Nevado de Toluca, Pico de Tancítaro, El Triunfo, Islas Marías, and Área de Protección del Águila Real de la Serranía de Juan Grande.
+- Four areas have validated managed supplemental polygons but still require integration into a hosted boundary layer: Nevado de Toluca, Pico de Tancítaro, El Triunfo, and Islas Marías. Their editable GeoJSON copy, provenance, and geometry-comparison report are maintained under `data/protected-area-polygons/managed/`.
 - The Ría Celestún WDPAID filter returns two features; both are retained in its draft for visual review.
+- The project inventory excludes WDPAID 107508 by explicit project decision; it is not included in map drafts or managed boundary data.
 - Per-area geometry correctness and browser CORS access from the eventual hosting origin still require validation. The JSON drafts are not ArcGIS Online items and have not been published.
 - No changes have been made to the `main` branch or production website.
 
