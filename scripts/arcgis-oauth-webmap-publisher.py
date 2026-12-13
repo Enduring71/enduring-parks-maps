@@ -178,6 +178,8 @@ def main() -> int:
     parser.add_argument("--wdpaid", type=int, default=20062, help="Protected-area WDPAID (default: 20062, Sian Ka'an).")
     parser.add_argument("--drafts", type=Path, default=DEFAULT_DRAFTS, help="Path to webmap-drafts.json.")
     parser.add_argument("--port", type=int, default=8765, help="Local OAuth callback port (default: 8765).")
+    parser.add_argument("--update-item-id", help="Update the initial viewpoint of an existing Web Map item.")
+    parser.add_argument("--confirm-update", action="store_true", help="Required to update the specified existing Web Map.")
     parser.add_argument(
         "--confirm-create",
         action="store_true",
@@ -230,6 +232,42 @@ def main() -> int:
     username = token.get("username")
     if not access_token or not username:
         raise RuntimeError("ArcGIS did not return the expected authenticated user session.")
+
+    if args.update_item_id:
+        if not args.confirm_update:
+            raise RuntimeError("--confirm-update is required when --update-item-id is supplied.")
+        if args.confirm_create:
+            raise RuntimeError("Use either --confirm-create or --confirm-update, not both.")
+        existing = request_json(f"{PORTAL}/content/items/{urllib.parse.quote(args.update_item_id, safe='')}", {"f": "json", "token": access_token})
+        if existing.get("type") != "Web Map" or existing.get("owner") != username or existing.get("access") != "private":
+            raise RuntimeError("The specified item must be a private Web Map owned by the signed-in user. No update was made.")
+        extent = web_map_data.get("mapOptions", {}).get("extent")
+        if not extent:
+            raise RuntimeError("The draft has no mapOptions extent; no update was made.")
+        cx, cy = (extent["xmin"] + extent["xmax"]) / 2, (extent["ymin"] + extent["ymax"]) / 2
+        hx, hy = (extent["xmax"] - extent["xmin"]) * 0.54, (extent["ymax"] - extent["ymin"]) * 0.54
+        target_geometry = {"xmin": cx-hx, "ymin": cy-hy, "xmax": cx+hx, "ymax": cy+hy, "spatialReference": extent["spatialReference"]}
+        web_map_data["initialState"] = {"viewpoint": {"targetGeometry": target_geometry}}
+        result = request_json(f"{PORTAL}/content/users/{urllib.parse.quote(username, safe='')}/items/{urllib.parse.quote(args.update_item_id, safe='')}/update", {"text": json.dumps(web_map_data, ensure_ascii=False, separators=(",", ":")), "f": "json", "token": access_token}, post=True)
+        if not result.get("success"):
+            raise RuntimeError(f"ArcGIS did not confirm the Web Map update: {result}")
+        saved = request_json(f"{PORTAL}/content/items/{urllib.parse.quote(args.update_item_id, safe='')}/data", {"f": "json", "token": access_token})
+        target = saved.get("initialState", {}).get("viewpoint", {}).get("targetGeometry", {})
+        layer_saved = (saved.get("operationalLayers") or [{}])[0]
+        checks = {
+            "item_is_still_private": existing.get("access") == "private",
+            "initial_viewpoint_saved": bool(target),
+            "opening_extent_matches_draft": target == target_geometry,
+            "source_layer_matches": layer_saved.get("url") == expected_url,
+            "filter_matches": layer_saved.get("layerDefinition", {}).get("definitionExpression") == layer.get("layerDefinition", {}).get("definitionExpression"),
+        }
+        print(f"\\nArcGIS Web Map update response received.\\nItem ID: {args.update_item_id}\\nItem page: https://enduringparks.maps.arcgis.com/home/item.html?id={args.update_item_id}\\nVerification:")
+        for name, passed in checks.items():
+            print(f"  {'PASS' if passed else 'CHECK'} — {name}")
+        if not all(checks.values()):
+            raise RuntimeError("The item was updated, but one or more verification checks did not pass.")
+        print("\\nSUCCESS: existing private Web Map updated with an initialState viewpoint.")
+        return 0
 
     # Stop rather than create a duplicate map with the same title for this owner.
     search = request_json(
