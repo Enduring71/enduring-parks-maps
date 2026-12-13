@@ -261,9 +261,24 @@ def main() -> int:
                 raise RuntimeError("The batch contains duplicate WDPAIDs or titles. No items were created.")
             seen_ids.add(wid)
             seen_titles.add(item_draft.get("title"))
-            if item_draft.get("status") != "draft_ready" or not isinstance(item_draft.get("webMapData"), dict):
-                raise RuntimeError(f"WDPAID {wid} is not a complete draft_ready entry. No items were created.")
-            wm = item_draft["webMapData"]
+            wm = item_draft.get("webMapData")
+            status = item_draft.get("status")
+            is_revillagigedo_external = (
+                wid == 101412
+                and status == "draft_ready_external_source"
+                and isinstance(item_draft.get("sourceIdentifier"), dict)
+                and item_draft["sourceIdentifier"].get("field") == "SITE_ID"
+                and item_draft["sourceIdentifier"].get("value") == 902308
+                and item_draft.get("sourceUrl") == "https://services6.arcgis.com/pOZWrNph6FwupJMC/arcgis/rest/services/Revillagigedo/FeatureServer/0"
+            )
+            if not isinstance(wm, dict) or not (status == "draft_ready" or is_revillagigedo_external):
+                raise RuntimeError(f"WDPAID {wid} is not a complete approved draft entry. No items were created.")
+            layer_for_validation = (wm.get("operationalLayers") or [{}])[0]
+            if is_revillagigedo_external and (
+                layer_for_validation.get("url") != item_draft.get("sourceUrl")
+                or layer_for_validation.get("layerDefinition", {}).get("definitionExpression") != "SITE_ID = 902308"
+            ):
+                raise RuntimeError("Revillagigedo must use its approved external FeatureServer and SITE_ID = 902308 filter. No items were created.")
             extent = wm.get("mapOptions", {}).get("extent")
             target = wm.get("initialState", {}).get("viewpoint", {}).get("targetGeometry")
             if not extent or not target:
