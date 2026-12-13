@@ -20,8 +20,9 @@
     "note": "The extraction script only exports geometries passing Shapely is_valid; all four target geometries were exported."
   },
   "comparisonMethod": {
-    "method": "Bidirectional nearest-vertex distance using geodesic distance between vertices",
-    "interpretation": "All compared reference files have the same vertex count as the June 2026 CONANP polygon. Maximum nearest-vertex distances are sub-metre to approximately 1.1 metres, consistent with small datum/coordinate transformation and rounding differences. This is a vertex correspondence check, not a full polygon-overlay IoU calculation."
+    "method": "Bidirectional nearest-vertex distance plus full polygon overlay in EPSG:6933 equal-area projection; overlay metrics include intersection-over-union, symmetric-difference area, and Hausdorff distance.",
+    "interpretation": "All compared references have matching vertex counts. Maximum nearest-vertex differences are approximately 0.7–1.1 m; full overlay confirms intersection-over-union above 99.96% for all four comparisons.",
+    "fullOverlayResults": "data/source-archives/conanp/inspection/boundary-overlay-metrics.json"
   },
   "protectedAreas": [
     {
@@ -109,7 +110,7 @@
     "outcome": "All four June 2026 CONANP polygons are suitable candidates for the managed protected-area boundary dataset.",
     "identifierPolicy": "Use WDPAID as the project crosswalk key; retain current CONANP ID_ANP and ID_DOF as separate source identifiers. Preserve prior dotted identifiers as legacy metadata, not as current identifiers.",
     "geometryPolicy": "Preserve the original source archive and source CRS metadata; publish a managed WGS84 GeoJSON copy for web mapping. Do not replace or edit the 119 existing published Web Maps as part of this validation.",
-    "limitations": "The comparisons are based on matching vertices and attributes. A full area-overlay/topological comparison against independent official decree coordinate tables has not been performed for all four areas."
+    "limitations": "A full polygon overlay has now been completed against each existing project reference. Independent reconstruction from every legal decree coordinate table was not performed for all four areas; the authoritative CONANP national inventory, SIMEC records, and available decree/map references were used for identity and area checks."
   },
   "officialReferences": {
     "conanpNationalInventory": "https://sig.conanp.gob.mx/container/numeralia/Listado_de_las_%C3%81reas_Naturales_Protegidas_de_M%C3%A9xico.pdf",
