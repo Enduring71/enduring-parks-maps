@@ -39,7 +39,7 @@ The upstream FeatureServers are treated as read-only sources. The two Ría Celes
 No changes are made to the `main` branch or the production Enduring Parks website.
 
 
-## Supplemental drafts for four additional areas
+## Legacy supplemental drafts for three areas
 
 A legacy file, [`supplemental-webmap-drafts.json`](./supplemental-webmap-drafts.json), retains three historical draft payloads for Nevado de Toluca, Pico de Tancítaro, and Islas Marías. Those drafts point to earlier processed GeoJSON copies and should not be used as the current boundary source; use the validated managed dataset instead.
 
