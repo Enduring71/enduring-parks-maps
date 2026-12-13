@@ -8,6 +8,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: conanp-polygon-inspection-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   inspect:
     runs-on: ubuntu-latest
@@ -20,6 +23,7 @@ jobs:
           python-version: "3.12"
       - run: pip install pyshp pyproj shapely
       - run: python scripts/inspect_conanp_polygons.py
+      - run: python scripts/compare_conanp_boundaries.py
       - name: Commit inspection results
         run: |
           git config user.name "github-actions[bot]"
@@ -29,6 +33,7 @@ jobs:
             echo "No inspection changes"
           else
             git commit -m "Inspect CONANP federal protected-area polygons"
+            git pull --rebase origin feature/regional-landmark-pipeline
             git push origin feature/regional-landmark-pipeline
           fi
 
