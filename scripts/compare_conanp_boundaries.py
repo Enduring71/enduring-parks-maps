@@ -104,7 +104,7 @@ for name, feature in TARGET_BY_NAME.items():
 
 output = {
     "method": {
-        "overlay_crs": "EPSG:6933 World Equidistant Cylindrical? (equal-area)",
+        "overlay_crs": "EPSG:6933 WGS 84 / NSIDC EASE-Grid 2.0 Global (equal-area)",
         "area_method": "Shapely polygon overlay in EPSG:6933; geodesic source area on GRS80 ellipsoid",
         "metrics": ["intersection_over_union", "symmetric_difference_ha", "symmetric_difference_pct_of_union", "hausdorff_distance_m"],
         "note": "No geometry repair or simplification is performed. Any invalid geometry stops the script."
