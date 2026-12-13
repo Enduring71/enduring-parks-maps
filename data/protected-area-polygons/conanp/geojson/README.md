@@ -4,16 +4,18 @@ These GeoJSON files are derived working copies of the earlier individual-area CO
 
 ## Files and identifier crosswalk
 
-| Protected area | WDPAID | Earlier source | Earlier CONANP ID_ANP | Earlier CONANP ID_DOF |
-|---|---:|---|---|---|
-| Nevado de Toluca | 3071 | NevadoToluca2013.shp | ANP00607003 | 6.7.01.003 |
-| Pico de Tancítaro | 5397 | PideTancitaro2009.shp | ANP00507039 | 5.7.01.039 |
-| Islas Marías | 306809 | IMarias2000.shp | ANP00501142 | 5.1.03.142 |
+| Protected area | WDPAID | Earlier source | Legacy value stored in prior GeoJSON field `CONANP_ID_ANP` |
+|---|---:|---|---|
+| Nevado de Toluca | 3071 | NevadoToluca2013.shp | 6.7.01.003 |
+| Pico de Tancítaro | 5397 | PideTancitaro2009.shp | 5.7.01.039 |
+| Islas Marías | 306809 | IMarias2000.shp | 5.1.03.142 |
 
-The identifiers in the older source files are retained as historical provenance. The current national CONANP listing and June 2026 federal shapefile use:
+The older GeoJSON property name `CONANP_ID_ANP` was used for dotted identifiers that correspond to the `ID_DOF` style, not the current `ID_ANP` string field. Do not interpret these legacy values as current `ID_ANP` values.
+
+The current national CONANP listing and June 2026 federal shapefile use:
+- Nevado de Toluca: ID_ANP `ANP00607003`, ID_DOF `6.7.01.003`.
 - Pico de Tancítaro: ID_ANP `ANP00507040`, ID_DOF `5.7.01.040`.
 - Islas Marías: ID_ANP `ANP00501147`, ID_DOF `5.1.03.147`.
-- Nevado de Toluca: ID_ANP `ANP00607003`, ID_DOF `6.7.01.003`.
 
 ## Status
 
